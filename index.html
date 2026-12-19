@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cinder Vault — d20 adventure</title>
+<style>
+  :root {
+    --bg: #0e0d1a;
+    --panel: #1a1830;
+    --ink: #eae7ff;
+    --muted: #8f8bb0;
+    --edge: #c9c3ff;
+    --gold: #ffcf5c;
+    --red: #ff4d5e;
+    --good: #8fe3a4;
+    --bad: #ff8a96;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    background: radial-gradient(circle at 30% 20%, #221f45 0%, var(--bg) 60%);
+    color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 28px 18px;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  .game {
+    width: 100%;
+    max-width: 900px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    gap: 20px;
+    align-items: start;
+  }
+
+  .panel {
+    background: var(--panel);
+    border: 1px solid #2c2a4f;
+    border-radius: 18px;
+    padding: 22px;
+  }
+
+  /* ---------- story ---------- */
+  .story h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    line-height: 1.15;
+    color: #fff;
+  }
+
+  .lede {
+    margin: 0 0 16px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .log {
+    display: grid;
+    align-content: start;
+    gap: 10px;
+    min-height: 300px;
+    max-height: 430px;
+    overflow-y: auto;
+  }
+
+  .entry { margin: 0; }
+  .entry.prompt { color: #fff; }
+  .entry.roll { font-size: 13px; font-variant-numeric: tabular-nums; }
+  .entry.good { color: var(--good); }
+  .entry.bad { color: var(--bad); }
+  .entry.end { font-weight: 700; font-size: 17px; }
+  .entry.end.good { color: var(--gold); }
+  .entry.end.bad { color: var(--red); }
+
+  /* ---------- dice panel ---------- */
+  .dice-panel {
+    display: grid;
+    justify-items: center;
+    gap: 16px;
+  }
+
+  .check {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  /* ---------- tray ---------- */
+  .tray {
+    position: relative;
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1 / 1;
+    contain: layout style;
+  }
+
+  .die-shadow {
+    position: absolute;
+    left: 50%;
+    top: 78%;
+    width: 190px;
+    height: 56px;
+    margin: -28px 0 0 -95px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,.62) 0%, rgba(0,0,0,.25) 45%, rgba(0,0,0,0) 72%);
+    opacity: .55;
+    pointer-events: none;
+  }
+
+  /* ---------- die ---------- */
+  .die {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 188px;
+    height: 188px;
+    margin: -94px 0 0 -94px;
+    pointer-events: none;
+  }
+
+  .die svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .die .edge {
+    fill: none;
+    stroke: var(--edge);
+    stroke-width: 3;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+
+  .die .tri {
+    fill: url(#faceGrad);
+    stroke: var(--edge);
+    stroke-width: 3;
+    stroke-linejoin: round;
+  }
+
+  .die .glow {
+    fill: var(--gold);
+    opacity: 0;
+  }
+
+  .die.is-crit20 .edge { stroke: var(--gold); }
+  .die.is-crit20 .tri  { stroke: var(--gold); }
+  .die.is-crit1 .edge  { stroke: var(--red); }
+  .die.is-crit1 .tri   { stroke: var(--red); }
+
+  .die-number {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    font: 800 46px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    letter-spacing: -.02em;
+    color: #fff;
+    text-shadow: 0 2px 0 rgba(29, 18, 90, .55);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .die.is-crit20 .die-number { color: var(--gold); }
+  .die.is-crit1 .die-number  { color: #ffd9dd; }
+
+  /* ---------- ring + sparks ---------- */
+  .ring {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 200px;
+    height: 200px;
+    margin: -100px 0 0 -100px;
+    border-radius: 50%;
+    border: 4px solid var(--gold);
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(.2);
+  }
+
+  .sparks {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .spark {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 8px;
+    height: 8px;
+    margin: -4px 0 0 -4px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 10px var(--gold);
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(var(--a)) translateY(0) scale(1);
+  }
+
+  /* ---------- keyframes (same as dice-demo) ---------- */
+  @keyframes tumble {
+    0% {
+      transform: translate(0, 0) rotate(0deg) scale(1);
+      opacity: 1;
+    }
+    35% {
+      transform: translate(calc(var(--drift, 0px) * .7), -26px) rotate(calc(var(--spin, 1080deg) * .42)) scale(1.06);
+    }
+    70% {
+      transform: translate(calc(var(--drift, 0px) * 1.04), 8px) rotate(calc(var(--spin, 1080deg) * .82)) scale(.97);
+    }
+    100% {
+      transform: translate(calc(var(--drift, 0px) * .9), 0) rotate(var(--spin, 1080deg)) scale(1);
+      opacity: 1;
+    }
+  }
+
+  @keyframes shadowRoll {
+    0%   { transform: translateX(0) scaleX(.55); opacity: .25; }
+    35%  { transform: translateX(calc(var(--drift, 0px) * .7)) scaleX(.3); opacity: .18; }
+    70%  { transform: translateX(calc(var(--drift, 0px) * 1.04)) scaleX(.6); opacity: .3; }
+    100% { transform: translateX(calc(var(--drift, 0px) * .9)) scaleX(.55); opacity: .25; }
+  }
+
+  @keyframes landPop {
+    0%   { transform: translate(calc(var(--drift, 0px) * .9), 0) scale(1); }
+    40%  { transform: translate(calc(var(--drift, 0px) * .9), 0) scale(1.09, .93); }
+    100% { transform: translate(calc(var(--drift, 0px) * .9), 0) scale(1); }
+  }
+
+  @keyframes numberPop {
+    0%   { transform: scale(1.35); }
+    100% { transform: scale(1); }
+  }
+
+  @keyframes ringBurst {
+    0%   { opacity: .95; transform: scale(.25); }
+    100% { opacity: 0; transform: scale(1.9); }
+  }
+
+  @keyframes sparkFly {
+    0%   { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(0) scale(1); }
+    12%  { opacity: 1; }
+    100% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(calc(var(--d, -120px) * -1)) scale(.3); }
+  }
+
+  @keyframes glowPulse {
+    0%   { opacity: 0; }
+    35%  { opacity: .55; }
+    100% { opacity: 0; }
+  }
+
+  .die.is-rolling {
+    will-change: transform;
+    animation: tumble 1150ms cubic-bezier(.22, .7, .24, 1) both;
+  }
+
+  .die-shadow.is-rolling {
+    will-change: transform;
+    animation: shadowRoll 1150ms cubic-bezier(.22, .7, .24, 1) both;
+  }
+
+  .die.is-landed {
+    animation: landPop 480ms cubic-bezier(.34, 1.56, .64, 1) both;
+  }
+
+  .die.is-landed .die-number {
+    animation: numberPop 260ms cubic-bezier(.34, 1.56, .64, 1) both;
+  }
+
+  .tray.is-crit20 .ring,
+  .tray.is-crit1 .ring {
+    animation: ringBurst 700ms cubic-bezier(.2, .7, .3, 1) forwards;
+  }
+
+  .tray.is-crit20 .spark,
+  .tray.is-crit1 .spark {
+    animation: sparkFly 820ms cubic-bezier(.16, .7, .3, 1) forwards;
+  }
+
+  .tray.is-crit20 .spark {
+    background: var(--gold);
+    box-shadow: 0 0 10px var(--gold);
+  }
+
+  .tray.is-crit1 .spark {
+    background: var(--red);
+    box-shadow: 0 0 10px var(--red);
+    --d: -70px;
+  }
+
+  .die.is-crit20 .glow {
+    animation: glowPulse 900ms ease-out both;
+  }
+
+  /* ---------- UI ---------- */
+  .result {
+    min-height: 1.5em;
+    text-align: center;
+    font: 600 18px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .result strong { color: var(--ink); }
+  .result.good,
+  .result.good strong { color: var(--gold); }
+  .result.bad,
+  .result.bad strong { color: var(--red); }
+
+  .roll-btn {
+    appearance: none;
+    border: 0;
+    cursor: pointer;
+    padding: 14px 34px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #8477ff 0%, #5b49e0 100%);
+    color: #fff;
+    font: 700 17px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    letter-spacing: .02em;
+    box-shadow: 0 6px 0 #3a2bb0, 0 12px 26px rgba(70, 54, 196, .5);
+    transition: transform 120ms ease, box-shadow 120ms ease, filter 120ms ease;
+  }
+
+  .roll-btn:hover:not(:disabled) { filter: brightness(1.08); }
+
+  .roll-btn:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #3a2bb0, 0 6px 14px rgba(70, 54, 196, .5);
+  }
+
+  .roll-btn:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+  }
+
+  .roll-btn:disabled {
+    cursor: default;
+    filter: saturate(.55) brightness(.85);
+  }
+
+  .hint {
+    margin: -8px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  @media (max-width: 760px) {
+    .game { grid-template-columns: 1fr; }
+    .log { min-height: 200px; max-height: 280px; }
+  }
+
+  /* ---------- reduced motion ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    .die,
+    .die-shadow,
+    .die-number,
+    .ring,
+    .spark,
+    .die .glow {
+      animation: none !important;
+      transition: none !important;
+    }
+    .roll-btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main class="game">
+  <section class="panel story">
+    <h1>The Cinder Vault</h1>
+    <p class="lede">A short D&amp;D adventure. Each trial is one d20 roll.</p>
+    <div class="log" id="log" role="log" aria-live="polite"></div>
+  </section>
+
+  <section class="panel dice-panel">
+    <div class="check" id="check"></div>
+
+    <div class="tray" id="tray">
+      <div class="die-shadow" id="shadow"></div>
+      <div class="die" id="die" aria-hidden="true">
+        <svg viewBox="-100 -100 200 200" focusable="false">
+          <defs>
+            <linearGradient id="faceGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7d6ff5"/>
+              <stop offset="1" stop-color="#4636c4"/>
+            </linearGradient>
+          </defs>
+          <polygon class="glow" points="0,-93.4 80.9,-46.7 80.9,46.7 0,93.4 -80.9,46.7 -80.9,-46.7"/>
+          <polygon class="tri" points="0,57.7 50,-28.9 -50,-28.9"/>
+          <path class="edge" d="
+            M 0,-93.4 L 80.9,-46.7 L 80.9,46.7 L 0,93.4 L -80.9,46.7 L -80.9,-46.7 Z
+            M 50,-28.9 L 80.9,46.7 M 50,-28.9 L 80.9,-46.7 M 50,-28.9 L 0,-93.4
+            M -50,-28.9 L -80.9,46.7 M -50,-28.9 L -80.9,-46.7 M -50,-28.9 L 0,-93.4
+            M 0,57.7 L 80.9,46.7 M 0,57.7 L -80.9,46.7
+          "/>
+        </svg>
+        <span class="die-number" id="number">20</span>
+      </div>
+      <div class="ring" id="ring"></div>
+      <div class="sparks" id="sparks"></div>
+    </div>
+
+    <div class="result" id="result" role="status" aria-live="polite">Roll the d20 to try.</div>
+
+    <button class="roll-btn" id="rollBtn" type="button">Roll d20</button>
+    <p class="hint">or press Space</p>
+  </section>
+</main>
+
+<script>
+(function () {
+  var tray = document.getElementById('tray');
+  var die = document.getElementById('die');
+  var shadow = document.getElementById('shadow');
+  var number = document.getElementById('number');
+  var result = document.getElementById('result');
+  var btn = document.getElementById('rollBtn');
+  var sparks = document.getElementById('sparks');
+  var checkEl = document.getElementById('check');
+  var log = document.getElementById('log');
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  var SPARK_COUNT = 18;
+  var RESULT_HOLD = 1000; /* the game waits this long after the result is shown */
+
+  for (var i = 0; i < SPARK_COUNT; i++) {
+    var s = document.createElement('span');
+    s.className = 'spark';
+    s.style.setProperty('--a', (i * (360 / SPARK_COUNT)) + 'deg');
+    s.style.setProperty('--d', (i % 2 ? 96 : 128) + 'px');
+    sparks.appendChild(s);
+  }
+
+  /* ---------- adventure ---------- */
+  var scenes = [
+    {
+      skill: 'Stealth', mod: 3, dc: 12,
+      prompt: 'A goblin dozes by the vault door. Slip past it without a sound.',
+      win: 'You slip past the goblin. It never wakes.',
+      lose: 'Your boot snaps a twig. The goblin wakes and shouts, but you dash through the door.'
+    },
+    {
+      skill: 'Athletics', mod: 2, dc: 13,
+      prompt: 'A rope bridge sways over a dark gap. Leap to the far side.',
+      win: 'You land clean on the far side.',
+      lose: 'You slip and catch the ledge by your fingers. You climb up, bruised.'
+    },
+    {
+      skill: 'Arcana', mod: 3, dc: 14,
+      prompt: 'Old runes glow on the vault door. Press the right glyph before the torch dies.',
+      win: 'The right glyph burns bright. The door groans open.',
+      lose: 'You press the wrong glyph. A blast of cold air throws you back.'
+    },
+    {
+      skill: 'Attack', mod: 5, dc: 15,
+      prompt: 'A stone guardian wakes. Strike it before it strikes you.',
+      win: 'Your blow cracks its core. The guardian falls to pieces.',
+      lose: 'Your blade glances off its arm. It hurls you across the hall.'
+    }
+  ];
+
+  var phase = 'idle'; /* idle | rolling | showing */
+  var index = 0;
+  var passes = 0;
+  var flickerTimer = null;
+  var safetyTimer = null;
+  var pendingValue = 1;
+
+  /* ---------- log ---------- */
+  function addEntry(text, cls) {
+    var p = document.createElement('p');
+    p.className = 'entry' + (cls ? ' ' + cls : '');
+    p.textContent = text;
+    log.appendChild(p);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  /* ---------- game ---------- */
+  function beginScene() {
+    var sc = scenes[index];
+    checkEl.textContent = sc.skill + ' check · DC ' + sc.dc + ' · +' + sc.mod;
+    addEntry(sc.prompt, 'prompt');
+    btn.disabled = false;
+    btn.textContent = 'Roll d20';
+  }
+
+  function reset() {
+    phase = 'idle';
+    index = 0;
+    passes = 0;
+    log.innerHTML = '';
+    clearState();
+    number.textContent = '20';
+    result.className = 'result';
+    result.textContent = 'Roll the d20 to try.';
+    addEntry('Torchlight flickers across the old vault door. Four trials stand between you and the Ember Crown.');
+    beginScene();
+  }
+
+  /* The game uses the roll result here, one second after it is shown. */
+  function applyOutcome(value) {
+    if (phase !== 'showing') return;
+    phase = 'idle';
+
+    var sc = scenes[index];
+    var total = value + sc.mod;
+    var ok = value === 20 || (value !== 1 && total >= sc.dc);
+    if (ok) passes++;
+
+    addEntry(sc.skill + ': ' + value + ' + ' + sc.mod + ' = ' + total + ' vs DC ' + sc.dc + ' — ' + (ok ? 'success' : 'failure') + '.', 'roll ' + (ok ? 'good' : 'bad'));
+    addEntry(ok ? sc.win : sc.lose, 'outcome ' + (ok ? 'good' : 'bad'));
+
+    result.className = 'result ' + (ok ? 'good' : 'bad');
+    result.innerHTML = '<strong>' + total + '</strong> vs DC ' + sc.dc + ' — ' + (ok ? 'success' : 'failure');
+
+    index++;
+    if (index < scenes.length) {
+      beginScene();
+      return;
+    }
+
+    addEntry(passes >= 3 ? 'You lift the Ember Crown from the vault. Victory!' : 'The vault stays shut, and you limp away empty-handed. The Crown waits for another hero.', 'end ' + (passes >= 3 ? 'good' : 'bad'));
+    addEntry('You passed ' + passes + ' of ' + scenes.length + ' checks.', 'roll');
+    btn.disabled = false;
+    btn.textContent = 'Play again';
+  }
+
+  /* ---------- dice display ---------- */
+  function clearState() {
+    die.classList.remove('is-rolling', 'is-landed', 'is-crit20', 'is-crit1');
+    shadow.classList.remove('is-rolling');
+    tray.classList.remove('is-crit20', 'is-crit1');
+  }
+
+  /* Shows the result on screen. The game does not use it yet. */
+  function finish(value) {
+    if (phase !== 'rolling') return;
+    phase = 'showing';
+
+    clearState();
+    number.textContent = value;
+    die.classList.add('is-landed');
+    result.className = 'result';
+
+    if (value === 20) {
+      die.classList.add('is-crit20');
+      tray.classList.add('is-crit20');
+      result.className = 'result good';
+      result.textContent = 'Natural 20 — critical success!';
+    } else if (value === 1) {
+      die.classList.add('is-crit1');
+      tray.classList.add('is-crit1');
+      result.className = 'result bad';
+      result.textContent = 'Natural 1 — critical miss.';
+    } else {
+      result.innerHTML = '<strong>' + value + '</strong>';
+    }
+
+    window.setTimeout(function () { applyOutcome(value); }, RESULT_HOLD);
+  }
+
+  function finishRoll() {
+    if (phase !== 'rolling') return;
+    if (flickerTimer !== null) {
+      clearInterval(flickerTimer);
+      flickerTimer = null;
+    }
+    if (safetyTimer !== null) {
+      clearTimeout(safetyTimer);
+      safetyTimer = null;
+    }
+    finish(pendingValue);
+  }
+
+  function roll() {
+    if (phase !== 'idle') return;
+    phase = 'rolling';
+    btn.disabled = true;
+    btn.textContent = 'Rolling…';
+    result.className = 'result';
+    result.textContent = 'Rolling…';
+    clearState();
+
+    pendingValue = 1 + Math.floor(Math.random() * 20);
+    var drift = Math.round(Math.random() * 84 - 42);
+    var spin = (3 + Math.floor(Math.random() * 2)) * 360;
+    tray.style.setProperty('--drift', drift + 'px');
+    tray.style.setProperty('--spin', spin + 'deg');
+    number.textContent = pendingValue;
+
+    if (reduceMotion.matches) {
+      finish(pendingValue);
+      return;
+    }
+
+    /* force reflow so the animation restarts */
+    void die.offsetWidth;
+    die.classList.add('is-rolling');
+    shadow.classList.add('is-rolling');
+
+    flickerTimer = setInterval(function () {
+      number.textContent = 1 + Math.floor(Math.random() * 20);
+    }, 70);
+
+    /* fallback in case animationend does not fire */
+    if (safetyTimer !== null) clearTimeout(safetyTimer);
+    safetyTimer = window.setTimeout(function () {
+      safetyTimer = null;
+      if (phase === 'rolling') finishRoll();
+    }, 1400);
+  }
+
+  die.addEventListener('animationend', function (e) {
+    if (e.animationName === 'tumble') {
+      finishRoll();
+    } else if (e.animationName === 'landPop') {
+      die.classList.remove('is-landed');
+    }
+  });
+
+  function act() {
+    if (phase !== 'idle') return;
+    if (index >= scenes.length) reset();
+    else roll();
+  }
+
+  btn.addEventListener('click', act);
+
+  document.addEventListener('keydown', function (e) {
+    if (e.code !== 'Space' && e.key !== ' ') return;
+    if (document.activeElement === btn) return;
+    e.preventDefault();
+    act();
+  });
+
+  reset();
+})();
+</script>
+</body>
+</html>
