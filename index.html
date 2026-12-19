@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -423,9 +423,161 @@
     color: var(--muted);
   }
 
+  /* ---------- views ---------- */
+  [hidden] { display: none !important; }
+
+  /* ---------- creator ---------- */
+  .creator h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    line-height: 1.15;
+    color: #fff;
+  }
+
+  .field { margin: 0 0 16px; padding: 0; border: 0; min-width: 0; }
+
+  .field > label,
+  .field legend {
+    display: block;
+    padding: 0;
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .field-hint { margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+
+  .field input[type="text"],
+  .field select {
+    width: 100%;
+    background: #201d3b;
+    border: 1px solid #34315e;
+    border-radius: 10px;
+    padding: 10px 12px;
+    color: var(--ink);
+    font: inherit;
+    -webkit-user-select: text;
+    user-select: text;
+  }
+
+  .field input[type="text"]:focus-visible,
+  .field select:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+  }
+
+  .choices { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  .choice {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #34315e;
+    border-radius: 999px;
+    padding: 8px 14px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: border-color 120ms ease, background 120ms ease, color 120ms ease;
+  }
+
+  .choice input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+  }
+
+  .choice:hover { border-color: #4a4680; }
+
+  .choice:has(input:checked) {
+    border-color: var(--edge);
+    background: rgba(132, 119, 255, .18);
+    color: #fff;
+  }
+
+  .choice:focus-within {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+  }
+
+  .class-blurb {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+    min-height: 1.5em;
+  }
+
+  .scores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .score-row { display: grid; gap: 6px; }
+  .score-row label { font-size: 13px; color: var(--muted); }
+
+  .sheet { display: grid; gap: 12px; justify-items: center; }
+
+  .sheet h2 { margin: 0; font-size: 24px; color: #fff; text-align: center; }
+  .sheet-sub { margin: 0; color: var(--muted); }
+
+  .sheet-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sheet-table th {
+    padding: 6px 4px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: left;
+    border-bottom: 1px solid #2c2a4f;
+  }
+
+  .sheet-table td {
+    padding: 8px 4px;
+    border-bottom: 1px solid #2c2a4f;
+  }
+
+  .sheet-table th:not(:first-child),
+  .sheet-table td:not(:first-child) {
+    text-align: right;
+    color: var(--muted);
+  }
+
+  .sheet-table td.is-trained { color: var(--gold); font-weight: 700; }
+
+  .sheet-note {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .btn-ghost {
+    background: #262247;
+    box-shadow: 0 6px 0 #17152e, 0 12px 26px rgba(0, 0, 0, .35);
+  }
+
   @media (max-width: 760px) {
     .game { grid-template-columns: 1fr; }
     .log { min-height: 200px; max-height: 280px; }
+    .scores { grid-template-columns: 1fr; }
   }
 
   /* ---------- reduced motion ---------- */
@@ -440,11 +592,58 @@
       transition: none !important;
     }
     .roll-btn { transition: none; }
+    .choice, .btn-ghost { transition: none; }
   }
 </style>
 </head>
 <body>
-<main class="game">
+<main class="game" id="creatorView">
+  <section class="panel creator">
+    <h1>Make your hero</h1>
+    <p class="lede">Pick a name, a people and a class. Your choices set your four skill bonuses.</p>
+    <form id="creatorForm" novalidate>
+      <div class="field">
+        <label for="charName">Name</label>
+        <input id="charName" name="name" type="text" maxlength="24" autocomplete="off" spellcheck="false" placeholder="Adventurer">
+      </div>
+      <fieldset class="field">
+        <legend>People</legend>
+        <div class="choices" id="speciesChoices"></div>
+      </fieldset>
+      <fieldset class="field">
+        <legend>Class</legend>
+        <div class="choices" id="classChoices"></div>
+        <p class="class-blurb" id="classBlurb"></p>
+      </fieldset>
+      <fieldset class="field">
+        <legend>Ability scores</legend>
+        <p class="field-hint">Assign 15, 13 and 11. A higher score gives a higher bonus.</p>
+        <div class="scores" id="scoreFields"></div>
+      </fieldset>
+    </form>
+  </section>
+
+  <section class="panel sheet">
+    <div class="check">Character sheet</div>
+    <h2 id="sheetTitle"></h2>
+    <p class="sheet-sub" id="sheetSub"></p>
+    <table class="sheet-table">
+      <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Ability</th>
+          <th>Bonus</th>
+          <th>Need</th>
+        </tr>
+      </thead>
+      <tbody id="sheetBody"></tbody>
+    </table>
+    <p class="sheet-note">Need shows the roll you must get on the d20 for that trial.</p>
+    <button class="roll-btn" id="startBtn" type="button">Start adventure</button>
+  </section>
+</main>
+
+<main class="game" id="gameView" hidden>
   <section class="panel story">
     <h1>The Cinder Vault</h1>
     <p class="lede">A short D&amp;D adventure. Each trial is one d20 roll.</p>
@@ -482,11 +681,15 @@
 
     <div class="result" id="result" role="status" aria-live="polite">Roll the d20 to try.</div>
 
-    <button class="roll-btn" id="rollBtn" type="button" aria-describedby="check">Roll d20</button>
+    <div class="actions">
+      <button class="roll-btn" id="rollBtn" type="button" aria-describedby="check">Roll d20</button>
+      <button class="roll-btn btn-ghost" id="newCharBtn" type="button">New character</button>
+    </div>
     <p class="hint">or press Space</p>
   </section>
 </main>
 
+<script src="creator-rules.js"></script>
 <script>
 (function () {
   var tray = document.getElementById('tray');
@@ -499,6 +702,20 @@
   var checkEl = document.getElementById('check');
   var pipsEl = document.getElementById('pips');
   var log = document.getElementById('log');
+  var creatorView = document.getElementById('creatorView');
+  var gameView = document.getElementById('gameView');
+  var creatorForm = document.getElementById('creatorForm');
+  var nameInput = document.getElementById('charName');
+  var speciesChoices = document.getElementById('speciesChoices');
+  var classChoices = document.getElementById('classChoices');
+  var classBlurb = document.getElementById('classBlurb');
+  var scoreFields = document.getElementById('scoreFields');
+  var sheetTitle = document.getElementById('sheetTitle');
+  var sheetSub = document.getElementById('sheetSub');
+  var sheetBody = document.getElementById('sheetBody');
+  var startBtn = document.getElementById('startBtn');
+  var newCharBtn = document.getElementById('newCharBtn');
+  var Rules = window.CreatorRules;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   var SPARK_COUNT = 18;
@@ -515,25 +732,25 @@
   /* ---------- adventure ---------- */
   var scenes = [
     {
-      skill: 'Stealth', mod: 3, dc: 12,
+      skill: 'stealth', dc: 12,
       prompt: 'A goblin dozes by the vault door. Slip past it without a sound.',
       win: 'You slip past the goblin. It never wakes.',
       lose: 'Your boot snaps a twig. The goblin wakes and shouts, but you dash through the door.'
     },
     {
-      skill: 'Athletics', mod: 2, dc: 13,
+      skill: 'athletics', dc: 13,
       prompt: 'A rope bridge sways over a dark gap. Leap to the far side.',
       win: 'You land clean on the far side.',
       lose: 'You slip and catch the ledge by your fingers. You climb up, bruised.'
     },
     {
-      skill: 'Arcana', mod: 3, dc: 14,
+      skill: 'arcana', dc: 14,
       prompt: 'Old runes glow on the vault door. Press the right glyph before the torch dies.',
       win: 'The right glyph burns bright. The door groans open.',
       lose: 'You press the wrong glyph. A blast of cold air throws you back.'
     },
     {
-      skill: 'Attack', mod: 5, dc: 15,
+      skill: 'attack', dc: 15,
       prompt: 'A stone guardian wakes. Strike it before it strikes you.',
       win: 'Your blow cracks its core. The guardian falls to pieces.',
       lose: 'Your blade glances off its arm. It hurls you across the hall.'
@@ -547,7 +764,17 @@
   var playlist = scenes.slice();
   var flickerTimer = null;
   var safetyTimer = null;
+  var outcomeTimer = null;
   var pendingValue = 1;
+  var character = null; /* the character playing the adventure */
+  var mods = null; /* skill bonuses of the character playing */
+  var draft = null; /* the character being built in the creator */
+
+  function cancelTimers() {
+    if (flickerTimer !== null) { clearInterval(flickerTimer); flickerTimer = null; }
+    if (safetyTimer !== null) { clearTimeout(safetyTimer); safetyTimer = null; }
+    if (outcomeTimer !== null) { clearTimeout(outcomeTimer); outcomeTimer = null; }
+  }
 
   /* ---------- log ---------- */
   function addEntry(text, cls) {
@@ -599,28 +826,49 @@
   }
 
   /* ---------- game ---------- */
+  function skillName(skillId) {
+    var skill = findById(Rules.SKILLS, skillId);
+    return skill ? skill.name : String(skillId);
+  }
+
   function beginScene() {
     var sc = playlist[index];
-    var need = Math.max(1, Math.min(20, sc.dc - sc.mod));
-    checkEl.textContent = sc.skill + ' check · DC ' + sc.dc + ' · +' + sc.mod + ' · need ' + need + '+';
+    var need = Rules.checkNeed(sc.dc, sc.mod);
+    checkEl.textContent = skillName(sc.skill) + ' check · DC ' + sc.dc + ' · +' + sc.mod + ' · need ' + need + '+';
     addEntry(sc.prompt, 'prompt');
     btn.disabled = false;
     btn.textContent = 'Roll d20';
     updatePips();
   }
 
+  function startAdventure(ch) {
+    character = ch;
+    mods = Rules.skillMods(ch);
+    creatorView.hidden = true;
+    gameView.hidden = false;
+    reset();
+    btn.focus();
+  }
+
   function reset() {
+    cancelTimers();
     phase = 'idle';
     index = 0;
     passes = 0;
     results = [];
-    playlist = makePlaylist();
+    playlist = makePlaylist().map(function (sc) {
+      var copy = Object.assign({}, sc);
+      copy.mod = mods[sc.skill];
+      return copy;
+    });
     log.innerHTML = '';
     clearState();
     number.textContent = '20';
     result.className = 'result';
     result.textContent = 'Roll the d20 to try.';
-    addEntry('Torchlight flickers across the old vault door. Four trials stand between you and the Ember Crown.');
+    var species = findById(Rules.SPECIES, character.species);
+    var cls = findById(Rules.CLASSES, character.classId);
+    addEntry('Torchlight flickers across the old vault door. ' + character.name + ' the ' + (species ? species.name : '') + ' ' + (cls ? cls.name : '') + ' steps forward. Four trials stand between them and the Ember Crown.');
     beginScene();
   }
 
@@ -635,7 +883,7 @@
     if (ok) passes++;
     results[index] = ok ? 'pass' : 'fail';
 
-    addEntry(sc.skill + ': ' + value + ' + ' + sc.mod + ' = ' + total + ' vs DC ' + sc.dc + ' — ' + (ok ? 'success' : 'failure') + '.', 'roll ' + (ok ? 'good' : 'bad'));
+    addEntry(skillName(sc.skill) + ': ' + value + ' + ' + sc.mod + ' = ' + total + ' vs DC ' + sc.dc + ' — ' + (ok ? 'success' : 'failure') + '.', 'roll ' + (ok ? 'good' : 'bad'));
     addEntry(ok ? sc.win : sc.lose, 'outcome ' + (ok ? 'good' : 'bad'));
 
     result.className = 'result ' + (ok ? 'good' : 'bad');
@@ -685,7 +933,10 @@
       result.innerHTML = '<strong>' + value + '</strong>';
     }
 
-    window.setTimeout(function () { applyOutcome(value); }, RESULT_HOLD);
+    outcomeTimer = window.setTimeout(function () {
+      outcomeTimer = null;
+      applyOutcome(value);
+    }, RESULT_HOLD);
   }
 
   function finishRoll() {
@@ -757,13 +1008,201 @@
 
   document.addEventListener('keydown', function (e) {
     if (e.code !== 'Space' && e.key !== ' ') return;
-    if (document.activeElement === btn) return;
+    if (!creatorView.hidden) return;
+    if (document.activeElement === btn || document.activeElement === newCharBtn) return;
     e.preventDefault();
     act();
   });
 
+  /* ---------- creator ---------- */
+  function findById(list, id) {
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].id === id) return list[i];
+    }
+    return null;
+  }
+
+  function dcOfSkill(skillId) {
+    var skill = findById(Rules.SKILLS, skillId);
+    var idLower = String(skillId).toLowerCase();
+    var nameLower = skill ? skill.name.toLowerCase() : '';
+    for (var i = 0; i < scenes.length; i++) {
+      var s = String(scenes[i].skill).toLowerCase();
+      if (s === idLower || (nameLower && s === nameLower)) return scenes[i].dc;
+    }
+    return 0;
+  }
+
+  function syncChoices(container, value) {
+    var inputs = container.getElementsByTagName('input');
+    for (var i = 0; i < inputs.length; i++) {
+      inputs[i].checked = inputs[i].value === value;
+    }
+  }
+
+  function buildChoices(container, list, fieldName, idPrefix, onPick) {
+    container.innerHTML = '';
+    for (var i = 0; i < list.length; i++) {
+      var item = list[i];
+      var label = document.createElement('label');
+      label.className = 'choice';
+      var input = document.createElement('input');
+      input.type = 'radio';
+      input.name = fieldName;
+      input.value = item.id;
+      input.id = idPrefix + item.id;
+      input.addEventListener('change', onPick);
+      var text = document.createElement('span');
+      text.textContent = item.name;
+      label.appendChild(input);
+      label.appendChild(text);
+      container.appendChild(label);
+    }
+  }
+
+  function renderChoices() {
+    if (!speciesChoices.children.length) {
+      buildChoices(speciesChoices, Rules.SPECIES, 'species', 'species-', function (e) {
+        if (!e.target.checked) return;
+        draft.species = e.target.value;
+        renderSheet();
+      });
+    }
+    if (!classChoices.children.length) {
+      buildChoices(classChoices, Rules.CLASSES, 'classId', 'class-', function (e) {
+        if (!e.target.checked) return;
+        draft.classId = e.target.value;
+        draft.scores = Rules.suggestScores(draft.classId);
+        renderScores();
+        renderBlurb();
+        renderSheet();
+      });
+    }
+    syncChoices(speciesChoices, draft.species);
+    syncChoices(classChoices, draft.classId);
+  }
+
+  function makeScoreSelect(ability) {
+    var select = document.createElement('select');
+    select.id = 'score-' + ability.id;
+    select.setAttribute('data-ability', ability.id);
+    for (var i = 0; i < Rules.ARRAY.length; i++) {
+      var option = document.createElement('option');
+      option.value = String(Rules.ARRAY[i]);
+      option.textContent = String(Rules.ARRAY[i]);
+      if (draft.scores[ability.id] === Rules.ARRAY[i]) option.selected = true;
+      select.appendChild(option);
+    }
+    select.addEventListener('change', function () {
+      draft.scores = Rules.assignScore(draft.scores, ability.id, Number(select.value));
+      renderScores();
+      renderSheet();
+      var again = document.getElementById('score-' + ability.id);
+      if (again) again.focus();
+    });
+    return select;
+  }
+
+  function renderScores() {
+    scoreFields.innerHTML = '';
+    for (var i = 0; i < Rules.ABILITIES.length; i++) {
+      var ability = Rules.ABILITIES[i];
+      var row = document.createElement('div');
+      row.className = 'score-row';
+      var label = document.createElement('label');
+      label.setAttribute('for', 'score-' + ability.id);
+      label.textContent = ability.name + ' (' + ability.short + ')';
+      row.appendChild(label);
+      row.appendChild(makeScoreSelect(ability));
+      scoreFields.appendChild(row);
+    }
+  }
+
+  function renderBlurb() {
+    var cls = findById(Rules.CLASSES, draft.classId);
+    classBlurb.textContent = cls ? cls.blurb : '';
+  }
+
+  function readDraft() {
+    draft.name = nameInput.value;
+    return {
+      name: draft.name,
+      species: draft.species,
+      classId: draft.classId,
+      scores: { str: draft.scores.str, dex: draft.scores.dex, int: draft.scores.int }
+    };
+  }
+
+  function renderSheet() {
+    var species = findById(Rules.SPECIES, draft.species);
+    var cls = findById(Rules.CLASSES, draft.classId);
+    sheetTitle.textContent = Rules.sanitizeName(draft.name);
+    sheetSub.textContent = (species ? species.name : '') + ' ' + (cls ? cls.name : '');
+
+    var mods = Rules.skillMods(draft);
+    sheetBody.innerHTML = '';
+    for (var i = 0; i < Rules.SKILLS.length; i++) {
+      var skill = Rules.SKILLS[i];
+      var mod = mods[skill.id];
+      var ability = findById(Rules.ABILITIES, skill.ability);
+      var trained = cls ? cls.skills.indexOf(skill.id) !== -1 : false;
+
+      var row = document.createElement('tr');
+      var cells = [
+        { text: skill.name },
+        { text: ability ? ability.short : '' },
+        { text: mod >= 0 ? '+' + mod : String(mod), cls: trained ? 'is-trained' : '' },
+        { text: Rules.checkNeed(dcOfSkill(skill.id), mod) + '+' }
+      ];
+      for (var c = 0; c < cells.length; c++) {
+        var td = document.createElement('td');
+        td.textContent = cells[c].text;
+        if (cells[c].cls) td.className = cells[c].cls;
+        row.appendChild(td);
+      }
+      sheetBody.appendChild(row);
+    }
+  }
+
+  function initCreator() {
+    draft = Rules.defaultCharacter();
+    draft.name = '';
+    renderChoices();
+    renderBlurb();
+    renderScores();
+    renderSheet();
+    nameInput.addEventListener('input', function () {
+      draft.name = nameInput.value;
+      renderSheet();
+    });
+  }
+
+  function startFromDraft(e) {
+    if (e && e.preventDefault) e.preventDefault();
+    draft.name = nameInput.value;
+    startAdventure(Object.assign({}, draft, {
+      name: Rules.sanitizeName(draft.name),
+      scores: { str: draft.scores.str, dex: draft.scores.dex, int: draft.scores.int }
+    }));
+  }
+
+  startBtn.addEventListener('click', startFromDraft);
+  creatorForm.addEventListener('submit', startFromDraft);
+
+  function showCreator() {
+    cancelTimers();
+    phase = 'idle';
+    clearState();
+    gameView.hidden = true;
+    creatorView.hidden = false;
+    renderSheet();
+    nameInput.focus();
+  }
+
+  newCharBtn.addEventListener('click', showCreator);
+
   buildPips();
-  reset();
+  initCreator();
 })();
 </script>
 </body>
