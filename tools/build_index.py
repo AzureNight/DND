@@ -12,9 +12,9 @@ Sources:
   Player's Handbook 2024: page numbers come from the PDF's own bookmarks
     (outline). Outline pages are PDF pages; the printed page is PDF page + 1.
   Dungeon Master's Guide 2024: sections come from the printed Contents page;
-    magic items come from tools/dmg_magic_items.json (heading OCR matched
-    to the SRD item names, leftovers checked by eye). PDF page = printed
-    page + 4.
+    magic items come from tools/dmg_magic_items.json. Run tools/gen_dmg_list.py
+    to rebuild that item list from tools/dmg_item_matches.json and the reviewed
+    tables in the script. PDF page = printed page + 4.
 
 Requires: pymupdf, numpy, rapidocr_onnxruntime (OCR runs only if no cache).
 """
