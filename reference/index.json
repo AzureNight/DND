@@ -1,0 +1,5559 @@
+{
+ "generated": "2026-12-19",
+ "note": "Page numbers: 'pdf_page' is the page in the PDF file (what a PDF viewer shows). 'book_page'/'page' is the page number printed in the book. For the Monster Manual, pdf_page = book_page + 3.",
+ "monster_manual": {
+  "file": "reference/Monster-Manual-2024.pdf",
+  "count": 503,
+  "monsters": [
+   {
+    "name": "Aarakocra Aeromancer",
+    "book_page": 10,
+    "pdf_page": 13
+   },
+   {
+    "name": "Aarakocra Skirmisher",
+    "book_page": 10,
+    "pdf_page": 13
+   },
+   {
+    "name": "Aberrant Cultist",
+    "book_page": 86,
+    "pdf_page": 89
+   },
+   {
+    "name": "Aboleth",
+    "book_page": 12,
+    "pdf_page": 15
+   },
+   {
+    "name": "Abominable Yeti",
+    "book_page": 340,
+    "pdf_page": 343
+   },
+   {
+    "name": "Adult Black Dragon",
+    "book_page": 39,
+    "pdf_page": 42
+   },
+   {
+    "name": "Adult Blue Dragon",
+    "book_page": 49,
+    "pdf_page": 52
+   },
+   {
+    "name": "Adult Brass Dragon",
+    "book_page": 55,
+    "pdf_page": 58
+   },
+   {
+    "name": "Adult Bronze Dragon",
+    "book_page": 59,
+    "pdf_page": 62
+   },
+   {
+    "name": "Adult Copper Dragon",
+    "book_page": 79,
+    "pdf_page": 82
+   },
+   {
+    "name": "Adult Gold Dragon",
+    "book_page": 145,
+    "pdf_page": 148
+   },
+   {
+    "name": "Adult Green Dragon",
+    "book_page": 153,
+    "pdf_page": 156
+   },
+   {
+    "name": "Adult Red Dragon",
+    "book_page": 255,
+    "pdf_page": 258
+   },
+   {
+    "name": "Adult Silver Dragon",
+    "book_page": 279,
+    "pdf_page": 282
+   },
+   {
+    "name": "Adult White Dragon",
+    "book_page": 329,
+    "pdf_page": 332
+   },
+   {
+    "name": "Air Elemental",
+    "book_page": 13,
+    "pdf_page": 16
+   },
+   {
+    "name": "Allosaurus",
+    "book_page": 348,
+    "pdf_page": 351
+   },
+   {
+    "name": "Ancient Black Dragon",
+    "book_page": 40,
+    "pdf_page": 43
+   },
+   {
+    "name": "Ancient Blue Dragon",
+    "book_page": 50,
+    "pdf_page": 53
+   },
+   {
+    "name": "Ancient Brass Dragon",
+    "book_page": 56,
+    "pdf_page": 59
+   },
+   {
+    "name": "Ancient Bronze Dragon",
+    "book_page": 60,
+    "pdf_page": 63
+   },
+   {
+    "name": "Ancient Copper Dragon",
+    "book_page": 80,
+    "pdf_page": 83
+   },
+   {
+    "name": "Ancient Gold Dragon",
+    "book_page": 146,
+    "pdf_page": 149
+   },
+   {
+    "name": "Ancient Green Dragon",
+    "book_page": 154,
+    "pdf_page": 157
+   },
+   {
+    "name": "Ancient Red Dragon",
+    "book_page": 256,
+    "pdf_page": 259
+   },
+   {
+    "name": "Ancient Silver Dragon",
+    "book_page": 280,
+    "pdf_page": 283
+   },
+   {
+    "name": "Ancient White Dragon",
+    "book_page": 330,
+    "pdf_page": 333
+   },
+   {
+    "name": "Animal Lord",
+    "book_page": 15,
+    "pdf_page": 18
+   },
+   {
+    "name": "Animated Armor",
+    "book_page": 16,
+    "pdf_page": 19
+   },
+   {
+    "name": "Animated Broom",
+    "book_page": 16,
+    "pdf_page": 19
+   },
+   {
+    "name": "Animated Flying Sword",
+    "book_page": 17,
+    "pdf_page": 20
+   },
+   {
+    "name": "Animated Rug of Smothering",
+    "book_page": 17,
+    "pdf_page": 20
+   },
+   {
+    "name": "Ankheg",
+    "book_page": 18,
+    "pdf_page": 21
+   },
+   {
+    "name": "Ankylosaurus",
+    "book_page": 348,
+    "pdf_page": 351
+   },
+   {
+    "name": "Ape",
+    "book_page": 348,
+    "pdf_page": 351
+   },
+   {
+    "name": "Arcanaloth",
+    "book_page": 19,
+    "pdf_page": 22
+   },
+   {
+    "name": "Arch-hag",
+    "book_page": 21,
+    "pdf_page": 24
+   },
+   {
+    "name": "Archelon",
+    "book_page": 349,
+    "pdf_page": 352
+   },
+   {
+    "name": "Archmage",
+    "book_page": 199,
+    "pdf_page": 202
+   },
+   {
+    "name": "Archpriest",
+    "book_page": 248,
+    "pdf_page": 251
+   },
+   {
+    "name": "Assassin",
+    "book_page": 22,
+    "pdf_page": 25
+   },
+   {
+    "name": "Awakened Shrub",
+    "book_page": 23,
+    "pdf_page": 26
+   },
+   {
+    "name": "Awakened Tree",
+    "book_page": 23,
+    "pdf_page": 26
+   },
+   {
+    "name": "Axe Beak",
+    "book_page": 24,
+    "pdf_page": 27
+   },
+   {
+    "name": "Azer Pyromancer",
+    "book_page": 25,
+    "pdf_page": 28
+   },
+   {
+    "name": "Azer Sentinel",
+    "book_page": 25,
+    "pdf_page": 28
+   },
+   {
+    "name": "Baboon",
+    "book_page": 349,
+    "pdf_page": 352
+   },
+   {
+    "name": "Badger",
+    "book_page": 349,
+    "pdf_page": 352
+   },
+   {
+    "name": "Balor",
+    "book_page": 26,
+    "pdf_page": 29
+   },
+   {
+    "name": "Bandit",
+    "book_page": 27,
+    "pdf_page": 30
+   },
+   {
+    "name": "Bandit Captain",
+    "book_page": 27,
+    "pdf_page": 30
+   },
+   {
+    "name": "Bandit Crime Lord",
+    "book_page": 28,
+    "pdf_page": 31
+   },
+   {
+    "name": "Bandit Deceiver",
+    "book_page": 28,
+    "pdf_page": 31
+   },
+   {
+    "name": "Banshee",
+    "book_page": 29,
+    "pdf_page": 32
+   },
+   {
+    "name": "Barbed Devil",
+    "book_page": 30,
+    "pdf_page": 33
+   },
+   {
+    "name": "Barlgura",
+    "book_page": 31,
+    "pdf_page": 34
+   },
+   {
+    "name": "Basilisk",
+    "book_page": 32,
+    "pdf_page": 35
+   },
+   {
+    "name": "Bat",
+    "book_page": 349,
+    "pdf_page": 352
+   },
+   {
+    "name": "Bearded Devil",
+    "book_page": 33,
+    "pdf_page": 36
+   },
+   {
+    "name": "Behir",
+    "book_page": 34,
+    "pdf_page": 37
+   },
+   {
+    "name": "Beholder",
+    "book_page": 36,
+    "pdf_page": 39
+   },
+   {
+    "name": "Beholder Zombie",
+    "book_page": 347,
+    "pdf_page": 350
+   },
+   {
+    "name": "Berserker",
+    "book_page": 37,
+    "pdf_page": 40
+   },
+   {
+    "name": "Berserker Commander",
+    "book_page": 57,
+    "pdf_page": 60
+   },
+   {
+    "name": "Black Bear",
+    "book_page": 349,
+    "pdf_page": 352
+   },
+   {
+    "name": "Black Dragon Wyrmling",
+    "book_page": 38,
+    "pdf_page": 41
+   },
+   {
+    "name": "Black Pudding",
+    "book_page": 42,
+    "pdf_page": 45
+   },
+   {
+    "name": "Blink Dog",
+    "book_page": 46,
+    "pdf_page": 49
+   },
+   {
+    "name": "Blob of Annihilation",
+    "book_page": 47,
+    "pdf_page": 50
+   },
+   {
+    "name": "Blood Hawk",
+    "book_page": 350,
+    "pdf_page": 353
+   },
+   {
+    "name": "Blue Dragon Wyrmling",
+    "book_page": 48,
+    "pdf_page": 51
+   },
+   {
+    "name": "Blue Slaad",
+    "book_page": 285,
+    "pdf_page": 288
+   },
+   {
+    "name": "Boar",
+    "book_page": 350,
+    "pdf_page": 353
+   },
+   {
+    "name": "Bone Devil",
+    "book_page": 52,
+    "pdf_page": 55
+   },
+   {
+    "name": "Bone Naga",
+    "book_page": 53,
+    "pdf_page": 56
+   },
+   {
+    "name": "Brass Dragon Wyrmling",
+    "book_page": 54,
+    "pdf_page": 57
+   },
+   {
+    "name": "Brazen Gorgon",
+    "book_page": 149,
+    "pdf_page": 152
+   },
+   {
+    "name": "Bronze Dragon Wyrmling",
+    "book_page": 58,
+    "pdf_page": 61
+   },
+   {
+    "name": "Brown Bear",
+    "book_page": 350,
+    "pdf_page": 353
+   },
+   {
+    "name": "Bugbear Stalker",
+    "book_page": 62,
+    "pdf_page": 65
+   },
+   {
+    "name": "Bugbear Warrior",
+    "book_page": 62,
+    "pdf_page": 65
+   },
+   {
+    "name": "Bulette",
+    "book_page": 63,
+    "pdf_page": 66
+   },
+   {
+    "name": "Bulette Pup",
+    "book_page": 63,
+    "pdf_page": 66
+   },
+   {
+    "name": "Bullywug Bog Sage",
+    "book_page": 64,
+    "pdf_page": 67
+   },
+   {
+    "name": "Bullywug Warrior",
+    "book_page": 64,
+    "pdf_page": 67
+   },
+   {
+    "name": "Cambion",
+    "book_page": 65,
+    "pdf_page": 68
+   },
+   {
+    "name": "Camel",
+    "book_page": 351,
+    "pdf_page": 354
+   },
+   {
+    "name": "Carrion Crawler",
+    "book_page": 66,
+    "pdf_page": 69
+   },
+   {
+    "name": "Cat",
+    "book_page": 351,
+    "pdf_page": 354
+   },
+   {
+    "name": "Centaur Trooper",
+    "book_page": 67,
+    "pdf_page": 70
+   },
+   {
+    "name": "Centaur Warden",
+    "book_page": 67,
+    "pdf_page": 70
+   },
+   {
+    "name": "Chain Devil",
+    "book_page": 68,
+    "pdf_page": 71
+   },
+   {
+    "name": "Chasme",
+    "book_page": 69,
+    "pdf_page": 72
+   },
+   {
+    "name": "Chimera",
+    "book_page": 70,
+    "pdf_page": 73
+   },
+   {
+    "name": "Chuul",
+    "book_page": 71,
+    "pdf_page": 74
+   },
+   {
+    "name": "Clay Golem",
+    "book_page": 72,
+    "pdf_page": 75
+   },
+   {
+    "name": "Cloaker",
+    "book_page": 73,
+    "pdf_page": 76
+   },
+   {
+    "name": "Cloud Giant",
+    "book_page": 74,
+    "pdf_page": 77
+   },
+   {
+    "name": "Cockatrice",
+    "book_page": 75,
+    "pdf_page": 78
+   },
+   {
+    "name": "Cockatrice Regent",
+    "book_page": 75,
+    "pdf_page": 78
+   },
+   {
+    "name": "Colossus",
+    "book_page": 76,
+    "pdf_page": 79
+   },
+   {
+    "name": "Commoner",
+    "book_page": 77,
+    "pdf_page": 80
+   },
+   {
+    "name": "Constrictor Snake",
+    "book_page": 351,
+    "pdf_page": 354
+   },
+   {
+    "name": "Copper Dragon Wyrmling",
+    "book_page": 78,
+    "pdf_page": 81
+   },
+   {
+    "name": "Couatl",
+    "book_page": 82,
+    "pdf_page": 85
+   },
+   {
+    "name": "Crab",
+    "book_page": 351,
+    "pdf_page": 354
+   },
+   {
+    "name": "Crawling Claw",
+    "book_page": 83,
+    "pdf_page": 86
+   },
+   {
+    "name": "Crocodile",
+    "book_page": 352,
+    "pdf_page": 355
+   },
+   {
+    "name": "Cultist",
+    "book_page": 84,
+    "pdf_page": 87
+   },
+   {
+    "name": "Cultist Fanatic",
+    "book_page": 85,
+    "pdf_page": 88
+   },
+   {
+    "name": "Cultist Hierophant",
+    "book_page": 85,
+    "pdf_page": 88
+   },
+   {
+    "name": "Cyclops Oracle",
+    "book_page": 88,
+    "pdf_page": 91
+   },
+   {
+    "name": "Cyclops Sentry",
+    "book_page": 88,
+    "pdf_page": 91
+   },
+   {
+    "name": "Dao",
+    "book_page": 89,
+    "pdf_page": 92
+   },
+   {
+    "name": "Darkmantle",
+    "book_page": 90,
+    "pdf_page": 93
+   },
+   {
+    "name": "Death Cultist",
+    "book_page": 86,
+    "pdf_page": 89
+   },
+   {
+    "name": "Death Dog",
+    "book_page": 91,
+    "pdf_page": 94
+   },
+   {
+    "name": "Death Knight",
+    "book_page": 92,
+    "pdf_page": 95
+   },
+   {
+    "name": "Death Knight Aspirant",
+    "book_page": 93,
+    "pdf_page": 96
+   },
+   {
+    "name": "Death Slaad",
+    "book_page": 287,
+    "pdf_page": 290
+   },
+   {
+    "name": "Death Tyrant",
+    "book_page": 95,
+    "pdf_page": 98
+   },
+   {
+    "name": "Deer",
+    "book_page": 352,
+    "pdf_page": 355
+   },
+   {
+    "name": "Demilich",
+    "book_page": 96,
+    "pdf_page": 99
+   },
+   {
+    "name": "Deva",
+    "book_page": 97,
+    "pdf_page": 100
+   },
+   {
+    "name": "Dire Wolf",
+    "book_page": 352,
+    "pdf_page": 355
+   },
+   {
+    "name": "Dire Worg",
+    "book_page": 335,
+    "pdf_page": 338
+   },
+   {
+    "name": "Displacer Beast",
+    "book_page": 98,
+    "pdf_page": 101
+   },
+   {
+    "name": "Djinni",
+    "book_page": 99,
+    "pdf_page": 102
+   },
+   {
+    "name": "Doppelganger",
+    "book_page": 100,
+    "pdf_page": 103
+   },
+   {
+    "name": "Dracolich",
+    "book_page": 102,
+    "pdf_page": 105
+   },
+   {
+    "name": "Draft Horse",
+    "book_page": 352,
+    "pdf_page": 355
+   },
+   {
+    "name": "Dragon Turtle",
+    "book_page": 103,
+    "pdf_page": 106
+   },
+   {
+    "name": "Dretch",
+    "book_page": 104,
+    "pdf_page": 107
+   },
+   {
+    "name": "Drider",
+    "book_page": 105,
+    "pdf_page": 108
+   },
+   {
+    "name": "Druid",
+    "book_page": 106,
+    "pdf_page": 109
+   },
+   {
+    "name": "Dryad",
+    "book_page": 107,
+    "pdf_page": 110
+   },
+   {
+    "name": "Dust Mephit",
+    "book_page": 206,
+    "pdf_page": 209
+   },
+   {
+    "name": "Eagle",
+    "book_page": 353,
+    "pdf_page": 356
+   },
+   {
+    "name": "Earth Elemental",
+    "book_page": 108,
+    "pdf_page": 111
+   },
+   {
+    "name": "Efreeti",
+    "book_page": 109,
+    "pdf_page": 112
+   },
+   {
+    "name": "Elemental Cataclysm",
+    "book_page": 111,
+    "pdf_page": 114
+   },
+   {
+    "name": "Elemental Cultist",
+    "book_page": 87,
+    "pdf_page": 90
+   },
+   {
+    "name": "Elephant",
+    "book_page": 353,
+    "pdf_page": 356
+   },
+   {
+    "name": "Elk",
+    "book_page": 353,
+    "pdf_page": 356
+   },
+   {
+    "name": "Empyrean",
+    "book_page": 113,
+    "pdf_page": 116
+   },
+   {
+    "name": "Empyrean Iota",
+    "book_page": 112,
+    "pdf_page": 115
+   },
+   {
+    "name": "Erinyes",
+    "book_page": 114,
+    "pdf_page": 117
+   },
+   {
+    "name": "Ettercap",
+    "book_page": 115,
+    "pdf_page": 118
+   },
+   {
+    "name": "Ettin",
+    "book_page": 116,
+    "pdf_page": 119
+   },
+   {
+    "name": "Faerie Dragon Adult",
+    "book_page": 117,
+    "pdf_page": 120
+   },
+   {
+    "name": "Faerie Dragon Youth",
+    "book_page": 117,
+    "pdf_page": 120
+   },
+   {
+    "name": "Fiend Cultist",
+    "book_page": 87,
+    "pdf_page": 90
+   },
+   {
+    "name": "Fire Elemental",
+    "book_page": 118,
+    "pdf_page": 121
+   },
+   {
+    "name": "Fire Giant",
+    "book_page": 119,
+    "pdf_page": 122
+   },
+   {
+    "name": "Flameskull",
+    "book_page": 120,
+    "pdf_page": 123
+   },
+   {
+    "name": "Flaming Skeleton",
+    "book_page": 283,
+    "pdf_page": 286
+   },
+   {
+    "name": "Flesh Golem",
+    "book_page": 121,
+    "pdf_page": 124
+   },
+   {
+    "name": "Flumph",
+    "book_page": 122,
+    "pdf_page": 125
+   },
+   {
+    "name": "Flying Snake",
+    "book_page": 353,
+    "pdf_page": 356
+   },
+   {
+    "name": "Fomorian",
+    "book_page": 123,
+    "pdf_page": 126
+   },
+   {
+    "name": "Frog",
+    "book_page": 354,
+    "pdf_page": 357
+   },
+   {
+    "name": "Frost Giant",
+    "book_page": 124,
+    "pdf_page": 127
+   },
+   {
+    "name": "Galeb Duhr",
+    "book_page": 127,
+    "pdf_page": 130
+   },
+   {
+    "name": "Gargoyle",
+    "book_page": 128,
+    "pdf_page": 131
+   },
+   {
+    "name": "Gas Spore Fungus",
+    "book_page": 125,
+    "pdf_page": 128
+   },
+   {
+    "name": "Gelatinous Cube",
+    "book_page": 129,
+    "pdf_page": 132
+   },
+   {
+    "name": "Ghast",
+    "book_page": 130,
+    "pdf_page": 133
+   },
+   {
+    "name": "Ghast Gravecaller",
+    "book_page": 130,
+    "pdf_page": 133
+   },
+   {
+    "name": "Ghost",
+    "book_page": 131,
+    "pdf_page": 134
+   },
+   {
+    "name": "Ghoul",
+    "book_page": 132,
+    "pdf_page": 135
+   },
+   {
+    "name": "Giant Ape",
+    "book_page": 354,
+    "pdf_page": 357
+   },
+   {
+    "name": "Giant Axe Beak",
+    "book_page": 24,
+    "pdf_page": 27
+   },
+   {
+    "name": "Giant Badger",
+    "book_page": 354,
+    "pdf_page": 357
+   },
+   {
+    "name": "Giant Bat",
+    "book_page": 355,
+    "pdf_page": 358
+   },
+   {
+    "name": "Giant Boar",
+    "book_page": 355,
+    "pdf_page": 358
+   },
+   {
+    "name": "Giant Centipede",
+    "book_page": 355,
+    "pdf_page": 358
+   },
+   {
+    "name": "Giant Constrictor Snake",
+    "book_page": 355,
+    "pdf_page": 358
+   },
+   {
+    "name": "Giant Crab",
+    "book_page": 356,
+    "pdf_page": 359
+   },
+   {
+    "name": "Giant Crocodile",
+    "book_page": 356,
+    "pdf_page": 359
+   },
+   {
+    "name": "Giant Eagle",
+    "book_page": 356,
+    "pdf_page": 359
+   },
+   {
+    "name": "Giant Elk",
+    "book_page": 356,
+    "pdf_page": 359
+   },
+   {
+    "name": "Giant Fire Beetle",
+    "book_page": 357,
+    "pdf_page": 360
+   },
+   {
+    "name": "Giant Frog",
+    "book_page": 357,
+    "pdf_page": 360
+   },
+   {
+    "name": "Giant Goat",
+    "book_page": 357,
+    "pdf_page": 360
+   },
+   {
+    "name": "Giant Hyena",
+    "book_page": 357,
+    "pdf_page": 360
+   },
+   {
+    "name": "Giant Lizard",
+    "book_page": 358,
+    "pdf_page": 361
+   },
+   {
+    "name": "Giant Octopus",
+    "book_page": 358,
+    "pdf_page": 361
+   },
+   {
+    "name": "Giant Owl",
+    "book_page": 358,
+    "pdf_page": 361
+   },
+   {
+    "name": "Giant Rat",
+    "book_page": 358,
+    "pdf_page": 361
+   },
+   {
+    "name": "Giant Scorpion",
+    "book_page": 359,
+    "pdf_page": 362
+   },
+   {
+    "name": "Giant Seahorse",
+    "book_page": 359,
+    "pdf_page": 362
+   },
+   {
+    "name": "Giant Shark",
+    "book_page": 359,
+    "pdf_page": 362
+   },
+   {
+    "name": "Giant Spider",
+    "book_page": 359,
+    "pdf_page": 362
+   },
+   {
+    "name": "Giant Squid",
+    "book_page": 360,
+    "pdf_page": 363
+   },
+   {
+    "name": "Giant Toad",
+    "book_page": 360,
+    "pdf_page": 363
+   },
+   {
+    "name": "Giant Venomous Snake",
+    "book_page": 361,
+    "pdf_page": 364
+   },
+   {
+    "name": "Giant Vulture",
+    "book_page": 361,
+    "pdf_page": 364
+   },
+   {
+    "name": "Giant Wasp",
+    "book_page": 361,
+    "pdf_page": 364
+   },
+   {
+    "name": "Giant Weasel",
+    "book_page": 361,
+    "pdf_page": 364
+   },
+   {
+    "name": "Giant Wolf Spider",
+    "book_page": 362,
+    "pdf_page": 365
+   },
+   {
+    "name": "Gibbering Mouther",
+    "book_page": 133,
+    "pdf_page": 136
+   },
+   {
+    "name": "Githyanki Dracomancer",
+    "book_page": 135,
+    "pdf_page": 138
+   },
+   {
+    "name": "Githyanki Knight",
+    "book_page": 135,
+    "pdf_page": 138
+   },
+   {
+    "name": "Githyanki Warrior",
+    "book_page": 134,
+    "pdf_page": 137
+   },
+   {
+    "name": "Githzerai Monk",
+    "book_page": 136,
+    "pdf_page": 139
+   },
+   {
+    "name": "Githzerai Psion",
+    "book_page": 137,
+    "pdf_page": 140
+   },
+   {
+    "name": "Githzerai Zerth",
+    "book_page": 137,
+    "pdf_page": 140
+   },
+   {
+    "name": "Glabrezu",
+    "book_page": 138,
+    "pdf_page": 141
+   },
+   {
+    "name": "Gladiator",
+    "book_page": 139,
+    "pdf_page": 142
+   },
+   {
+    "name": "Gnoll Demoniac",
+    "book_page": 141,
+    "pdf_page": 144
+   },
+   {
+    "name": "Gnoll Fang of Yeenoghu",
+    "book_page": 141,
+    "pdf_page": 144
+   },
+   {
+    "name": "Gnoll Pack Lord",
+    "book_page": 140,
+    "pdf_page": 143
+   },
+   {
+    "name": "Gnoll Warrior",
+    "book_page": 140,
+    "pdf_page": 143
+   },
+   {
+    "name": "Goat",
+    "book_page": 362,
+    "pdf_page": 365
+   },
+   {
+    "name": "Goblin Boss",
+    "book_page": 143,
+    "pdf_page": 146
+   },
+   {
+    "name": "Goblin Hexer",
+    "book_page": 143,
+    "pdf_page": 146
+   },
+   {
+    "name": "Goblin Minion",
+    "book_page": 142,
+    "pdf_page": 145
+   },
+   {
+    "name": "Goblin Warrior",
+    "book_page": 142,
+    "pdf_page": 145
+   },
+   {
+    "name": "Gold Dragon Wyrmling",
+    "book_page": 144,
+    "pdf_page": 147
+   },
+   {
+    "name": "Gorgon",
+    "book_page": 148,
+    "pdf_page": 151
+   },
+   {
+    "name": "Goristro",
+    "book_page": 150,
+    "pdf_page": 153
+   },
+   {
+    "name": "Graveyard Revenant",
+    "book_page": 260,
+    "pdf_page": 263
+   },
+   {
+    "name": "Gray Ooze",
+    "book_page": 151,
+    "pdf_page": 154
+   },
+   {
+    "name": "Gray Slaad",
+    "book_page": 286,
+    "pdf_page": 289
+   },
+   {
+    "name": "Green Dragon Wyrmling",
+    "book_page": 152,
+    "pdf_page": 155
+   },
+   {
+    "name": "Green Hag",
+    "book_page": 156,
+    "pdf_page": 159
+   },
+   {
+    "name": "Green Slaad",
+    "book_page": 286,
+    "pdf_page": 289
+   },
+   {
+    "name": "Grell",
+    "book_page": 157,
+    "pdf_page": 160
+   },
+   {
+    "name": "Grick",
+    "book_page": 158,
+    "pdf_page": 161
+   },
+   {
+    "name": "Grick Ancient",
+    "book_page": 158,
+    "pdf_page": 161
+   },
+   {
+    "name": "Griffon",
+    "book_page": 159,
+    "pdf_page": 162
+   },
+   {
+    "name": "Grimlock",
+    "book_page": 160,
+    "pdf_page": 163
+   },
+   {
+    "name": "Guard",
+    "book_page": 162,
+    "pdf_page": 165
+   },
+   {
+    "name": "Guard Captain",
+    "book_page": 162,
+    "pdf_page": 165
+   },
+   {
+    "name": "Guardian Naga",
+    "book_page": 161,
+    "pdf_page": 164
+   },
+   {
+    "name": "Gulthias Blight",
+    "book_page": 45,
+    "pdf_page": 48
+   },
+   {
+    "name": "Half-Dragon",
+    "book_page": 163,
+    "pdf_page": 166
+   },
+   {
+    "name": "Harpy",
+    "book_page": 164,
+    "pdf_page": 167
+   },
+   {
+    "name": "Haunting Revenant",
+    "book_page": 260,
+    "pdf_page": 263
+   },
+   {
+    "name": "Hawk",
+    "book_page": 362,
+    "pdf_page": 365
+   },
+   {
+    "name": "Hell Hound",
+    "book_page": 165,
+    "pdf_page": 168
+   },
+   {
+    "name": "Helmed Horror",
+    "book_page": 166,
+    "pdf_page": 169
+   },
+   {
+    "name": "Hezrou",
+    "book_page": 167,
+    "pdf_page": 170
+   },
+   {
+    "name": "Hill Giant",
+    "book_page": 168,
+    "pdf_page": 171
+   },
+   {
+    "name": "Hippogriff",
+    "book_page": 169,
+    "pdf_page": 172
+   },
+   {
+    "name": "Hippopotamus",
+    "book_page": 362,
+    "pdf_page": 365
+   },
+   {
+    "name": "Hobgoblin Captain",
+    "book_page": 171,
+    "pdf_page": 174
+   },
+   {
+    "name": "Hobgoblin Warlord",
+    "book_page": 171,
+    "pdf_page": 174
+   },
+   {
+    "name": "Hobgoblin Warrior",
+    "book_page": 170,
+    "pdf_page": 173
+   },
+   {
+    "name": "Homunculus",
+    "book_page": 172,
+    "pdf_page": 175
+   },
+   {
+    "name": "Hook Horror",
+    "book_page": 173,
+    "pdf_page": 176
+   },
+   {
+    "name": "Horned Devil",
+    "book_page": 174,
+    "pdf_page": 177
+   },
+   {
+    "name": "Hunter Shark",
+    "book_page": 363,
+    "pdf_page": 366
+   },
+   {
+    "name": "Hydra",
+    "book_page": 175,
+    "pdf_page": 178
+   },
+   {
+    "name": "Hyena",
+    "book_page": 363,
+    "pdf_page": 366
+   },
+   {
+    "name": "Ice Devil",
+    "book_page": 176,
+    "pdf_page": 179
+   },
+   {
+    "name": "Ice Mephit",
+    "book_page": 206,
+    "pdf_page": 209
+   },
+   {
+    "name": "Imp",
+    "book_page": 177,
+    "pdf_page": 180
+   },
+   {
+    "name": "Incubus",
+    "book_page": 178,
+    "pdf_page": 181
+   },
+   {
+    "name": "Intellect Devourer",
+    "book_page": 179,
+    "pdf_page": 182
+   },
+   {
+    "name": "Invisible Stalker",
+    "book_page": 180,
+    "pdf_page": 183
+   },
+   {
+    "name": "Iron Golem",
+    "book_page": 181,
+    "pdf_page": 184
+   },
+   {
+    "name": "Jackal",
+    "book_page": 364,
+    "pdf_page": 367
+   },
+   {
+    "name": "Jackalwere",
+    "book_page": 182,
+    "pdf_page": 185
+   },
+   {
+    "name": "Juvenile Shadow Dragon",
+    "book_page": 275,
+    "pdf_page": 278
+   },
+   {
+    "name": "Kenku",
+    "book_page": 183,
+    "pdf_page": 186
+   },
+   {
+    "name": "Killer Whale",
+    "book_page": 364,
+    "pdf_page": 367
+   },
+   {
+    "name": "Knight",
+    "book_page": 184,
+    "pdf_page": 187
+   },
+   {
+    "name": "Kobold Warrior",
+    "book_page": 185,
+    "pdf_page": 188
+   },
+   {
+    "name": "Kraken",
+    "book_page": 187,
+    "pdf_page": 190
+   },
+   {
+    "name": "Kuo-toa",
+    "book_page": 189,
+    "pdf_page": 192
+   },
+   {
+    "name": "Kuo-toa Archpriest",
+    "book_page": 191,
+    "pdf_page": 194
+   },
+   {
+    "name": "Kuo-toa Monitor",
+    "book_page": 190,
+    "pdf_page": 193
+   },
+   {
+    "name": "Kuo-toa Whip",
+    "book_page": 190,
+    "pdf_page": 193
+   },
+   {
+    "name": "Lacedon Ghoul",
+    "book_page": 132,
+    "pdf_page": 135
+   },
+   {
+    "name": "Lamia",
+    "book_page": 192,
+    "pdf_page": 195
+   },
+   {
+    "name": "Larva",
+    "book_page": 193,
+    "pdf_page": 196
+   },
+   {
+    "name": "Lemure",
+    "book_page": 194,
+    "pdf_page": 197
+   },
+   {
+    "name": "Lich",
+    "book_page": 196,
+    "pdf_page": 199
+   },
+   {
+    "name": "Lion",
+    "book_page": 364,
+    "pdf_page": 367
+   },
+   {
+    "name": "Lizard",
+    "book_page": 364,
+    "pdf_page": 367
+   },
+   {
+    "name": "Lizardfolk Geomancer",
+    "book_page": 197,
+    "pdf_page": 200
+   },
+   {
+    "name": "Lizardfolk Sovereign",
+    "book_page": 197,
+    "pdf_page": 200
+   },
+   {
+    "name": "Mage",
+    "book_page": 199,
+    "pdf_page": 202
+   },
+   {
+    "name": "Mage Apprentice",
+    "book_page": 198,
+    "pdf_page": 201
+   },
+   {
+    "name": "Magma Mephit",
+    "book_page": 207,
+    "pdf_page": 210
+   },
+   {
+    "name": "Magmin",
+    "book_page": 200,
+    "pdf_page": 203
+   },
+   {
+    "name": "Mammoth",
+    "book_page": 365,
+    "pdf_page": 368
+   },
+   {
+    "name": "Manes",
+    "book_page": 201,
+    "pdf_page": 204
+   },
+   {
+    "name": "Manes Vaporspawn",
+    "book_page": 201,
+    "pdf_page": 204
+   },
+   {
+    "name": "Manticore",
+    "book_page": 202,
+    "pdf_page": 205
+   },
+   {
+    "name": "Marid",
+    "book_page": 203,
+    "pdf_page": 206
+   },
+   {
+    "name": "Marilith",
+    "book_page": 204,
+    "pdf_page": 207
+   },
+   {
+    "name": "Mastiff",
+    "book_page": 365,
+    "pdf_page": 368
+   },
+   {
+    "name": "Medusa",
+    "book_page": 205,
+    "pdf_page": 208
+   },
+   {
+    "name": "Merfolk Skirmisher",
+    "book_page": 209,
+    "pdf_page": 212
+   },
+   {
+    "name": "Merfolk Wavebender",
+    "book_page": 209,
+    "pdf_page": 212
+   },
+   {
+    "name": "Merrow",
+    "book_page": 210,
+    "pdf_page": 213
+   },
+   {
+    "name": "Mezzoloth",
+    "book_page": 211,
+    "pdf_page": 214
+   },
+   {
+    "name": "Mimic",
+    "book_page": 212,
+    "pdf_page": 215
+   },
+   {
+    "name": "Mind Flayer",
+    "book_page": 214,
+    "pdf_page": 217
+   },
+   {
+    "name": "Mind Flayer Arcanist",
+    "book_page": 214,
+    "pdf_page": 217
+   },
+   {
+    "name": "Minotaur of Baphomet",
+    "book_page": 215,
+    "pdf_page": 218
+   },
+   {
+    "name": "Minotaur Skeleton",
+    "book_page": 283,
+    "pdf_page": 286
+   },
+   {
+    "name": "Modron Duodrone",
+    "book_page": 217,
+    "pdf_page": 220
+   },
+   {
+    "name": "Modron Monodrone",
+    "book_page": 216,
+    "pdf_page": 219
+   },
+   {
+    "name": "Modron Pentadrone",
+    "book_page": 218,
+    "pdf_page": 221
+   },
+   {
+    "name": "Modron Quadrone",
+    "book_page": 218,
+    "pdf_page": 221
+   },
+   {
+    "name": "Modron Tridrone",
+    "book_page": 217,
+    "pdf_page": 220
+   },
+   {
+    "name": "Mud Mephit",
+    "book_page": 207,
+    "pdf_page": 210
+   },
+   {
+    "name": "Mule",
+    "book_page": 365,
+    "pdf_page": 368
+   },
+   {
+    "name": "Mummy",
+    "book_page": 219,
+    "pdf_page": 222
+   },
+   {
+    "name": "Mummy Lord",
+    "book_page": 221,
+    "pdf_page": 224
+   },
+   {
+    "name": "Myconid Adult",
+    "book_page": 223,
+    "pdf_page": 226
+   },
+   {
+    "name": "Myconid Sovereign",
+    "book_page": 223,
+    "pdf_page": 226
+   },
+   {
+    "name": "Myconid Spore Servant",
+    "book_page": 223,
+    "pdf_page": 226
+   },
+   {
+    "name": "Myconid Sprout",
+    "book_page": 222,
+    "pdf_page": 225
+   },
+   {
+    "name": "Nalfeshnee",
+    "book_page": 224,
+    "pdf_page": 227
+   },
+   {
+    "name": "Needle Blight",
+    "book_page": 43,
+    "pdf_page": 46
+   },
+   {
+    "name": "Night Hag",
+    "book_page": 225,
+    "pdf_page": 228
+   },
+   {
+    "name": "Nightmare",
+    "book_page": 226,
+    "pdf_page": 229
+   },
+   {
+    "name": "Noble",
+    "book_page": 227,
+    "pdf_page": 230
+   },
+   {
+    "name": "Noble Prodigy",
+    "book_page": 227,
+    "pdf_page": 230
+   },
+   {
+    "name": "Nothic",
+    "book_page": 228,
+    "pdf_page": 231
+   },
+   {
+    "name": "Nycaloth",
+    "book_page": 229,
+    "pdf_page": 232
+   },
+   {
+    "name": "Ochre Jelly",
+    "book_page": 230,
+    "pdf_page": 233
+   },
+   {
+    "name": "Octopus",
+    "book_page": 365,
+    "pdf_page": 368
+   },
+   {
+    "name": "Ogre",
+    "book_page": 231,
+    "pdf_page": 234
+   },
+   {
+    "name": "Ogre Zombie",
+    "book_page": 346,
+    "pdf_page": 349
+   },
+   {
+    "name": "Ogrillon Ogre",
+    "book_page": 231,
+    "pdf_page": 234
+   },
+   {
+    "name": "Oni",
+    "book_page": 232,
+    "pdf_page": 235
+   },
+   {
+    "name": "Otyugh",
+    "book_page": 233,
+    "pdf_page": 236
+   },
+   {
+    "name": "Owl",
+    "book_page": 366,
+    "pdf_page": 369
+   },
+   {
+    "name": "Owlbear",
+    "book_page": 234,
+    "pdf_page": 237
+   },
+   {
+    "name": "Panther",
+    "book_page": 366,
+    "pdf_page": 369
+   },
+   {
+    "name": "Pegasus",
+    "book_page": 235,
+    "pdf_page": 238
+   },
+   {
+    "name": "Performer",
+    "book_page": 236,
+    "pdf_page": 239
+   },
+   {
+    "name": "Performer Legend",
+    "book_page": 237,
+    "pdf_page": 240
+   },
+   {
+    "name": "Performer Maestro",
+    "book_page": 237,
+    "pdf_page": 240
+   },
+   {
+    "name": "Peryton",
+    "book_page": 238,
+    "pdf_page": 241
+   },
+   {
+    "name": "Phase Spider",
+    "book_page": 239,
+    "pdf_page": 242
+   },
+   {
+    "name": "Piercer",
+    "book_page": 240,
+    "pdf_page": 243
+   },
+   {
+    "name": "Piranha",
+    "book_page": 366,
+    "pdf_page": 369
+   },
+   {
+    "name": "Pirate",
+    "book_page": 241,
+    "pdf_page": 244
+   },
+   {
+    "name": "Pirate Admiral",
+    "book_page": 242,
+    "pdf_page": 245
+   },
+   {
+    "name": "Pirate Captain",
+    "book_page": 242,
+    "pdf_page": 245
+   },
+   {
+    "name": "Pit Fiend",
+    "book_page": 243,
+    "pdf_page": 246
+   },
+   {
+    "name": "Pixie",
+    "book_page": 244,
+    "pdf_page": 247
+   },
+   {
+    "name": "Pixie Wonderbringer",
+    "book_page": 244,
+    "pdf_page": 247
+   },
+   {
+    "name": "Planetar",
+    "book_page": 245,
+    "pdf_page": 248
+   },
+   {
+    "name": "Plesiosaurus",
+    "book_page": 366,
+    "pdf_page": 369
+   },
+   {
+    "name": "Polar Bear",
+    "book_page": 367,
+    "pdf_page": 370
+   },
+   {
+    "name": "Poltergeist",
+    "book_page": 246,
+    "pdf_page": 249
+   },
+   {
+    "name": "Pony",
+    "book_page": 367,
+    "pdf_page": 370
+   },
+   {
+    "name": "Priest",
+    "book_page": 248,
+    "pdf_page": 251
+   },
+   {
+    "name": "Priest Acolyte",
+    "book_page": 247,
+    "pdf_page": 250
+   },
+   {
+    "name": "Primeval Owlbear",
+    "book_page": 234,
+    "pdf_page": 237
+   },
+   {
+    "name": "Pseudodragon",
+    "book_page": 249,
+    "pdf_page": 252
+   },
+   {
+    "name": "Psychic Gray Ooze",
+    "book_page": 15,
+    "pdf_page": 18
+   },
+   {
+    "name": "Pteranodon",
+    "book_page": 367,
+    "pdf_page": 370
+   },
+   {
+    "name": "Purple Worm",
+    "book_page": 250,
+    "pdf_page": 253
+   },
+   {
+    "name": "Quaggoth",
+    "book_page": 251,
+    "pdf_page": 254
+   },
+   {
+    "name": "Quaggoth Thonot",
+    "book_page": 251,
+    "pdf_page": 254
+   },
+   {
+    "name": "Quasit",
+    "book_page": 252,
+    "pdf_page": 255
+   },
+   {
+    "name": "Questing Knight",
+    "book_page": 184,
+    "pdf_page": 187
+   },
+   {
+    "name": "Rakshasa",
+    "book_page": 253,
+    "pdf_page": 256
+   },
+   {
+    "name": "Rat",
+    "book_page": 367,
+    "pdf_page": 370
+   },
+   {
+    "name": "Raven",
+    "book_page": 368,
+    "pdf_page": 371
+   },
+   {
+    "name": "Red Dragon Wyrm ling",
+    "book_page": 254,
+    "pdf_page": 257
+   },
+   {
+    "name": "Red Slaad",
+    "book_page": 285,
+    "pdf_page": 288
+   },
+   {
+    "name": "Reef Shark",
+    "book_page": 368,
+    "pdf_page": 371
+   },
+   {
+    "name": "Remorhaz",
+    "book_page": 258,
+    "pdf_page": 261
+   },
+   {
+    "name": "Revenant",
+    "book_page": 259,
+    "pdf_page": 262
+   },
+   {
+    "name": "Rhinoceros",
+    "book_page": 368,
+    "pdf_page": 371
+   },
+   {
+    "name": "Riding Horse",
+    "book_page": 368,
+    "pdf_page": 371
+   },
+   {
+    "name": "Roc",
+    "book_page": 261,
+    "pdf_page": 264
+   },
+   {
+    "name": "Roper",
+    "book_page": 262,
+    "pdf_page": 265
+   },
+   {
+    "name": "Rust Monster",
+    "book_page": 263,
+    "pdf_page": 266
+   },
+   {
+    "name": "Saber-Toothed Tiger",
+    "book_page": 369,
+    "pdf_page": 372
+   },
+   {
+    "name": "Sahuagin Baron",
+    "book_page": 265,
+    "pdf_page": 268
+   },
+   {
+    "name": "Sahuagin Priest",
+    "book_page": 265,
+    "pdf_page": 268
+   },
+   {
+    "name": "Sahuagin Warrior",
+    "book_page": 264,
+    "pdf_page": 267
+   },
+   {
+    "name": "Salamander",
+    "book_page": 267,
+    "pdf_page": 270
+   },
+   {
+    "name": "Salamander Fire Snake",
+    "book_page": 266,
+    "pdf_page": 269
+   },
+   {
+    "name": "Salamander Inferno Master",
+    "book_page": 267,
+    "pdf_page": 270
+   },
+   {
+    "name": "Satyr",
+    "book_page": 268,
+    "pdf_page": 271
+   },
+   {
+    "name": "Satyr Revelmaster",
+    "book_page": 268,
+    "pdf_page": 271
+   },
+   {
+    "name": "Scarecrow",
+    "book_page": 269,
+    "pdf_page": 272
+   },
+   {
+    "name": "Scorpion",
+    "book_page": 369,
+    "pdf_page": 372
+   },
+   {
+    "name": "Scout",
+    "book_page": 270,
+    "pdf_page": 273
+   },
+   {
+    "name": "Scout Captain",
+    "book_page": 270,
+    "pdf_page": 273
+   },
+   {
+    "name": "Sea Hag",
+    "book_page": 271,
+    "pdf_page": 274
+   },
+   {
+    "name": "Seahorse",
+    "book_page": 369,
+    "pdf_page": 372
+   },
+   {
+    "name": "Shadow",
+    "book_page": 272,
+    "pdf_page": 275
+   },
+   {
+    "name": "Shadow Demon",
+    "book_page": 273,
+    "pdf_page": 276
+   },
+   {
+    "name": "Shadow Dragon",
+    "book_page": 275,
+    "pdf_page": 278
+   },
+   {
+    "name": "Shambling Mound",
+    "book_page": 276,
+    "pdf_page": 279
+   },
+   {
+    "name": "Shield Guardian",
+    "book_page": 277,
+    "pdf_page": 280
+   },
+   {
+    "name": "Shrieker Fungus",
+    "book_page": 125,
+    "pdf_page": 128
+   },
+   {
+    "name": "Silver Dragon Wyrmling",
+    "book_page": 278,
+    "pdf_page": 281
+   },
+   {
+    "name": "Skeleton",
+    "book_page": 282,
+    "pdf_page": 285
+   },
+   {
+    "name": "Slaad Tadpole",
+    "book_page": 284,
+    "pdf_page": 287
+   },
+   {
+    "name": "Smoke Mephit",
+    "book_page": 208,
+    "pdf_page": 211
+   },
+   {
+    "name": "Solar",
+    "book_page": 288,
+    "pdf_page": 291
+   },
+   {
+    "name": "Spectator",
+    "book_page": 289,
+    "pdf_page": 292
+   },
+   {
+    "name": "Specter",
+    "book_page": 290,
+    "pdf_page": 293
+   },
+   {
+    "name": "Sphinx of Lore",
+    "book_page": 293,
+    "pdf_page": 296
+   },
+   {
+    "name": "Sphinx of Secrets",
+    "book_page": 292,
+    "pdf_page": 295
+   },
+   {
+    "name": "Sphinx of Valor",
+    "book_page": 294,
+    "pdf_page": 297
+   },
+   {
+    "name": "Sphinx of Wonder",
+    "book_page": 291,
+    "pdf_page": 294
+   },
+   {
+    "name": "Spider",
+    "book_page": 369,
+    "pdf_page": 372
+   },
+   {
+    "name": "Spined Devil",
+    "book_page": 296,
+    "pdf_page": 299
+   },
+   {
+    "name": "Spirit Naga",
+    "book_page": 297,
+    "pdf_page": 300
+   },
+   {
+    "name": "Sprite",
+    "book_page": 298,
+    "pdf_page": 301
+   },
+   {
+    "name": "Spy",
+    "book_page": 295,
+    "pdf_page": 298
+   },
+   {
+    "name": "Spy Master",
+    "book_page": 295,
+    "pdf_page": 298
+   },
+   {
+    "name": "Steam Mephit",
+    "book_page": 208,
+    "pdf_page": 211
+   },
+   {
+    "name": "Stirge",
+    "book_page": 299,
+    "pdf_page": 302
+   },
+   {
+    "name": "Stone Giant",
+    "book_page": 300,
+    "pdf_page": 303
+   },
+   {
+    "name": "Stone Golem",
+    "book_page": 301,
+    "pdf_page": 304
+   },
+   {
+    "name": "Storm Giant",
+    "book_page": 302,
+    "pdf_page": 305
+   },
+   {
+    "name": "Succubus",
+    "book_page": 303,
+    "pdf_page": 306
+   },
+   {
+    "name": "Swarm of Bats",
+    "book_page": 370,
+    "pdf_page": 373
+   },
+   {
+    "name": "Swarm of Crawling Claws",
+    "book_page": 83,
+    "pdf_page": 86
+   },
+   {
+    "name": "Swarm of Dretches",
+    "book_page": 104,
+    "pdf_page": 107
+   },
+   {
+    "name": "Swarm of Insects",
+    "book_page": 370,
+    "pdf_page": 373
+   },
+   {
+    "name": "Swarm of Larvae",
+    "book_page": 193,
+    "pdf_page": 196
+   },
+   {
+    "name": "Swarm of Lemures",
+    "book_page": 194,
+    "pdf_page": 197
+   },
+   {
+    "name": "Swarm of Piranhas",
+    "book_page": 370,
+    "pdf_page": 373
+   },
+   {
+    "name": "Swarm of Rats",
+    "book_page": 370,
+    "pdf_page": 373
+   },
+   {
+    "name": "Swarm of Ravens",
+    "book_page": 371,
+    "pdf_page": 374
+   },
+   {
+    "name": "Swarm of Stirges",
+    "book_page": 299,
+    "pdf_page": 302
+   },
+   {
+    "name": "Swarm of Venomous Snakes",
+    "book_page": 371,
+    "pdf_page": 374
+   },
+   {
+    "name": "Tarrasque",
+    "book_page": 305,
+    "pdf_page": 308
+   },
+   {
+    "name": "Thri-kreen Marauder",
+    "book_page": 306,
+    "pdf_page": 309
+   },
+   {
+    "name": "Thri-kreen Psion",
+    "book_page": 306,
+    "pdf_page": 309
+   },
+   {
+    "name": "Tiger",
+    "book_page": 371,
+    "pdf_page": 374
+   },
+   {
+    "name": "Tough",
+    "book_page": 307,
+    "pdf_page": 310
+   },
+   {
+    "name": "Tough Boss",
+    "book_page": 307,
+    "pdf_page": 310
+   },
+   {
+    "name": "Treant",
+    "book_page": 308,
+    "pdf_page": 311
+   },
+   {
+    "name": "Tree Blight",
+    "book_page": 44,
+    "pdf_page": 47
+   },
+   {
+    "name": "Triceratops",
+    "book_page": 372,
+    "pdf_page": 375
+   },
+   {
+    "name": "Troglodyte",
+    "book_page": 309,
+    "pdf_page": 312
+   },
+   {
+    "name": "Troll",
+    "book_page": 310,
+    "pdf_page": 313
+   },
+   {
+    "name": "Troll Limb",
+    "book_page": 310,
+    "pdf_page": 313
+   },
+   {
+    "name": "Twig Blight",
+    "book_page": 43,
+    "pdf_page": 46
+   },
+   {
+    "name": "Tyrannosaurus Rex",
+    "book_page": 372,
+    "pdf_page": 375
+   },
+   {
+    "name": "Ultroloth",
+    "book_page": 311,
+    "pdf_page": 314
+   },
+   {
+    "name": "Umber Hulk",
+    "book_page": 312,
+    "pdf_page": 315
+   },
+   {
+    "name": "Unicorn",
+    "book_page": 313,
+    "pdf_page": 316
+   },
+   {
+    "name": "Vampire",
+    "book_page": 317,
+    "pdf_page": 320
+   },
+   {
+    "name": "Vampire Familiar",
+    "book_page": 314,
+    "pdf_page": 317
+   },
+   {
+    "name": "Vampire Nightbringer",
+    "book_page": 316,
+    "pdf_page": 319
+   },
+   {
+    "name": "Vampire Spawn",
+    "book_page": 315,
+    "pdf_page": 318
+   },
+   {
+    "name": "Vampire Umbral Lord",
+    "book_page": 318,
+    "pdf_page": 321
+   },
+   {
+    "name": "Venomous Snake",
+    "book_page": 372,
+    "pdf_page": 375
+   },
+   {
+    "name": "Vine Blight",
+    "book_page": 44,
+    "pdf_page": 47
+   },
+   {
+    "name": "Violet Fungus",
+    "book_page": 126,
+    "pdf_page": 129
+   },
+   {
+    "name": "Violet Fungus Necrohulk",
+    "book_page": 126,
+    "pdf_page": 129
+   },
+   {
+    "name": "Vrock",
+    "book_page": 319,
+    "pdf_page": 322
+   },
+   {
+    "name": "Vulture",
+    "book_page": 372,
+    "pdf_page": 375
+   },
+   {
+    "name": "Warhorse",
+    "book_page": 373,
+    "pdf_page": 376
+   },
+   {
+    "name": "Warhorse Skeleton",
+    "book_page": 282,
+    "pdf_page": 285
+   },
+   {
+    "name": "Warrior Commander",
+    "book_page": 321,
+    "pdf_page": 324
+   },
+   {
+    "name": "Warrior Infantry",
+    "book_page": 320,
+    "pdf_page": 323
+   },
+   {
+    "name": "Warrior Veteran",
+    "book_page": 320,
+    "pdf_page": 323
+   },
+   {
+    "name": "Water Elemental",
+    "book_page": 322,
+    "pdf_page": 325
+   },
+   {
+    "name": "Water Weird",
+    "book_page": 323,
+    "pdf_page": 326
+   },
+   {
+    "name": "Weasel",
+    "book_page": 373,
+    "pdf_page": 376
+   },
+   {
+    "name": "Werebear",
+    "book_page": 324,
+    "pdf_page": 327
+   },
+   {
+    "name": "Wereboar",
+    "book_page": 325,
+    "pdf_page": 328
+   },
+   {
+    "name": "Wererat",
+    "book_page": 325,
+    "pdf_page": 328
+   },
+   {
+    "name": "Weretiger",
+    "book_page": 326,
+    "pdf_page": 329
+   },
+   {
+    "name": "Werewolf",
+    "book_page": 327,
+    "pdf_page": 330
+   },
+   {
+    "name": "White Dragon Wyrmling",
+    "book_page": 328,
+    "pdf_page": 331
+   },
+   {
+    "name": "Wight",
+    "book_page": 332,
+    "pdf_page": 335
+   },
+   {
+    "name": "Will-o'-Wisp",
+    "book_page": 333,
+    "pdf_page": 336
+   },
+   {
+    "name": "Winged Kobold",
+    "book_page": 185,
+    "pdf_page": 188
+   },
+   {
+    "name": "Winter Wolf",
+    "book_page": 334,
+    "pdf_page": 337
+   },
+   {
+    "name": "Wolf",
+    "book_page": 373,
+    "pdf_page": 376
+   },
+   {
+    "name": "Worg",
+    "book_page": 335,
+    "pdf_page": 338
+   },
+   {
+    "name": "Wraith",
+    "book_page": 336,
+    "pdf_page": 339
+   },
+   {
+    "name": "Wyvern",
+    "book_page": 337,
+    "pdf_page": 340
+   },
+   {
+    "name": "Xorn",
+    "book_page": 338,
+    "pdf_page": 341
+   },
+   {
+    "name": "Yeti",
+    "book_page": 339,
+    "pdf_page": 342
+   },
+   {
+    "name": "Yochlol",
+    "book_page": 341,
+    "pdf_page": 344
+   },
+   {
+    "name": "Young Black Dragon",
+    "book_page": 38,
+    "pdf_page": 41
+   },
+   {
+    "name": "Young Blue Dragon",
+    "book_page": 48,
+    "pdf_page": 51
+   },
+   {
+    "name": "Young Brass Dragon",
+    "book_page": 54,
+    "pdf_page": 57
+   },
+   {
+    "name": "Young Bronze Dragon",
+    "book_page": 58,
+    "pdf_page": 61
+   },
+   {
+    "name": "Young Copper Dragon",
+    "book_page": 78,
+    "pdf_page": 81
+   },
+   {
+    "name": "Young Gold Dragon",
+    "book_page": 144,
+    "pdf_page": 147
+   },
+   {
+    "name": "Young Green Dragon",
+    "book_page": 152,
+    "pdf_page": 155
+   },
+   {
+    "name": "Young Red Dragon",
+    "book_page": 254,
+    "pdf_page": 257
+   },
+   {
+    "name": "Young Remorhaz",
+    "book_page": 258,
+    "pdf_page": 261
+   },
+   {
+    "name": "Young Silver Dragon",
+    "book_page": 278,
+    "pdf_page": 281
+   },
+   {
+    "name": "Young White Dragon",
+    "book_page": 328,
+    "pdf_page": 331
+   },
+   {
+    "name": "Yuan-ti Abomination",
+    "book_page": 345,
+    "pdf_page": 348
+   },
+   {
+    "name": "Yuan-ti Infiltrator",
+    "book_page": 342,
+    "pdf_page": 345
+   },
+   {
+    "name": "Yuan-ti Malison (Type 1)",
+    "book_page": 343,
+    "pdf_page": 346
+   },
+   {
+    "name": "Yuan-ti Malison (Type 2)",
+    "book_page": 343,
+    "pdf_page": 346
+   },
+   {
+    "name": "Yuan-ti Malison (Type 3)",
+    "book_page": 344,
+    "pdf_page": 347
+   },
+   {
+    "name": "Zombie",
+    "book_page": 346,
+    "pdf_page": 349
+   }
+  ]
+ },
+ "players_handbook": {
+  "file": "reference/Players-Handbook-2024.pdf",
+  "count_classes": 12,
+  "count_spells": 391,
+  "classes": [
+   {
+    "name": "Barbarian",
+    "page": 49,
+    "subclasses": [
+     {
+      "name": "Path of the Berserker",
+      "page": 53
+     },
+     {
+      "name": "Path of the Wild Heart",
+      "page": 54
+     },
+     {
+      "name": "Path of the World Tree",
+      "page": 55
+     },
+     {
+      "name": "Path of the Zealot",
+      "page": 56
+     }
+    ]
+   },
+   {
+    "name": "Bard",
+    "page": 57,
+    "subclasses": [
+     {
+      "name": "College of Dance",
+      "page": 63
+     },
+     {
+      "name": "College of Glamour",
+      "page": 64
+     },
+     {
+      "name": "College of Lore",
+      "page": 65
+     },
+     {
+      "name": "College of Valor",
+      "page": 66
+     }
+    ]
+   },
+   {
+    "name": "Cleric",
+    "page": 67,
+    "subclasses": [
+     {
+      "name": "Life Domain",
+      "page": 72
+     },
+     {
+      "name": "Light Domain",
+      "page": 73
+     },
+     {
+      "name": "Trickery Domain",
+      "page": 74
+     },
+     {
+      "name": "War Domain",
+      "page": 75
+     }
+    ]
+   },
+   {
+    "name": "Druid",
+    "page": 77,
+    "subclasses": [
+     {
+      "name": "Circle of the Land",
+      "page": 83
+     },
+     {
+      "name": "Circle of the Moon",
+      "page": 85
+     },
+     {
+      "name": "Circle of the Sea",
+      "page": 86
+     },
+     {
+      "name": "Circle of the Stars",
+      "page": 87
+     }
+    ]
+   },
+   {
+    "name": "Fighter",
+    "page": 89,
+    "subclasses": [
+     {
+      "name": "Battle Master",
+      "page": 92
+     },
+     {
+      "name": "Champion",
+      "page": 95
+     },
+     {
+      "name": "Eldritch Knight",
+      "page": 95
+     },
+     {
+      "name": "Psi Warrior",
+      "page": 97
+     }
+    ]
+   },
+   {
+    "name": "Monk",
+    "page": 99,
+    "subclasses": [
+     {
+      "name": "Warrior of Mercy",
+      "page": 103
+     },
+     {
+      "name": "Warrior of Shadow",
+      "page": 104
+     },
+     {
+      "name": "Warrior of the Elements",
+      "page": 105
+     },
+     {
+      "name": "Warrior of the Open Hand",
+      "page": 106
+     }
+    ]
+   },
+   {
+    "name": "Paladin",
+    "page": 107,
+    "subclasses": [
+     {
+      "name": "Oath of Devotion",
+      "page": 112
+     },
+     {
+      "name": "Oath of Glory",
+      "page": 113
+     },
+     {
+      "name": "Oath of the Ancients",
+      "page": 114
+     },
+     {
+      "name": "Oath of Vengeance",
+      "page": 115
+     }
+    ]
+   },
+   {
+    "name": "Ranger",
+    "page": 117,
+    "subclasses": [
+     {
+      "name": "Beast Master",
+      "page": 121
+     },
+     {
+      "name": "Fey Wanderer",
+      "page": 123
+     },
+     {
+      "name": "Gloom Stalker",
+      "page": 124
+     },
+     {
+      "name": "Hunter",
+      "page": 126
+     }
+    ]
+   },
+   {
+    "name": "Rogue",
+    "page": 127,
+    "subclasses": [
+     {
+      "name": "Arcane Trickster",
+      "page": 131
+     },
+     {
+      "name": "Assassin",
+      "page": 133
+     },
+     {
+      "name": "Soulknife",
+      "page": 134
+     },
+     {
+      "name": "Thief",
+      "page": 136
+     }
+    ]
+   },
+   {
+    "name": "Sorcerer",
+    "page": 137,
+    "subclasses": [
+     {
+      "name": "Metamagic Options",
+      "page": 140
+     },
+     {
+      "name": "Aberrant Sorcery",
+      "page": 144
+     },
+     {
+      "name": "Clockwork Sorcery",
+      "page": 145
+     },
+     {
+      "name": "Draconic Sorcery",
+      "page": 147
+     },
+     {
+      "name": "Wild Magic Sorcery",
+      "page": 148
+     }
+    ]
+   },
+   {
+    "name": "Warlock",
+    "page": 151,
+    "subclasses": [
+     {
+      "name": "Eldritch Invocation Options",
+      "page": 154
+     },
+     {
+      "name": "Archfey Patron",
+      "page": 158
+     },
+     {
+      "name": "Celestial Patron",
+      "page": 159
+     },
+     {
+      "name": "Fiend Patron",
+      "page": 160
+     },
+     {
+      "name": "Great Old One Patron",
+      "page": 161
+     }
+    ]
+   },
+   {
+    "name": "Wizard",
+    "page": 163,
+    "subclasses": [
+     {
+      "name": "Abjurer",
+      "page": 171
+     },
+     {
+      "name": "Diviner",
+      "page": 172
+     },
+     {
+      "name": "Evoker",
+      "page": 173
+     },
+     {
+      "name": "Illusionist",
+      "page": 174
+     }
+    ]
+   }
+  ],
+  "spells": [
+   {
+    "name": "Acid Splash",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 238
+   },
+   {
+    "name": "Aid",
+    "level": 2,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 238
+   },
+   {
+    "name": "Alarm",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": true,
+    "page": 238
+   },
+   {
+    "name": "Alter Self",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 238
+   },
+   {
+    "name": "Animal Friendship",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 238
+   },
+   {
+    "name": "Animal Messenger",
+    "level": 2,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 239
+   },
+   {
+    "name": "Animal Shapes",
+    "level": 8,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 239
+   },
+   {
+    "name": "Animate Dead",
+    "level": 3,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 239
+   },
+   {
+    "name": "Animate Objects",
+    "level": 5,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 239
+   },
+   {
+    "name": "Antilife Shell",
+    "level": 5,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 240
+   },
+   {
+    "name": "Antimagic Field",
+    "level": 8,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 240
+   },
+   {
+    "name": "Antipathy/Sympathy",
+    "level": 8,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 241
+   },
+   {
+    "name": "Arcane Eye",
+    "level": 4,
+    "school": "Divination",
+    "ritual": false,
+    "page": 241
+   },
+   {
+    "name": "Arcane Gate",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 241
+   },
+   {
+    "name": "Arcane Lock",
+    "level": 2,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 241
+   },
+   {
+    "name": "Arcane Vigor",
+    "level": 2,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 241
+   },
+   {
+    "name": "Armor of Agathys",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 242
+   },
+   {
+    "name": "Arms of Hadar",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 242
+   },
+   {
+    "name": "Astral Projection",
+    "level": 9,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 242
+   },
+   {
+    "name": "Augury",
+    "level": 2,
+    "school": "Divination",
+    "ritual": true,
+    "page": 243
+   },
+   {
+    "name": "Aura of Life",
+    "level": 4,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 243
+   },
+   {
+    "name": "Aura of Purity",
+    "level": 4,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 243
+   },
+   {
+    "name": "Aura of Vitality",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 243
+   },
+   {
+    "name": "Awaken",
+    "level": 5,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 243
+   },
+   {
+    "name": "Bane",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 244
+   },
+   {
+    "name": "Banishing Smite",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 244
+   },
+   {
+    "name": "Banishment",
+    "level": 4,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 244
+   },
+   {
+    "name": "Barkskin",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 244
+   },
+   {
+    "name": "Beacon of Hope",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 244
+   },
+   {
+    "name": "Beast Sense",
+    "level": 2,
+    "school": "Divination",
+    "ritual": true,
+    "page": 244
+   },
+   {
+    "name": "Befuddlement",
+    "level": 8,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 244
+   },
+   {
+    "name": "Bestow Curse",
+    "level": 3,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 245
+   },
+   {
+    "name": "Bigby's Hand",
+    "level": 5,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 245
+   },
+   {
+    "name": "Blade Barrier",
+    "level": 6,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 246
+   },
+   {
+    "name": "Blade Ward",
+    "level": "Cantrip",
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 246
+   },
+   {
+    "name": "Bless",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 246
+   },
+   {
+    "name": "Blight",
+    "level": 4,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 246
+   },
+   {
+    "name": "Blinding Smite",
+    "level": 3,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 246
+   },
+   {
+    "name": "Blindness/Deafness",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 247
+   },
+   {
+    "name": "Blink",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 247
+   },
+   {
+    "name": "Blur",
+    "level": 2,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 247
+   },
+   {
+    "name": "Burning Hands",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 247
+   },
+   {
+    "name": "Call Lightning",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 247
+   },
+   {
+    "name": "Calm Emotions",
+    "level": 2,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 248
+   },
+   {
+    "name": "Chain Lightning",
+    "level": 6,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 248
+   },
+   {
+    "name": "Charm Monster",
+    "level": 4,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 248
+   },
+   {
+    "name": "Charm Person",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 248
+   },
+   {
+    "name": "Chill Touch",
+    "level": "Cantrip",
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 248
+   },
+   {
+    "name": "Chromatic Orb",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 248
+   },
+   {
+    "name": "Circle of Death",
+    "level": 6,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 249
+   },
+   {
+    "name": "Circle of Power",
+    "level": 5,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 249
+   },
+   {
+    "name": "Clairvoyance",
+    "level": 3,
+    "school": "Divination",
+    "ritual": false,
+    "page": 249
+   },
+   {
+    "name": "Clone",
+    "level": 8,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 250
+   },
+   {
+    "name": "Cloud of Daggers",
+    "level": 2,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 250
+   },
+   {
+    "name": "Cloudkill",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 250
+   },
+   {
+    "name": "Color Spray",
+    "level": 1,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 250
+   },
+   {
+    "name": "Command",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 250
+   },
+   {
+    "name": "Commune",
+    "level": 5,
+    "school": "Divination",
+    "ritual": true,
+    "page": 251
+   },
+   {
+    "name": "Commune With Nature",
+    "level": 5,
+    "school": "Divination",
+    "ritual": true,
+    "page": 251
+   },
+   {
+    "name": "Compelled Duel",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 251
+   },
+   {
+    "name": "Comprehend Languages",
+    "level": 1,
+    "school": "Divination",
+    "ritual": true,
+    "page": 251
+   },
+   {
+    "name": "Compulsion",
+    "level": 4,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 251
+   },
+   {
+    "name": "Cone of Cold",
+    "level": 5,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 252
+   },
+   {
+    "name": "Confusion",
+    "level": 4,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 252
+   },
+   {
+    "name": "Conjure Animals",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 253
+   },
+   {
+    "name": "Conjure Barrage",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 253
+   },
+   {
+    "name": "Conjure Celestial",
+    "level": 7,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 253
+   },
+   {
+    "name": "Conjure Elemental",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 253
+   },
+   {
+    "name": "Conjure Fey",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 254
+   },
+   {
+    "name": "Conjure Minor Elementals",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 254
+   },
+   {
+    "name": "Conjure Volley",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 254
+   },
+   {
+    "name": "Conjure Woodland Beings",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 254
+   },
+   {
+    "name": "Contact Other Plane",
+    "level": 5,
+    "school": "Divination",
+    "ritual": true,
+    "page": 254
+   },
+   {
+    "name": "Contagion",
+    "level": 5,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 255
+   },
+   {
+    "name": "Contingency",
+    "level": 6,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 255
+   },
+   {
+    "name": "Continual Flame",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 255
+   },
+   {
+    "name": "Control Water",
+    "level": 4,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 255
+   },
+   {
+    "name": "Control Weather",
+    "level": 8,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 256
+   },
+   {
+    "name": "Cordon of Arrows",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 257
+   },
+   {
+    "name": "Counterspell",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 257
+   },
+   {
+    "name": "Create Food and Water",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 257
+   },
+   {
+    "name": "Create or Destroy Water",
+    "level": 1,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 257
+   },
+   {
+    "name": "Create Undead",
+    "level": 6,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 257
+   },
+   {
+    "name": "Creation",
+    "level": 5,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 258
+   },
+   {
+    "name": "Crown of Madness",
+    "level": 2,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 258
+   },
+   {
+    "name": "Crusader's Mantle",
+    "level": 3,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 258
+   },
+   {
+    "name": "Cure Wounds",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 258
+   },
+   {
+    "name": "Dancing Lights",
+    "level": "Cantrip",
+    "school": "Illusion",
+    "ritual": false,
+    "page": 258
+   },
+   {
+    "name": "Darkness",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 259
+   },
+   {
+    "name": "Darkvision",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 259
+   },
+   {
+    "name": "Daylight",
+    "level": 3,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 259
+   },
+   {
+    "name": "Death Ward",
+    "level": 8,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 260
+   },
+   {
+    "name": "Delayed Blast Fireball",
+    "level": 7,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 260
+   },
+   {
+    "name": "Demiplane",
+    "level": 8,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 260
+   },
+   {
+    "name": "Destructive Wave",
+    "level": 5,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 260
+   },
+   {
+    "name": "Detect Evil and Good",
+    "level": 1,
+    "school": "Divination",
+    "ritual": false,
+    "page": 260
+   },
+   {
+    "name": "Detect Magic",
+    "level": 1,
+    "school": "Divination",
+    "ritual": true,
+    "page": 261
+   },
+   {
+    "name": "Detect Poison and Disease",
+    "level": 1,
+    "school": "Divination",
+    "ritual": false,
+    "page": 261
+   },
+   {
+    "name": "Detect Thoughts",
+    "level": 2,
+    "school": "Divination",
+    "ritual": false,
+    "page": 261
+   },
+   {
+    "name": "Dimension Door",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 261
+   },
+   {
+    "name": "Disguise Self",
+    "level": 1,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 261
+   },
+   {
+    "name": "Disintegrate",
+    "level": 6,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 262
+   },
+   {
+    "name": "Dispel Evil and Good",
+    "level": 5,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 262
+   },
+   {
+    "name": "Dispel Magic",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 263
+   },
+   {
+    "name": "Dissonant Whispers",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 263
+   },
+   {
+    "name": "Divination",
+    "level": 4,
+    "school": "Divination",
+    "ritual": true,
+    "page": 263
+   },
+   {
+    "name": "Divine Favor",
+    "level": 1,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 264
+   },
+   {
+    "name": "Divine Smite",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 264
+   },
+   {
+    "name": "Divine Word",
+    "level": 7,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 264
+   },
+   {
+    "name": "Dominate Beast",
+    "level": 4,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 264
+   },
+   {
+    "name": "Dominate Monster",
+    "level": 8,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 264
+   },
+   {
+    "name": "Dominate Person",
+    "level": 5,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 265
+   },
+   {
+    "name": "Dragon's Breath",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 265
+   },
+   {
+    "name": "Drawmij's Instant Summons",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": true,
+    "page": 265
+   },
+   {
+    "name": "Dream",
+    "level": 5,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 265
+   },
+   {
+    "name": "Druidcraft",
+    "level": "Cantrip",
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 265
+   },
+   {
+    "name": "Earthquake",
+    "level": 8,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 266
+   },
+   {
+    "name": "Eldritch Blast",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 266
+   },
+   {
+    "name": "Elemental Weapon",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 267
+   },
+   {
+    "name": "Elementalism",
+    "level": "Cantrip",
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 266
+   },
+   {
+    "name": "Enhance Ability",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 267
+   },
+   {
+    "name": "Enlarge/Reduce",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 267
+   },
+   {
+    "name": "Ensnaring Strike",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 267
+   },
+   {
+    "name": "Entangle",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 267
+   },
+   {
+    "name": "Enthrall",
+    "level": 2,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 268
+   },
+   {
+    "name": "Etherealness",
+    "level": 7,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 268
+   },
+   {
+    "name": "Evard's Black Tentacles",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 269
+   },
+   {
+    "name": "Expeditious Retreat",
+    "level": 1,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 269
+   },
+   {
+    "name": "Eyebite",
+    "level": 6,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 269
+   },
+   {
+    "name": "Fabricate",
+    "level": 4,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 270
+   },
+   {
+    "name": "Faerie Fire",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 270
+   },
+   {
+    "name": "False Life",
+    "level": 1,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 270
+   },
+   {
+    "name": "Fear",
+    "level": 3,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 270
+   },
+   {
+    "name": "Feather Fall",
+    "level": 1,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 270
+   },
+   {
+    "name": "Feign Death",
+    "level": 3,
+    "school": "Necromancy",
+    "ritual": true,
+    "page": 270
+   },
+   {
+    "name": "Find Familiar",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": true,
+    "page": 271
+   },
+   {
+    "name": "Find Steed",
+    "level": 2,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 271
+   },
+   {
+    "name": "Find the Path",
+    "level": 6,
+    "school": "Divination",
+    "ritual": false,
+    "page": 272
+   },
+   {
+    "name": "Find Traps",
+    "level": 2,
+    "school": "Divination",
+    "ritual": false,
+    "page": 272
+   },
+   {
+    "name": "Finger of Death",
+    "level": 7,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 272
+   },
+   {
+    "name": "Fire Bolt",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 273
+   },
+   {
+    "name": "Fire Shield",
+    "level": 4,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 273
+   },
+   {
+    "name": "Fire Storm",
+    "level": 7,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 274
+   },
+   {
+    "name": "Fireball",
+    "level": 3,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 273
+   },
+   {
+    "name": "Flame Blade",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 274
+   },
+   {
+    "name": "Flame Strike",
+    "level": 5,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 274
+   },
+   {
+    "name": "Flaming Sphere",
+    "level": 2,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 274
+   },
+   {
+    "name": "Flesh to Stone",
+    "level": 6,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 274
+   },
+   {
+    "name": "Fly",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 275
+   },
+   {
+    "name": "Fog Cloud",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 275
+   },
+   {
+    "name": "Forbiddance",
+    "level": 6,
+    "school": "Abjuration",
+    "ritual": true,
+    "page": 275
+   },
+   {
+    "name": "Forcecage",
+    "level": 7,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 275
+   },
+   {
+    "name": "Foresight",
+    "level": 9,
+    "school": "Divination",
+    "ritual": false,
+    "page": 275
+   },
+   {
+    "name": "Fount of Moonlight",
+    "level": 4,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 276
+   },
+   {
+    "name": "Freedom of Movement",
+    "level": 4,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 276
+   },
+   {
+    "name": "Friends",
+    "level": "Cantrip",
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 276
+   },
+   {
+    "name": "Gaseous Form",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 276
+   },
+   {
+    "name": "Gate",
+    "level": 9,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 276
+   },
+   {
+    "name": "Geas",
+    "level": 5,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 277
+   },
+   {
+    "name": "Gentle Repose",
+    "level": 2,
+    "school": "Necromancy",
+    "ritual": true,
+    "page": 277
+   },
+   {
+    "name": "Giant Insect",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 278
+   },
+   {
+    "name": "Glibness",
+    "level": 8,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 278
+   },
+   {
+    "name": "Globe of Invulnerability",
+    "level": 6,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 278
+   },
+   {
+    "name": "Glyph of Warding",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 278
+   },
+   {
+    "name": "Goodberry",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 279
+   },
+   {
+    "name": "Grasping Vine",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 279
+   },
+   {
+    "name": "Grease",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 279
+   },
+   {
+    "name": "Greater Invisibility",
+    "level": 4,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 280
+   },
+   {
+    "name": "Greater Restoration",
+    "level": 5,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 280
+   },
+   {
+    "name": "Guardian of Faith",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 280
+   },
+   {
+    "name": "Guards and Wards",
+    "level": 6,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 281
+   },
+   {
+    "name": "Guidance",
+    "level": "Cantrip",
+    "school": "Divination",
+    "ritual": false,
+    "page": 281
+   },
+   {
+    "name": "Guiding Bolt",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 281
+   },
+   {
+    "name": "Gust of Wind",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 281
+   },
+   {
+    "name": "Hail of Thorns",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 282
+   },
+   {
+    "name": "Hallow",
+    "level": 5,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 282
+   },
+   {
+    "name": "Hallucinatory Terrain",
+    "level": 4,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 282
+   },
+   {
+    "name": "Harm",
+    "level": 6,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 282
+   },
+   {
+    "name": "Haste",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 283
+   },
+   {
+    "name": "Heal",
+    "level": 6,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 283
+   },
+   {
+    "name": "Healing Word",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 283
+   },
+   {
+    "name": "Heat Metal",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 283
+   },
+   {
+    "name": "Hellish Rebuke",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 283
+   },
+   {
+    "name": "Heroes' Feast",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 283
+   },
+   {
+    "name": "Heroism",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 284
+   },
+   {
+    "name": "Hex",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 284
+   },
+   {
+    "name": "Hold Monster",
+    "level": 5,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 284
+   },
+   {
+    "name": "Hold Person",
+    "level": 2,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 285
+   },
+   {
+    "name": "Holy Aura",
+    "level": 8,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 285
+   },
+   {
+    "name": "Hunger of Hadar",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 285
+   },
+   {
+    "name": "Hunter's Mark",
+    "level": 1,
+    "school": "Divination",
+    "ritual": false,
+    "page": 286
+   },
+   {
+    "name": "Hypnotic Pattern",
+    "level": 3,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 286
+   },
+   {
+    "name": "Ice Knife",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 286
+   },
+   {
+    "name": "Ice Storm",
+    "level": 4,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 286
+   },
+   {
+    "name": "Identify",
+    "level": 1,
+    "school": "Divination",
+    "ritual": true,
+    "page": 286
+   },
+   {
+    "name": "Illusory Script",
+    "level": 1,
+    "school": "Illusion",
+    "ritual": true,
+    "page": 287
+   },
+   {
+    "name": "Imprisonment",
+    "level": 9,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 287
+   },
+   {
+    "name": "Incendiary Cloud",
+    "level": 8,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 287
+   },
+   {
+    "name": "Inflict Wounds",
+    "level": 1,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 287
+   },
+   {
+    "name": "Insect Plague",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 288
+   },
+   {
+    "name": "Invisibility",
+    "level": 2,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 288
+   },
+   {
+    "name": "Jallarzi's Storm of Radiance",
+    "level": 5,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 288
+   },
+   {
+    "name": "Jump",
+    "level": 1,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 289
+   },
+   {
+    "name": "Knock",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 289
+   },
+   {
+    "name": "Legend Lore",
+    "level": 5,
+    "school": "Divination",
+    "ritual": false,
+    "page": 289
+   },
+   {
+    "name": "Leomund's Secret Chest",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 289
+   },
+   {
+    "name": "Leomund's Tiny Hut",
+    "level": 3,
+    "school": "Evocation",
+    "ritual": true,
+    "page": 290
+   },
+   {
+    "name": "Lesser Restoration",
+    "level": 2,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 290
+   },
+   {
+    "name": "Levitate",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 290
+   },
+   {
+    "name": "Light",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 291
+   },
+   {
+    "name": "Lightning Arrow",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 291
+   },
+   {
+    "name": "Lightning Bolt",
+    "level": 3,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 291
+   },
+   {
+    "name": "Locate Animals or Plants",
+    "level": 2,
+    "school": "Divination",
+    "ritual": true,
+    "page": 291
+   },
+   {
+    "name": "Locate Creature",
+    "level": 4,
+    "school": "Divination",
+    "ritual": false,
+    "page": 291
+   },
+   {
+    "name": "Locate Object",
+    "level": 2,
+    "school": "Divination",
+    "ritual": false,
+    "page": 292
+   },
+   {
+    "name": "Longstrider",
+    "level": 1,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 292
+   },
+   {
+    "name": "Mage Armor",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 292
+   },
+   {
+    "name": "Mage Hand",
+    "level": "Cantrip",
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 292
+   },
+   {
+    "name": "Magic Circle",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 292
+   },
+   {
+    "name": "Magic Jar",
+    "level": 6,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 293
+   },
+   {
+    "name": "Magic Missile",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 294
+   },
+   {
+    "name": "Magic Mouth",
+    "level": 2,
+    "school": "Illusion",
+    "ritual": true,
+    "page": 294
+   },
+   {
+    "name": "Magic Weapon",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 294
+   },
+   {
+    "name": "Major Image",
+    "level": 3,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 294
+   },
+   {
+    "name": "Mass Cure Wounds",
+    "level": 5,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 295
+   },
+   {
+    "name": "Mass Heal",
+    "level": 9,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 295
+   },
+   {
+    "name": "Mass Healing Word",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 295
+   },
+   {
+    "name": "Mass Suggestion",
+    "level": 6,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 295
+   },
+   {
+    "name": "Maze",
+    "level": 8,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 295
+   },
+   {
+    "name": "Meld into Stone",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": true,
+    "page": 295
+   },
+   {
+    "name": "Melf's Acid Arrow",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 296
+   },
+   {
+    "name": "Mending",
+    "level": "Cantrip",
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 296
+   },
+   {
+    "name": "Message",
+    "level": "Cantrip",
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 297
+   },
+   {
+    "name": "Meteor Swarm",
+    "level": 9,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 297
+   },
+   {
+    "name": "Mind Bland",
+    "level": 8,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 297
+   },
+   {
+    "name": "Mind Sliver",
+    "level": "Cantrip",
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 297
+   },
+   {
+    "name": "Mind Spike",
+    "level": 2,
+    "school": "Divination",
+    "ritual": false,
+    "page": 297
+   },
+   {
+    "name": "Minor Illusion",
+    "level": "Cantrip",
+    "school": "Illusion",
+    "ritual": false,
+    "page": 297
+   },
+   {
+    "name": "Mirage Arcane",
+    "level": 7,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 298
+   },
+   {
+    "name": "Mirror Image",
+    "level": 2,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 298
+   },
+   {
+    "name": "Mislead",
+    "level": 5,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 298
+   },
+   {
+    "name": "Misty Step",
+    "level": 2,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 298
+   },
+   {
+    "name": "Modify Memory",
+    "level": 5,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 298
+   },
+   {
+    "name": "Moonbeam",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 299
+   },
+   {
+    "name": "Mordenkainen's Faithful Hound",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 299
+   },
+   {
+    "name": "Mordenkainen's Magnificent Mansion",
+    "level": 7,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 299
+   },
+   {
+    "name": "Mordenkainen's Private Sanctum",
+    "level": 4,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 300
+   },
+   {
+    "name": "Mordenkainen's Sword",
+    "level": 7,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 301
+   },
+   {
+    "name": "Move Earth",
+    "level": 6,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 301
+   },
+   {
+    "name": "Nondetection",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 301
+   },
+   {
+    "name": "Nystul's Magic Aura",
+    "level": 2,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 301
+   },
+   {
+    "name": "Otiluke's Freezing Sphere",
+    "level": 6,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 301
+   },
+   {
+    "name": "Otiluke's Resilient Sphere",
+    "level": 4,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 302
+   },
+   {
+    "name": "Otto's Irresistible Dance",
+    "level": 6,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 302
+   },
+   {
+    "name": "Pass Without Trace",
+    "level": 2,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 302
+   },
+   {
+    "name": "Passwall",
+    "level": 5,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 302
+   },
+   {
+    "name": "Phantasmal Force",
+    "level": 2,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 303
+   },
+   {
+    "name": "Phantasmal Killer",
+    "level": 4,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 303
+   },
+   {
+    "name": "Phantom Steed",
+    "level": 3,
+    "school": "Illusion",
+    "ritual": true,
+    "page": 303
+   },
+   {
+    "name": "Planar Ally",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 303
+   },
+   {
+    "name": "Planar Binding",
+    "level": 5,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 304
+   },
+   {
+    "name": "Plane Shift",
+    "level": 7,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 304
+   },
+   {
+    "name": "Plant Growth",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 304
+   },
+   {
+    "name": "Poison Spray",
+    "level": "Cantrip",
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 305
+   },
+   {
+    "name": "Polymorph",
+    "level": 4,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 305
+   },
+   {
+    "name": "Power Word Fortify",
+    "level": 7,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 305
+   },
+   {
+    "name": "Power Word Heal",
+    "level": 9,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 305
+   },
+   {
+    "name": "Power Word Kill",
+    "level": 9,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 305
+   },
+   {
+    "name": "Power Word Stun",
+    "level": 8,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 305
+   },
+   {
+    "name": "Prayer of Healing",
+    "level": 2,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 306
+   },
+   {
+    "name": "Prestidigitation",
+    "level": "Cantrip",
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 306
+   },
+   {
+    "name": "Prismatic Spray",
+    "level": 7,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 306
+   },
+   {
+    "name": "Prismatic Wall",
+    "level": 9,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 307
+   },
+   {
+    "name": "Produce Flame",
+    "level": "Cantrip",
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 307
+   },
+   {
+    "name": "Programmed Illusion",
+    "level": 6,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 308
+   },
+   {
+    "name": "Project Image",
+    "level": 7,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 308
+   },
+   {
+    "name": "Protection from Energy",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 308
+   },
+   {
+    "name": "Protection from Evil and Good",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 308
+   },
+   {
+    "name": "Protection from Poison",
+    "level": 2,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 309
+   },
+   {
+    "name": "Purify Food and Drink",
+    "level": 1,
+    "school": "Transmutation",
+    "ritual": true,
+    "page": 309
+   },
+   {
+    "name": "Raise Dead",
+    "level": 5,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 309
+   },
+   {
+    "name": "Rary's Telepathic Bond",
+    "level": 5,
+    "school": "Divination",
+    "ritual": true,
+    "page": 310
+   },
+   {
+    "name": "Ray of Enfeeblement",
+    "level": 2,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 310
+   },
+   {
+    "name": "Ray of Frost",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 310
+   },
+   {
+    "name": "Ray of Sickness",
+    "level": 1,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 310
+   },
+   {
+    "name": "Regenerate",
+    "level": 7,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 310
+   },
+   {
+    "name": "Reincarnate",
+    "level": 5,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 310
+   },
+   {
+    "name": "Remove Curse",
+    "level": 3,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 311
+   },
+   {
+    "name": "Resistance",
+    "level": "Cantrip",
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 311
+   },
+   {
+    "name": "Resurrection",
+    "level": 7,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 311
+   },
+   {
+    "name": "Reverse Gravity",
+    "level": 7,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 311
+   },
+   {
+    "name": "Revivify",
+    "level": 3,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 311
+   },
+   {
+    "name": "Rope Trick",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 311
+   },
+   {
+    "name": "Sacred Flame",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 312
+   },
+   {
+    "name": "Sanctuary",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 312
+   },
+   {
+    "name": "Scorching Ray",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 312
+   },
+   {
+    "name": "Scrying",
+    "level": 5,
+    "school": "Divination",
+    "ritual": false,
+    "page": 312
+   },
+   {
+    "name": "Searing Smite",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 313
+   },
+   {
+    "name": "See Invisibility",
+    "level": 2,
+    "school": "Divination",
+    "ritual": false,
+    "page": 313
+   },
+   {
+    "name": "Seeming",
+    "level": 5,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 313
+   },
+   {
+    "name": "Sending",
+    "level": 3,
+    "school": "Divination",
+    "ritual": false,
+    "page": 313
+   },
+   {
+    "name": "Sequester",
+    "level": 7,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 314
+   },
+   {
+    "name": "Shapechange",
+    "level": 9,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 314
+   },
+   {
+    "name": "Shatter",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 315
+   },
+   {
+    "name": "Shield",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 315
+   },
+   {
+    "name": "Shield of Faith",
+    "level": 1,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 315
+   },
+   {
+    "name": "Shillelagh",
+    "level": "Cantrip",
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 315
+   },
+   {
+    "name": "Shining Smite",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 315
+   },
+   {
+    "name": "Shocking Grasp",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 315
+   },
+   {
+    "name": "Silence",
+    "level": 2,
+    "school": "Illusion",
+    "ritual": true,
+    "page": 315
+   },
+   {
+    "name": "Silent Image",
+    "level": 1,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 316
+   },
+   {
+    "name": "Simulacrum",
+    "level": 7,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 316
+   },
+   {
+    "name": "Sleep",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 316
+   },
+   {
+    "name": "Sleet Storm",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 316
+   },
+   {
+    "name": "Slow",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 317
+   },
+   {
+    "name": "Sorcerous Burst",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 317
+   },
+   {
+    "name": "Spare the Dying",
+    "level": "Cantrip",
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 317
+   },
+   {
+    "name": "Speak with Animals",
+    "level": 1,
+    "school": "Divination",
+    "ritual": true,
+    "page": 317
+   },
+   {
+    "name": "Speak with Dead",
+    "level": 3,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 317
+   },
+   {
+    "name": "Speak with Plants",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 318
+   },
+   {
+    "name": "Spider Climb",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 318
+   },
+   {
+    "name": "Spike Growth",
+    "level": 2,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 318
+   },
+   {
+    "name": "Spirit Guardians",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 318
+   },
+   {
+    "name": "Spiritual Weapon",
+    "level": 2,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 318
+   },
+   {
+    "name": "Staggering Smite",
+    "level": 4,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 319
+   },
+   {
+    "name": "Starry Wisp",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 319
+   },
+   {
+    "name": "Steel Wind Strike",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 319
+   },
+   {
+    "name": "Stinking Cloud",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 320
+   },
+   {
+    "name": "Stone Shape",
+    "level": 4,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 320
+   },
+   {
+    "name": "Stoneskin",
+    "level": 4,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 320
+   },
+   {
+    "name": "Storm of Vengeance",
+    "level": 9,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 320
+   },
+   {
+    "name": "Suggestion",
+    "level": 2,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 320
+   },
+   {
+    "name": "Summon Aberration",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 321
+   },
+   {
+    "name": "Summon Beast",
+    "level": 2,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 321
+   },
+   {
+    "name": "Summon Celestial",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 322
+   },
+   {
+    "name": "Summon Construct",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 323
+   },
+   {
+    "name": "Summon Dragon",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 323
+   },
+   {
+    "name": "Summon Elemental",
+    "level": 4,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 324
+   },
+   {
+    "name": "Summon Fey",
+    "level": 3,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 325
+   },
+   {
+    "name": "Summon Fiend",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 325
+   },
+   {
+    "name": "Summon Undead",
+    "level": 3,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 327
+   },
+   {
+    "name": "Sunbeam",
+    "level": 6,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 328
+   },
+   {
+    "name": "Sunburst",
+    "level": 8,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 328
+   },
+   {
+    "name": "Swift Quiver",
+    "level": 5,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 328
+   },
+   {
+    "name": "Symbol",
+    "level": 7,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 328
+   },
+   {
+    "name": "Synaptic Static",
+    "level": 5,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 329
+   },
+   {
+    "name": "Tasha's Bubbling Cauldron",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 329
+   },
+   {
+    "name": "Tasha's Hideous Laughter",
+    "level": 1,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 330
+   },
+   {
+    "name": "Telekinesis",
+    "level": 5,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 330
+   },
+   {
+    "name": "Telepathy",
+    "level": 8,
+    "school": "Divination",
+    "ritual": false,
+    "page": 330
+   },
+   {
+    "name": "Teleport",
+    "level": 7,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 330
+   },
+   {
+    "name": "Teleportation Circle",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 331
+   },
+   {
+    "name": "Tenser's Floating Disk",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": true,
+    "page": 331
+   },
+   {
+    "name": "Thaumaturgy",
+    "level": "Cantrip",
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 332
+   },
+   {
+    "name": "Thorn Whip",
+    "level": "Cantrip",
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 332
+   },
+   {
+    "name": "Thundercla",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 332
+   },
+   {
+    "name": "Thunderous Smite",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 333
+   },
+   {
+    "name": "Thunderwave",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 333
+   },
+   {
+    "name": "Time Stop",
+    "level": 9,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 333
+   },
+   {
+    "name": "Toll the Dead",
+    "level": "Cantrip",
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 333
+   },
+   {
+    "name": "Tongues",
+    "level": 3,
+    "school": "Divination",
+    "ritual": false,
+    "page": 333
+   },
+   {
+    "name": "Transport via Plants",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 333
+   },
+   {
+    "name": "Tree Stride",
+    "level": 5,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 334
+   },
+   {
+    "name": "True Polymorph",
+    "level": 9,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 334
+   },
+   {
+    "name": "True Resurrection",
+    "level": 9,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 335
+   },
+   {
+    "name": "True Seeing",
+    "level": 6,
+    "school": "Divination",
+    "ritual": false,
+    "page": 335
+   },
+   {
+    "name": "True Strike",
+    "level": "Cantrip",
+    "school": "Divination",
+    "ritual": false,
+    "page": 335
+   },
+   {
+    "name": "Tsunami",
+    "level": 8,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 335
+   },
+   {
+    "name": "Unseen Servant",
+    "level": 1,
+    "school": "Conjuration",
+    "ritual": true,
+    "page": 335
+   },
+   {
+    "name": "Vampiric Touch",
+    "level": 3,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 336
+   },
+   {
+    "name": "Vicious Mockery",
+    "level": "Cantrip",
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 336
+   },
+   {
+    "name": "Vitriolic Sphere",
+    "level": 4,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 336
+   },
+   {
+    "name": "Wall of Fire",
+    "level": 4,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 337
+   },
+   {
+    "name": "Wall of Force",
+    "level": 5,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 337
+   },
+   {
+    "name": "Wall of Ice",
+    "level": 6,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 338
+   },
+   {
+    "name": "Wall of Stone",
+    "level": 5,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 338
+   },
+   {
+    "name": "Wall of Throns",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 338
+   },
+   {
+    "name": "Warding Bond",
+    "level": 2,
+    "school": "Abjuration",
+    "ritual": false,
+    "page": 339
+   },
+   {
+    "name": "Water Breathing",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": true,
+    "page": 339
+   },
+   {
+    "name": "Water Walk",
+    "level": 3,
+    "school": "Transmutation",
+    "ritual": true,
+    "page": 339
+   },
+   {
+    "name": "Web",
+    "level": 2,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 339
+   },
+   {
+    "name": "Weird",
+    "level": 9,
+    "school": "Illusion",
+    "ritual": false,
+    "page": 340
+   },
+   {
+    "name": "Wind Walk",
+    "level": 6,
+    "school": "Transmutation",
+    "ritual": false,
+    "page": 340
+   },
+   {
+    "name": "Wind Wall",
+    "level": 3,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 340
+   },
+   {
+    "name": "Wish",
+    "level": 9,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 340
+   },
+   {
+    "name": "Witch Bolt",
+    "level": 1,
+    "school": "Evocation",
+    "ritual": false,
+    "page": 342
+   },
+   {
+    "name": "Word of Radiance",
+    "level": "Cantrip",
+    "school": "Evocation",
+    "ritual": false,
+    "page": 342
+   },
+   {
+    "name": "Word of Recall",
+    "level": 6,
+    "school": "Conjuration",
+    "ritual": false,
+    "page": 342
+   },
+   {
+    "name": "Wrathful Smite",
+    "level": 1,
+    "school": "Necromancy",
+    "ritual": false,
+    "page": 342
+   },
+   {
+    "name": "Yolande's Regal Presence",
+    "level": 5,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 342
+   },
+   {
+    "name": "Zone of Truth",
+    "level": 2,
+    "school": "Enchantment",
+    "ritual": false,
+    "page": 342
+   }
+  ]
+ },
+ "checks": {
+  "monsters_low_match": [
+   "Abominable Yeti",
+   "Black Bear",
+   "Cultist Hierophant",
+   "Giant Badger",
+   "Giant Venomous Snake",
+   "Giant Wasp",
+   "Giant Weasel",
+   "Giant Wolf Spider",
+   "Riding Horse",
+   "Venomous Snake",
+   "Berserker Commander"
+  ],
+  "spells_low_match": []
+ }
+}
