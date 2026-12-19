@@ -119,7 +119,7 @@ ADD = [
     ("Aarakocra Aeromancer", 10),
     ("Animated Flying Sword", 17),
     ("Animated Rug of Smothering", 17),
-    ("Berserker Commander", 57),
+    ("Berserker Commander", 37),
     ("Bugbear Warrior", 62),
     ("Bulette", 63),
     ("Death Cultist", 86),

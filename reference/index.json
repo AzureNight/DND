@@ -322,8 +322,8 @@
    },
    {
     "name": "Berserker Commander",
-    "book_page": 57,
-    "pdf_page": 60
+    "book_page": 37,
+    "pdf_page": 40
    },
    {
     "name": "Black Bear",
@@ -8833,8 +8833,7 @@
    "Giant Weasel",
    "Giant Wolf Spider",
    "Riding Horse",
-   "Venomous Snake",
-   "Berserker Commander"
+   "Venomous Snake"
   ],
   "spells_low_match": []
  }

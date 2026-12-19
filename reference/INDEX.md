@@ -74,7 +74,7 @@ Source: contents 'Index of Stat Blocks' on PDF pages 6-7.
 | Beholder | 36 | 39 |
 | Beholder Zombie | 347 | 350 |
 | Berserker | 37 | 40 |
-| Berserker Commander | 57 | 60 |
+| Berserker Commander | 37 | 40 |
 | Black Bear | 349 | 352 |
 | Black Dragon Wyrmling | 38 | 41 |
 | Black Pudding | 42 | 45 |
