@@ -1,2 +1,8 @@
-.agents/
-skills-lock.json
+# Large reference PDFs (kept locally, not in git)
+reference/*.pdf
+
+# Scratch images and working files
+reference/*.png
+tools/.work/
+tools/.ocr_cache/
+tools/__pycache__/

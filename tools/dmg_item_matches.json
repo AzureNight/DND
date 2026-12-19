@@ -1,0 +1,2231 @@
+{
+"found": {
+"Adamantine Armor": 231,
+"Ammunition of Slaying": 232,
+"Amulet of Health": 232,
+"Amulet of Proof against Detection and Location": 232,
+"Amulet of the Planes": 233,
+"Animated Shield": 233,
+"Armor of Invulnerability": 234,
+"Armor of Resistance": 235,
+"Armor of Vulnerability": 235,
+"Arrow-Catching Shield": 235,
+"Bag of Beans": 237,
+"Bag of Devouring": 238,
+"Bag of Holding": 238,
+"Bag of Tricks": 238,
+"Bead of Force": 238,
+"Bead of Nourishment": 239,
+"Belt of Dwarvenkind": 239,
+"Belt of Giant Strength": 240,
+"Berserker Axe": 240,
+"Boots of Elvenkind": 243,
+"Boots of Levitation": 243,
+"Boots of Speed": 244,
+"Boots of Striding and Springing": 244,
+"Boots of the Winterlands": 244,
+"Bowl of Commanding Water Elementals": 244,
+"Bracers of Archery": 244,
+"Bracers of Defense": 245,
+"Brazier of Commanding Fire Elementals": 245,
+"Brooch of Shielding": 245,
+"Broom of Flying": 245,
+"Candle of Invocation": 245,
+"Cape of the Mountebank": 246,
+"Carpet of Flying": 246,
+"Censer of Controlling Air Elementals": 247,
+"Chime of Opening": 248,
+"Circlet of Blasting": 248,
+"Cloak of Arachnida": 248,
+"Cloak of Displacement": 248,
+"Cloak of Elvenkind": 248,
+"Cloak of Invisibility": 248,
+"Cloak of Protection": 249,
+"Cloak of the Bat": 249,
+"Crystal Ball": 249,
+"Crystal Ball of Mind Reading": 250,
+"Crystal Ball of Telepathy": 250,
+"Crystal Ball of True Seeing": 250,
+"Cube of Force": 250,
+"Cubic Gate": 251,
+"Dagger of Venom": 252,
+"Dancing Sword": 252,
+"Decanter of Endless Water": 253,
+"Deck of Illusions": 253,
+"Defender": 256,
+"Demon Armor": 256,
+"Dimensional Shackles": 258,
+"Dragon Scale Mail": 258,
+"Dragon Slayer": 258,
+"Dust of Disappearance": 259,
+"Dust of Dryness": 259,
+"Dust of Sneezing and Choking": 259,
+"Dwarven Plate": 259,
+"Dwarven Thrower": 260,
+"Efreeti Bottle": 260,
+"Elemental Gem": 261,
+"Elixir of Health": 261,
+"Elven Chain": 261,
+"Energy Bow": 261,
+"Eversmoking Bottle": 263,
+"Eyes of Charming": 265,
+"Eyes of Minute Seeing": 265,
+"Eyes of the Eagle": 265,
+"Feather Token": 294,
+"Figurine of Wondrous Power": 265,
+"Flame Tongue": 267,
+"Folding Boat": 267,
+"Frost Brand": 267,
+"Gauntlets of Ogre Power": 268,
+"Gem of Brightness": 268,
+"Gem of Seeing": 268,
+"Giant Slayer": 268,
+"Glamoured Studded Leather": 268,
+"Gloves of Missile Snaring": 269,
+"Gloves of Swimming and Climbing": 269,
+"Gloves of Thievery": 269,
+"Goggles of Night": 269,
+"Hammer of Thunderbolts": 269,
+"Handy Haversack": 273,
+"Hat of Disguise": 270,
+"Hat of Many Spells": 270,
+"Headband of Intellect": 272,
+"Helm of Brilliance": 272,
+"Helm of Comprehending Languages": 272,
+"Helm of Teleportation": 272,
+"Holy Avenger": 273,
+"Horn of Blasting": 274,
+"Horn of Valhalla": 274,
+"Horseshoes of a Zephyr": 274,
+"Horseshoes of Speed": 274,
+"Immovable Rod": 274,
+"Instant Fortress": 251,
+"Ioun Stone": 277,
+"Iron Bands": 278,
+"Iron Flask": 278,
+"Javelin of Lightning": 278,
+"Lantern of Revealing": 279,
+"Luck Blade": 279,
+"Mace of Disruption": 280,
+"Mace of Smiting": 280,
+"Mace of Terror": 280,
+"Mantle of Spell Resistance": 280,
+"Manual of Bodily Health": 281,
+"Manual of Gainful Exercise": 281,
+"Manual of Golems": 281,
+"Marvelous Pigments": 285,
+"Medallion of Thoughts": 282,
+"Mirror of Life Trapping": 282,
+"Mithral Armor": 283,
+"Necklace of Adaptation": 284,
+"Necklace of Fireballs": 284,
+"Necklace of Prayer Beads": 285,
+"Nine Lives Stealer": 285,
+"Oathbow": 286,
+"Oil of Etherealness": 286,
+"Oil of Sharpness": 286,
+"Oil of Slipperiness": 287,
+"Pearl of Power": 288,
+"Periapt of Health": 288,
+"Periapt of Proof against Poison": 288,
+"Periapt of Wound Closure": 288,
+"Philter of Love": 289,
+"Pipes of Haunting": 289,
+"Pipes of the Sewers": 289,
+"Plate Armor of Etherealness": 290,
+"Portable Hole": 290,
+"Potion of Animal Friendship": 291,
+"Potion of Clairvoyance": 291,
+"Potion of Climbing": 291,
+"Potion of Diminution": 291,
+"Potion of Flying": 291,
+"Potion of Gaseous Form": 291,
+"Potion of Giant Strength": 292,
+"Potion of Growth": 292,
+"Potion of Heroism": 292,
+"Potion of Invisibility": 292,
+"Potion of Invulnerability": 292,
+"Potion of Longevity": 292,
+"Potion of Mind Reading": 292,
+"Potion of Poison": 292,
+"Potion of Resistance": 293,
+"Potion of Speed": 293,
+"Potion of Vitality": 293,
+"Potion of Water Breathing": 293,
+"Potions of Healing": 292,
+"Quarterstaff of the Acrobat": 295,
+"Ring of Animal Influence": 296,
+"Ring of Djinni Summoning": 296,
+"Ring of Elemental Command": 296,
+"Ring of Evasion": 297,
+"Ring of Feather Falling": 297,
+"Ring of Free Action": 297,
+"Ring of Invisibility": 297,
+"Ring of Jumping": 297,
+"Ring of Mind Shielding": 297,
+"Ring of Protection": 298,
+"Ring of Regeneration": 298,
+"Ring of Resistance": 298,
+"Ring of Shooting Stars": 298,
+"Ring of Spell Storing": 299,
+"Ring of Spell Turning": 299,
+"Ring of Swimming": 299,
+"Ring of Telekinesis": 299,
+"Ring of the Ram": 300,
+"Ring of Three Wishes": 300,
+"Ring of Warmth": 300,
+"Ring of Water Walking": 300,
+"Ring of X-ray Vision": 300,
+"Robe of Eyes": 301,
+"Robe of Scintillating Colors": 301,
+"Robe of Stars": 301,
+"Robe of the Archmagi": 302,
+"Robe of Useful Items": 302,
+"Rod of Absorption": 303,
+"Rod of Alertness": 303,
+"Rod of Lordly Might": 304,
+"Rod of Resurrection": 305,
+"Rod of Rulership": 305,
+"Rod of Security": 305,
+"Rope of Climbing": 305,
+"Rope of Entanglement": 305,
+"Scarab of Protection": 306,
+"Scimitar of Speed": 306,
+"Sending Stones": 307,
+"Sentinel Shield": 307,
+"Shield of Missile Attraction": 308,
+"Shield of the Cavalier": 308,
+"Slippers of Spider Climbing": 308,
+"Sovereign Glue": 309,
+"Spell Scroll": 309,
+"Spellguard Shield": 309,
+"Sphere of Annihilation": 310,
+"Staff of Charming": 311,
+"Staff of Fire": 311,
+"Staff of Healing": 312,
+"Staff of Power": 312,
+"Staff of Striking": 313,
+"Staff of Swarming Insects": 313,
+"Staff of the Python": 315,
+"Staff of the Woodlands": 315,
+"Staff of Withering": 316,
+"Stone of Controlling Earth Elementals": 316,
+"Stone of Good Luck (Luckstone)": 316,
+"Sun Blade": 316,
+"Sword of Life Stealing": 318,
+"Sword of Sharpness": 318,
+"Sword of Wounding": 318,
+"Talisman of Pure Good": 318,
+"Talisman of the Sphere": 319,
+"Thunderous Greatclub": 320,
+"Tome of Clear Thought": 321,
+"Tome of Leadership and Influence": 321,
+"Tome of Understanding": 321,
+"Trident of Fish Command": 321,
+"Universal Solvent": 322,
+"Vicious Weapon": 322,
+"Vorpal Sword": 322,
+"Wand of Binding": 322,
+"Wand of Enemy Detection": 323,
+"Wand of Fear": 323,
+"Wand of Fireballs": 323,
+"Wand of Lightning Bolts": 324,
+"Wand of Magic Detection": 324,
+"Wand of Magic Missiles": 324,
+"Wand of Paralysis": 325,
+"Wand of Polymorph": 325,
+"Wand of Secrets": 326,
+"Wand of the War Mage": 326,
+"Wand of Web": 326,
+"Wand of Wonder": 326,
+"Weapon of Warning": 328,
+"Well of Many Worlds": 328,
+"Wind Fan": 329,
+"Winged Boots": 329,
+"Wings of Flying": 329,
+"Ammunition, +1, +2, or +3": 232,
+"Shield, +1, +2, or +3": 307,
+"Weapon, +1, +2, or +3": 328,
+"Wand of the War Mage, +1, +2, or +3": 326
+},
+"rows": [
+{
+"page": 231,
+"raw": "ADAMANTINEARMOR",
+"src": "head"
+},
+{
+"page": 231,
+"raw": "ADAMANTINEWEAPON",
+"src": "head"
+},
+{
+"page": 231,
+"raw": "ALCHEMYJUG",
+"src": "scan"
+},
+{
+"page": 232,
+"raw": "AMMUNITION,+I,+2,OR+3",
+"src": "head"
+},
+{
+"page": 232,
+"raw": "AMMUNITION OFSLAYING",
+"src": "head"
+},
+{
+"page": 232,
+"raw": "AMULET OFHEALTH",
+"src": "head"
+},
+{
+"page": 232,
+"raw": "AMULETOFPROOFAGAINSTDETECTION ANDLOCATION",
+"src": "head"
+},
+{
+"page": 233,
+"raw": "AMULETOFTHEPLANES",
+"src": "head"
+},
+{
+"page": 233,
+"raw": "ANIMATEDSHIELD",
+"src": "head"
+},
+{
+"page": 233,
+"raw": "APPARATUSOFKWALISH",
+"src": "head"
+},
+{
+"page": 234,
+"raw": "ARMOR OF GLEAMING",
+"src": "head"
+},
+{
+"page": 234,
+"raw": "ARMOR OFINVULNERABILITY",
+"src": "head"
+},
+{
+"page": 235,
+"raw": "ARMOR OFRESISTANCE",
+"src": "head"
+},
+{
+"page": 235,
+"raw": "ARMOR OFVULNERABILITY",
+"src": "head"
+},
+{
+"page": 235,
+"raw": "FIARMOR (PLATEARMOR) ARROW-CATCHINGSHIELD",
+"src": "head"
+},
+{
+"page": 235,
+"raw": "AXE OFTHEDWARVISHLORDS",
+"src": "head"
+},
+{
+"page": 236,
+"raw": "BABAYAGA'SDANCINGBROOM",
+"src": "head"
+},
+{
+"page": 237,
+"raw": "BAG OFBEANS",
+"src": "head"
+},
+{
+"page": 238,
+"raw": "BAG OFHOLDING",
+"src": "head"
+},
+{
+"page": 238,
+"raw": "BAG OF TRICKS",
+"src": "head"
+},
+{
+"page": 238,
+"raw": "BEAD OFFORCE",
+"src": "head"
+},
+{
+"page": 238,
+"raw": "BAG OFDEVOURING",
+"src": "scan"
+},
+{
+"page": 239,
+"raw": "BEAD OFREFRESHMENT",
+"src": "head"
+},
+{
+"page": 239,
+"raw": "BAG OF HOLOING BAG OF TRICKS BELTOF DWARVENKIND BELT OFDWARVENKIND",
+"src": "head"
+},
+{
+"page": 239,
+"raw": "BEAD OFNOURISHMENT",
+"src": "scan"
+},
+{
+"page": 240,
+"raw": "BELT OF GIANTSTRENGTH",
+"src": "head"
+},
+{
+"page": 240,
+"raw": "BERSERKERAXE",
+"src": "head"
+},
+{
+"page": 240,
+"raw": "BLACKRAZOR",
+"src": "head"
+},
+{
+"page": 241,
+"raw": "BLACKRATOR BOOKOFEXALTEDDEEDS",
+"src": "head"
+},
+{
+"page": 242,
+"raw": "BOOK OFVILEDARKNESS",
+"src": "head"
+},
+{
+"page": 243,
+"raw": "BOOTS OFELVENKIND",
+"src": "head"
+},
+{
+"page": 243,
+"raw": "BOOTS OFFALSETRACKS",
+"src": "head"
+},
+{
+"page": 243,
+"raw": "BOOTSOFLEVITATION",
+"src": "head"
+},
+{
+"page": 244,
+"raw": "ELVENKIND BOOTSOFSPEED",
+"src": "head"
+},
+{
+"page": 244,
+"raw": "BOOTSOFSTRIDINGAND SPRINGING",
+"src": "head"
+},
+{
+"page": 244,
+"raw": "BOOTS OFTHEWINTERLANDS",
+"src": "head"
+},
+{
+"page": 244,
+"raw": "BRACERS OFARCHERY",
+"src": "head"
+},
+{
+"page": 244,
+"raw": "BOWLOFCOMMANDINGWATER ELEMENTALS",
+"src": "scan"
+},
+{
+"page": 245,
+"raw": "BRACERSOFDEFENSE BROOCHOF SHIELDING BRACERSOF ARCHERY BRATIEROF COMMANDING FIREELEMENTALS BRACERS OF DEFENSE",
+"src": "head"
+},
+{
+"page": 245,
+"raw": "BRAZIER OFCOMMANDINGFIRE ELEMENTALS",
+"src": "head"
+},
+{
+"page": 245,
+"raw": "BROOCHOFSHIELDING",
+"src": "head"
+},
+{
+"page": 245,
+"raw": "BROOMOF FLYING BROOMOFFLYING",
+"src": "head"
+},
+{
+"page": 245,
+"raw": "CANDLEOFINVOCATION",
+"src": "head"
+},
+{
+"page": 246,
+"raw": "CANDLE OFTHEDEEP",
+"src": "head"
+},
+{
+"page": 246,
+"raw": "CAPEOFTHEMOUNTEBANK",
+"src": "head"
+},
+{
+"page": 246,
+"raw": "CAPOFWATERBREATHING",
+"src": "scan"
+},
+{
+"page": 246,
+"raw": "CARPET OFFLYING",
+"src": "scan"
+},
+{
+"page": 247,
+"raw": "CAST-OFFARMOR",
+"src": "head"
+},
+{
+"page": 247,
+"raw": "CAULDRON OFREBIRTH",
+"src": "head"
+},
+{
+"page": 247,
+"raw": "CENSER OF CONTROLLINGAIRELEMENTALS",
+"src": "head"
+},
+{
+"page": 247,
+"raw": "CHARLATAN'SDIE",
+"src": "head"
+},
+{
+"page": 248,
+"raw": "CIRCLET OF BLASTING CLOAKOF DISPLACEMENT CHIME OF OPENING CHIME OF OPENING",
+"src": "head"
+},
+{
+"page": 248,
+"raw": "CLOAK OFDISPLACEMENT",
+"src": "head"
+},
+{
+"page": 248,
+"raw": "CLOAKOFELVENKIND",
+"src": "head"
+},
+{
+"page": 248,
+"raw": "CLOAK OFINVISIBILITY",
+"src": "head"
+},
+{
+"page": 248,
+"raw": "CLOAK OFARACHNIDA",
+"src": "scan"
+},
+{
+"page": 248,
+"raw": "CLOAKOFBILLOWING",
+"src": "scan"
+},
+{
+"page": 249,
+"raw": "CLOAKOF ELVENKINO CLOAKOF MANY FASHIONS CLOAK OFMANYFASHIONS",
+"src": "head"
+},
+{
+"page": 249,
+"raw": "CLOAKOFPROTECTION",
+"src": "head"
+},
+{
+"page": 249,
+"raw": "CLOAK OF THEBAT",
+"src": "head"
+},
+{
+"page": 249,
+"raw": "CLOCKWORKAMULET",
+"src": "head"
+},
+{
+"page": 249,
+"raw": "CLOTHES OFMENDING",
+"src": "head"
+},
+{
+"page": 249,
+"raw": "CRYSTALBALL",
+"src": "scan"
+},
+{
+"page": 250,
+"raw": "CRYSTALBALLOFMINDREADING",
+"src": "head"
+},
+{
+"page": 250,
+"raw": "CRYSTALBALL OFTELEPATHY",
+"src": "head"
+},
+{
+"page": 250,
+"raw": "CRYSTALBALLOFTRUESEEING",
+"src": "head"
+},
+{
+"page": 250,
+"raw": "CUBE OF FORCE",
+"src": "head"
+},
+{
+"page": 251,
+"raw": "DAERN'SINSTANTFORTRESS",
+"src": "head"
+},
+{
+"page": 251,
+"raw": "CUBE OFSUMMONING",
+"src": "scan"
+},
+{
+"page": 251,
+"raw": "CUBIC GATE",
+"src": "scan"
+},
+{
+"page": 252,
+"raw": "DAGGER OFVENOM",
+"src": "head"
+},
+{
+"page": 252,
+"raw": "DANCING SWORD",
+"src": "head"
+},
+{
+"page": 252,
+"raw": "DARKSHARDAMULET",
+"src": "head"
+},
+{
+"page": 253,
+"raw": "DECANTEROFENDLESSWATER",
+"src": "head"
+},
+{
+"page": 253,
+"raw": "DECK OFILLUSIONS",
+"src": "head"
+},
+{
+"page": 254,
+"raw": "DECK OFMANY THINGS",
+"src": "scan"
+},
+{
+"page": 256,
+"raw": "DEFENDER",
+"src": "head"
+},
+{
+"page": 256,
+"raw": "DEMONOMICON OFIGGWILV",
+"src": "head"
+},
+{
+"page": 256,
+"raw": "DEMONARMOR",
+"src": "scan"
+},
+{
+"page": 258,
+"raw": "DRAGON SCALE MAIL DIMENSIONALSHACKLES",
+"src": "head"
+},
+{
+"page": 258,
+"raw": "DRAGONSCALEMAIL",
+"src": "head"
+},
+{
+"page": 258,
+"raw": "DRAGONSLAYER",
+"src": "head"
+},
+{
+"page": 258,
+"raw": "DRIFTGLOBE",
+"src": "head"
+},
+{
+"page": 258,
+"raw": "DREAD HELM",
+"src": "scan"
+},
+{
+"page": 259,
+"raw": "DWARVEN PLATE",
+"src": "head"
+},
+{
+"page": 259,
+"raw": "DUSTOFDISAPPEARANCE",
+"src": "scan"
+},
+{
+"page": 259,
+"raw": "DUSTOFDRYNESS",
+"src": "scan"
+},
+{
+"page": 259,
+"raw": "DUST OF SNEEZING AND CHOKING",
+"src": "scan"
+},
+{
+"page": 260,
+"raw": "DWARVENTHROWER",
+"src": "head"
+},
+{
+"page": 260,
+"raw": "EARHORN OFHEARING",
+"src": "scan"
+},
+{
+"page": 260,
+"raw": "EFREETIBOTTLE",
+"src": "scan"
+},
+{
+"page": 261,
+"raw": "EFREETICHAIN",
+"src": "head"
+},
+{
+"page": 261,
+"raw": "ELEMENTAL GEM",
+"src": "head"
+},
+{
+"page": 261,
+"raw": "ELIXIR OFHEALTH",
+"src": "head"
+},
+{
+"page": 261,
+"raw": "ELVEN CHAIN",
+"src": "head"
+},
+{
+"page": 261,
+"raw": "ENERGYBOW",
+"src": "head"
+},
+{
+"page": 261,
+"raw": "ENDURING SPELLBOOK",
+"src": "scan"
+},
+{
+"page": 262,
+"raw": "ENSPELLEDARMOR",
+"src": "head"
+},
+{
+"page": 262,
+"raw": "ENSPELLED STAFF",
+"src": "head"
+},
+{
+"page": 262,
+"raw": "ENSPELLED WEAPON",
+"src": "head"
+},
+{
+"page": 263,
+"raw": "EYEANDHAND OFVECNA",
+"src": "head"
+},
+{
+"page": 263,
+"raw": "ERSATZEYE",
+"src": "scan"
+},
+{
+"page": 263,
+"raw": "EVERSMOKING BOTTLE",
+"src": "scan"
+},
+{
+"page": 265,
+"raw": "EYESOF CHARMING EYESOF CHARMING",
+"src": "head"
+},
+{
+"page": 265,
+"raw": "EYES OFMINUTESEEING",
+"src": "head"
+},
+{
+"page": 265,
+"raw": "EYES OFTHEEAGLE",
+"src": "head"
+},
+{
+"page": 265,
+"raw": "FIGURINEOFWONDROUSPOWER",
+"src": "scan"
+},
+{
+"page": 267,
+"raw": "FLAMETONGUE",
+"src": "head"
+},
+{
+"page": 267,
+"raw": "FOLDING BOAT",
+"src": "head"
+},
+{
+"page": 267,
+"raw": "FROSTBRAND",
+"src": "head"
+},
+{
+"page": 268,
+"raw": "GAUNTLETS OF OGREPOWER",
+"src": "head"
+},
+{
+"page": 268,
+"raw": "GEM OFSEEING",
+"src": "head"
+},
+{
+"page": 268,
+"raw": "GIANTSLAYER",
+"src": "head"
+},
+{
+"page": 268,
+"raw": "GLAMOUREDSTUDDEDLEATHER",
+"src": "head"
+},
+{
+"page": 268,
+"raw": "GEM OFBRIGHTNESS",
+"src": "scan"
+},
+{
+"page": 269,
+"raw": "GLOVESOFSWIMMINGAND CLIMBING",
+"src": "head"
+},
+{
+"page": 269,
+"raw": "GLOVES OFTHIEVERY",
+"src": "head"
+},
+{
+"page": 269,
+"raw": "GOGGLESOFNIGHT",
+"src": "head"
+},
+{
+"page": 269,
+"raw": "HAGEYE",
+"src": "head"
+},
+{
+"page": 269,
+"raw": "HAMMER OFTHUNDERBOLTS",
+"src": "head"
+},
+{
+"page": 269,
+"raw": "GLOVES OFMISSILESNARING",
+"src": "scan"
+},
+{
+"page": 270,
+"raw": "HAT OFDISGUISE",
+"src": "scan"
+},
+{
+"page": 270,
+"raw": "HAT OFMANYSPELLS",
+"src": "scan"
+},
+{
+"page": 271,
+"raw": "HAT OFWIZARDRY",
+"src": "head"
+},
+{
+"page": 271,
+"raw": "HAT OFVERMIN",
+"src": "scan"
+},
+{
+"page": 272,
+"raw": "HEADBANO OF INTELLECT HELMOF BRILLIANCE HEADBAND OFINTELLECT",
+"src": "head"
+},
+{
+"page": 272,
+"raw": "HELM OFBRILLIANCE",
+"src": "head"
+},
+{
+"page": 272,
+"raw": "HELM OF COMPREHENDINGLANGUAGES",
+"src": "head"
+},
+{
+"page": 272,
+"raw": "HELM OFTELEPORTATION",
+"src": "head"
+},
+{
+"page": 273,
+"raw": "HEWARD'SHANDY HAVERSACK HELMOF TELEPORTATION HEWARD'SHANDYHAVERSACK",
+"src": "head"
+},
+{
+"page": 273,
+"raw": "HOLY AVENGER",
+"src": "head"
+},
+{
+"page": 274,
+"raw": "HORN OFSILENTALARM",
+"src": "head"
+},
+{
+"page": 274,
+"raw": "HORN OFVALHALLA",
+"src": "head"
+},
+{
+"page": 274,
+"raw": "HORSESHOES OF AZEPHYR",
+"src": "head"
+},
+{
+"page": 274,
+"raw": "HORSESHOES OFSPEED",
+"src": "head"
+},
+{
+"page": 274,
+"raw": "IMMOVABLEROD",
+"src": "head"
+},
+{
+"page": 274,
+"raw": "HORN OF BLASTING",
+"src": "scan"
+},
+{
+"page": 275,
+"raw": "HORNOF BLASTING INSTRUMENT OFILLUSIONS",
+"src": "head"
+},
+{
+"page": 276,
+"raw": "INSTRUMENTOFTHEBARDS",
+"src": "scan"
+},
+{
+"page": 277,
+"raw": "IOUNSTONE",
+"src": "head"
+},
+{
+"page": 278,
+"raw": "IRON BANOS OF BILARRO JAVELIN OF LIGHTNING IRONBANDSOFBILARRO",
+"src": "head"
+},
+{
+"page": 278,
+"raw": "IRON FLASK",
+"src": "head"
+},
+{
+"page": 279,
+"raw": "(SHORTSWORO) JAVELIN OFLIGHTNING",
+"src": "head"
+},
+{
+"page": 279,
+"raw": "KEOGHTOM'SOINTMENT",
+"src": "head"
+},
+{
+"page": 279,
+"raw": "LUCK BLADE",
+"src": "head"
+},
+{
+"page": 279,
+"raw": "LUTE OFTHUNDEROUS THUMPING",
+"src": "head"
+},
+{
+"page": 279,
+"raw": "LANTERN OFREVEALING",
+"src": "scan"
+},
+{
+"page": 279,
+"raw": "LOCK OFTRICKERY",
+"src": "scan"
+},
+{
+"page": 280,
+"raw": "MACE OFDISRUPTION",
+"src": "head"
+},
+{
+"page": 280,
+"raw": "MACE OFSMITING",
+"src": "head"
+},
+{
+"page": 280,
+"raw": "MACE OFTERROR",
+"src": "head"
+},
+{
+"page": 280,
+"raw": "MANTLE OFSPELLRESISTANCE",
+"src": "head"
+},
+{
+"page": 281,
+"raw": "MANUALOF GAINFULEXERCISE",
+"src": "head"
+},
+{
+"page": 281,
+"raw": "MANUALOFBODILYHEALTH",
+"src": "scan"
+},
+{
+"page": 281,
+"raw": "MANUALOF GOLEMS",
+"src": "scan"
+},
+{
+"page": 282,
+"raw": "MEOALLION OF THOUGHTS MANUALOF QUICHNESS OF ACTION MANUALOFOUICKNESS OFACTION",
+"src": "head"
+},
+{
+"page": 282,
+"raw": "MARINER'SARMOR",
+"src": "head"
+},
+{
+"page": 282,
+"raw": "MEDALLION OFTHOUGHTS",
+"src": "head"
+},
+{
+"page": 282,
+"raw": "MIRROR OFLIFETRAPPING",
+"src": "scan"
+},
+{
+"page": 283,
+"raw": "MITHRALARMOR",
+"src": "head"
+},
+{
+"page": 283,
+"raw": "MOONBLADE",
+"src": "head"
+},
+{
+"page": 284,
+"raw": "MOON-TOUCHED SWORD(RAPIER) MOON-TOUCHED SWORD",
+"src": "head"
+},
+{
+"page": 284,
+"raw": "MYSTERYKEY",
+"src": "head"
+},
+{
+"page": 284,
+"raw": "NATURE'SMANTLE",
+"src": "head"
+},
+{
+"page": 284,
+"raw": "NECKLACEOFADAPTATION",
+"src": "head"
+},
+{
+"page": 284,
+"raw": "NECKLACE OFFIREBALLS",
+"src": "head"
+},
+{
+"page": 285,
+"raw": "NECKLACE OFPRAYERBEADS",
+"src": "head"
+},
+{
+"page": 285,
+"raw": "NINELIVESSTEALER",
+"src": "head"
+},
+{
+"page": 285,
+"raw": "NOLZUR'SMARVELOUSPIGMENTS",
+"src": "scan"
+},
+{
+"page": 286,
+"raw": "OATHBOW",
+"src": "head"
+},
+{
+"page": 286,
+"raw": "ORBOF DIRECTION OILOFETHEREALNESS",
+"src": "head"
+},
+{
+"page": 286,
+"raw": "OILOFSHARPNESS",
+"src": "head"
+},
+{
+"page": 287,
+"raw": "ORBOF DRAGONKINO OIL OFSLIPPERINESS",
+"src": "head"
+},
+{
+"page": 287,
+"raw": "ORBOFDIRECTION",
+"src": "head"
+},
+{
+"page": 287,
+"raw": "ORB OFDRAGONKIND",
+"src": "head"
+},
+{
+"page": 288,
+"raw": "ORBOFTIME",
+"src": "head"
+},
+{
+"page": 288,
+"raw": "PEARLOFPOWER",
+"src": "head"
+},
+{
+"page": 288,
+"raw": "PERIAPT OFHEALTH",
+"src": "head"
+},
+{
+"page": 288,
+"raw": "PERIAPT OFPROOFAGAINSTPOISON",
+"src": "head"
+},
+{
+"page": 288,
+"raw": "PERIAPT OFWOUND CLOSURE",
+"src": "head"
+},
+{
+"page": 288,
+"raw": "PERFUME OFBEWITCHING",
+"src": "scan"
+},
+{
+"page": 289,
+"raw": "PHILTER OFLOVE",
+"src": "head"
+},
+{
+"page": 289,
+"raw": "PIPES OFHAUNTING",
+"src": "head"
+},
+{
+"page": 289,
+"raw": "PIPES OFTHE SEWERS",
+"src": "head"
+},
+{
+"page": 289,
+"raw": "PIPE OFSMOKEMONSTERS",
+"src": "scan"
+},
+{
+"page": 290,
+"raw": "PLATEARMOROFETHEREALNESS",
+"src": "head"
+},
+{
+"page": 290,
+"raw": "PORTABLEHOLE",
+"src": "head"
+},
+{
+"page": 290,
+"raw": "POLE OFANGLING",
+"src": "scan"
+},
+{
+"page": 290,
+"raw": "POLE OF COLLAPSING",
+"src": "scan"
+},
+{
+"page": 291,
+"raw": "POTION OFANIMALFRIENDSHIP",
+"src": "head"
+},
+{
+"page": 291,
+"raw": "POTION OF CLAIRVOYANCE",
+"src": "head"
+},
+{
+"page": 291,
+"raw": "POTION OF CLIMBING",
+"src": "head"
+},
+{
+"page": 291,
+"raw": "POTION OF COMPREHENSION",
+"src": "head"
+},
+{
+"page": 291,
+"raw": "POTION OFDIMINUTION",
+"src": "head"
+},
+{
+"page": 291,
+"raw": "POTION OFFIREBREATH",
+"src": "head"
+},
+{
+"page": 291,
+"raw": "POTION OFFLYING",
+"src": "head"
+},
+{
+"page": 291,
+"raw": "POTION OF GASEOUSFORM",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTION OFGREATERINVISIBILITY",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTIONOF GROWTH",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "(greater)",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "(superior)",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTION OFHEROISM",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTION OFINVISIBILITY",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTION OFINVULNERABILITY",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTION OFLONGEVITY",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTION OFMIND READING",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTION OFPOISON",
+"src": "head"
+},
+{
+"page": 292,
+"raw": "POTION OF GIANTSTRENGTH",
+"src": "scan"
+},
+{
+"page": 292,
+"raw": "POTIONS OF HEALING",
+"src": "scan"
+},
+{
+"page": 293,
+"raw": "POTION OFPUGILISM",
+"src": "head"
+},
+{
+"page": 293,
+"raw": "POTION OFRESISTANCE",
+"src": "head"
+},
+{
+"page": 293,
+"raw": "POTIONOF PUGILISM ALINIEISIANI POTIONOF VITALITY",
+"src": "head"
+},
+{
+"page": 293,
+"raw": "POTIONOF PUGILISM ALINIEISIANI POTIONOF VITALITY POTION OF SPEED",
+"src": "head"
+},
+{
+"page": 293,
+"raw": "POTIONOFVITALITY",
+"src": "head"
+},
+{
+"page": 293,
+"raw": "POTION OFWATERBREATHING",
+"src": "head"
+},
+{
+"page": 293,
+"raw": "POT OF AWAKENING",
+"src": "scan"
+},
+{
+"page": 294,
+"raw": "PROSTHETICLIMB",
+"src": "head"
+},
+{
+"page": 294,
+"raw": "QUAAL'SFEATHERTOKEN",
+"src": "scan"
+},
+{
+"page": 295,
+"raw": "QUARTERSTAFFOFTHEACROBAT",
+"src": "head"
+},
+{
+"page": 295,
+"raw": "QUIVEROFEHLONNA",
+"src": "head"
+},
+{
+"page": 296,
+"raw": "RING OF ANIMAL INFLUENCE RINGOF DJINNI ONINOWWOS",
+"src": "head"
+},
+{
+"page": 296,
+"raw": "RING OF ANIMAL INFLUENCE RINGOF DJINNI ONINOWWOS RING OFANIMALINFLUENCE",
+"src": "head"
+},
+{
+"page": 296,
+"raw": "RING OFDJINNISUMMONING",
+"src": "head"
+},
+{
+"page": 296,
+"raw": "RING OFELEMENTALCOMMAND",
+"src": "head"
+},
+{
+"page": 297,
+"raw": "RING OFEVASION",
+"src": "head"
+},
+{
+"page": 297,
+"raw": "RING OFFEATHERFALLING",
+"src": "head"
+},
+{
+"page": 297,
+"raw": "RINGOF ALITIEISIANT RING OF MIND SHIELDING",
+"src": "head"
+},
+{
+"page": 297,
+"raw": "RINGOF ALITIEISIANT RING OF MIND SHIELDING RING OF FREE ACTION",
+"src": "head"
+},
+{
+"page": 297,
+"raw": "RING OFINVISIBILITY",
+"src": "head"
+},
+{
+"page": 297,
+"raw": "RING OFJUMPING",
+"src": "head"
+},
+{
+"page": 297,
+"raw": "RING OF MIND SHIELDING",
+"src": "head"
+},
+{
+"page": 298,
+"raw": "RING OFPROTECTION",
+"src": "head"
+},
+{
+"page": 298,
+"raw": "RING OF REGENERATION",
+"src": "head"
+},
+{
+"page": 298,
+"raw": "RING OF RESISTANCE",
+"src": "head"
+},
+{
+"page": 298,
+"raw": "RING OFSHOOTING STARS",
+"src": "head"
+},
+{
+"page": 299,
+"raw": "RING OFSPELLSTORING",
+"src": "head"
+},
+{
+"page": 299,
+"raw": "RING OFSPELLTURNING",
+"src": "head"
+},
+{
+"page": 299,
+"raw": "RINGOFSWIMMING",
+"src": "head"
+},
+{
+"page": 299,
+"raw": "RING OFTELEKINESIS",
+"src": "head"
+},
+{
+"page": 300,
+"raw": "RINGOF THERAM RINGOF WARMTH",
+"src": "head"
+},
+{
+"page": 300,
+"raw": "RINGOF THERAM RINGOF WARMTH RING OF THE RAM",
+"src": "head"
+},
+{
+"page": 300,
+"raw": "RING OFTHREEWISHES",
+"src": "head"
+},
+{
+"page": 300,
+"raw": "RING OFWARMTH",
+"src": "head"
+},
+{
+"page": 300,
+"raw": "RING OF WATER WALKING RINGOF THREE WISHES",
+"src": "head"
+},
+{
+"page": 300,
+"raw": "RING OF WATER WALKING RINGOF THREE WISHES RING OFWATERWALKING",
+"src": "head"
+},
+{
+"page": 300,
+"raw": "RING OFX-RAYVISION",
+"src": "head"
+},
+{
+"page": 300,
+"raw": "RIVAL COIN",
+"src": "scan"
+},
+{
+"page": 301,
+"raw": "ROBE OF EYES",
+"src": "head"
+},
+{
+"page": 301,
+"raw": "ROBEOFSCINTILLATING COLORS",
+"src": "head"
+},
+{
+"page": 301,
+"raw": "ROBEOFSTARS",
+"src": "head"
+},
+{
+"page": 302,
+"raw": "ROBEOFTHE ARCHMAGI ROBEOF USEFUL ITEMS ROBE OFUSEFULITEMS",
+"src": "head"
+},
+{
+"page": 303,
+"raw": "ROD OFABSORPTION",
+"src": "head"
+},
+{
+"page": 303,
+"raw": "ROD OFALERTNESS",
+"src": "head"
+},
+{
+"page": 304,
+"raw": "ROD OFLORDLYMIGHT",
+"src": "head"
+},
+{
+"page": 305,
+"raw": "ROD OFRESURRECTION",
+"src": "head"
+},
+{
+"page": 305,
+"raw": "ROD OFRULERSHIP",
+"src": "head"
+},
+{
+"page": 305,
+"raw": "ROD OFSECURITY",
+"src": "head"
+},
+{
+"page": 305,
+"raw": "ROD OFTHEPACTKEEPER",
+"src": "head"
+},
+{
+"page": 305,
+"raw": "ROPE OFENTANGLEMENT",
+"src": "head"
+},
+{
+"page": 305,
+"raw": "ROPE OF CLIMBING",
+"src": "scan"
+},
+{
+"page": 306,
+"raw": "RUBY OFTHEWAR MAGE",
+"src": "head"
+},
+{
+"page": 306,
+"raw": "SCARAB OFPROTECTION",
+"src": "head"
+},
+{
+"page": 306,
+"raw": "SCIMITAR OFSPEED",
+"src": "head"
+},
+{
+"page": 306,
+"raw": "SCROLLOFPROTECTION",
+"src": "head"
+},
+{
+"page": 306,
+"raw": "ROPE OF MENDING",
+"src": "scan"
+},
+{
+"page": 306,
+"raw": "SADDLE OFTHE CAVALIER",
+"src": "scan"
+},
+{
+"page": 307,
+"raw": "SCROLLOFTITANSUMMONING",
+"src": "head"
+},
+{
+"page": 307,
+"raw": "SENTINEL SHIELD",
+"src": "head"
+},
+{
+"page": 307,
+"raw": "SHIELD,+1,+2,OR+3",
+"src": "head"
+},
+{
+"page": 307,
+"raw": "SHIELD OFEXPRESSION",
+"src": "head"
+},
+{
+"page": 307,
+"raw": "SENDING STONES",
+"src": "scan"
+},
+{
+"page": 308,
+"raw": "SHIELD OFMISSILEATTRACTION",
+"src": "head"
+},
+{
+"page": 308,
+"raw": "SHIELD OFTHE CAVALIER",
+"src": "head"
+},
+{
+"page": 308,
+"raw": "SILVEREDWEAPON",
+"src": "head"
+},
+{
+"page": 308,
+"raw": "SLIPPERS OFSPIDER CLIMBING",
+"src": "head"
+},
+{
+"page": 309,
+"raw": "SMOLDERINGARMOR",
+"src": "head"
+},
+{
+"page": 309,
+"raw": "SPELLGUARDSHIELD",
+"src": "head"
+},
+{
+"page": 309,
+"raw": "SPELLSCROLL",
+"src": "head"
+},
+{
+"page": 309,
+"raw": "SOVEREIGN GLUE",
+"src": "scan"
+},
+{
+"page": 310,
+"raw": "STAFFOFADORNMENT",
+"src": "head"
+},
+{
+"page": 310,
+"raw": "SPHEREOFANNIHILATION",
+"src": "scan"
+},
+{
+"page": 310,
+"raw": "SPIRITBOARD",
+"src": "scan"
+},
+{
+"page": 311,
+"raw": "STAFFOFCHARMING",
+"src": "head"
+},
+{
+"page": 311,
+"raw": "STAFF OFFIRE SPIRIT BOARO FES",
+"src": "head"
+},
+{
+"page": 311,
+"raw": "STAFF OFFIRE SPIRIT BOARO FES STAFF OFFIRE",
+"src": "head"
+},
+{
+"page": 312,
+"raw": "STAFFOFFLOWERS",
+"src": "head"
+},
+{
+"page": 312,
+"raw": "STAFFOFHEALING",
+"src": "head"
+},
+{
+"page": 312,
+"raw": "STAFFOFPOWER",
+"src": "head"
+},
+{
+"page": 313,
+"raw": "STAFF OFSTRIKING",
+"src": "head"
+},
+{
+"page": 313,
+"raw": "STAFF OFSWARMINGINSECTS",
+"src": "head"
+},
+{
+"page": 313,
+"raw": "STAFF OFTHEADDER",
+"src": "head"
+},
+{
+"page": 315,
+"raw": "STAFF OFTHEPYTHON",
+"src": "head"
+},
+{
+"page": 315,
+"raw": "STAFF OFTHEWOODLANDS",
+"src": "head"
+},
+{
+"page": 316,
+"raw": "STAFF OFWITHERING",
+"src": "head"
+},
+{
+"page": 316,
+"raw": "STONE OF CONTROLLINGEARTH ELEMENTALS",
+"src": "head"
+},
+{
+"page": 316,
+"raw": "SUN BLADE",
+"src": "head"
+},
+{
+"page": 316,
+"raw": "STONE OFGOODLUCK(LUCKSTONE)",
+"src": "scan"
+},
+{
+"page": 317,
+"raw": "SWORD OFANSWERING",
+"src": "head"
+},
+{
+"page": 317,
+"raw": "SWORDOFKAS",
+"src": "head"
+},
+{
+"page": 318,
+"raw": "SWORD OFLIFESTEALING",
+"src": "head"
+},
+{
+"page": 318,
+"raw": "SWORD OFSHARPNESS",
+"src": "head"
+},
+{
+"page": 318,
+"raw": "SWORD OFVENGEANCE",
+"src": "head"
+},
+{
+"page": 318,
+"raw": "SWORD OFWOUNDING",
+"src": "head"
+},
+{
+"page": 318,
+"raw": "SYLVANTALON",
+"src": "head"
+},
+{
+"page": 318,
+"raw": "TALISMAN OFPURE GOOD",
+"src": "head"
+},
+{
+"page": 319,
+"raw": "SWOROOFLIFE STEALING(LONGSWORO) SWOROOF SHARPNESS (GREATSWORD) SYLVAN TALON (SCIMITAR) TALISMAN OFTHESPHERE",
+"src": "head"
+},
+{
+"page": 319,
+"raw": "TALKING DOLL",
+"src": "head"
+},
+{
+"page": 319,
+"raw": "TANKARDOFSOBRIETY",
+"src": "head"
+},
+{
+"page": 320,
+"raw": "TENTACLEROD",
+"src": "head"
+},
+{
+"page": 320,
+"raw": "THUNDEROUS GREATCLUB",
+"src": "head"
+},
+{
+"page": 321,
+"raw": "TOME OF CLEARTHOUGHT",
+"src": "head"
+},
+{
+"page": 321,
+"raw": "TOME OFTHESTILLEDTONGUE",
+"src": "head"
+},
+{
+"page": 321,
+"raw": "TOME OFUNDERSTANDING",
+"src": "head"
+},
+{
+"page": 321,
+"raw": "TRIDENTOFFISH COMMAND",
+"src": "head"
+},
+{
+"page": 321,
+"raw": "TOME OFLEADERSHIPANDINFLUENCE",
+"src": "scan"
+},
+{
+"page": 322,
+"raw": "VORPALSWORO (LONGSWORD) UNIVERSALSOLVENT",
+"src": "head"
+},
+{
+"page": 322,
+"raw": "VETERAN'S CANE",
+"src": "head"
+},
+{
+"page": 322,
+"raw": "VICIOUSWEAPON",
+"src": "head"
+},
+{
+"page": 322,
+"raw": "VORPALSWORD",
+"src": "head"
+},
+{
+"page": 322,
+"raw": "WALLOPINGAMMUNITION",
+"src": "head"
+},
+{
+"page": 322,
+"raw": "WAND OFBINDING",
+"src": "head"
+},
+{
+"page": 323,
+"raw": "WAND OF CONDUCTING",
+"src": "head"
+},
+{
+"page": 323,
+"raw": "WAND OFENEMYDETECTION",
+"src": "head"
+},
+{
+"page": 323,
+"raw": "WAND OF FIREBALLS",
+"src": "head"
+},
+{
+"page": 323,
+"raw": "WAND OF FIREBALLS WAND OFFEAR",
+"src": "head"
+},
+{
+"page": 324,
+"raw": "WAND OFLIGHTNINGBOLTS",
+"src": "head"
+},
+{
+"page": 324,
+"raw": "WAND OFMAGICDETECTION",
+"src": "head"
+},
+{
+"page": 324,
+"raw": "WAND OFMAGICMISSILES",
+"src": "head"
+},
+{
+"page": 324,
+"raw": "WAND OF ORCUS",
+"src": "head"
+},
+{
+"page": 325,
+"raw": "WAND OFPARALYSIS",
+"src": "head"
+},
+{
+"page": 325,
+"raw": "WANDOFPOLYMORPH",
+"src": "head"
+},
+{
+"page": 325,
+"raw": "WAND OFPYROTECHNICS",
+"src": "head"
+},
+{
+"page": 326,
+"raw": "WAND OFSECRETS",
+"src": "head"
+},
+{
+"page": 326,
+"raw": "WAND OFTHEWARMAGE,+1,+2,OR+3",
+"src": "head"
+},
+{
+"page": 326,
+"raw": "WAND OFWEB",
+"src": "head"
+},
+{
+"page": 326,
+"raw": "WAND OFWONDER",
+"src": "head"
+},
+{
+"page": 327,
+"raw": "WAVE",
+"src": "head"
+},
+{
+"page": 328,
+"raw": "WEAPON\uff0c+1,+2,OR+3",
+"src": "head"
+},
+{
+"page": 328,
+"raw": "WEAPON OFWARNING",
+"src": "head"
+},
+{
+"page": 328,
+"raw": "WELLOFMANYWORLDS",
+"src": "head"
+},
+{
+"page": 328,
+"raw": "WHELM",
+"src": "head"
+},
+{
+"page": 329,
+"raw": "WINGED BOOTS",
+"src": "head"
+},
+{
+"page": 329,
+"raw": "WINGS OF FLVING WINGED BOOTS WINGS OFFLYING",
+"src": "head"
+},
+{
+"page": 329,
+"raw": "WRAPSOFUNARMEDPOWER",
+"src": "head"
+},
+{
+"page": 329,
+"raw": "WIND FAN",
+"src": "scan"
+}
+],
+"used": [
+0,
+3,
+4,
+5,
+6,
+7,
+8,
+11,
+12,
+13,
+14,
+17,
+18,
+19,
+20,
+21,
+23,
+24,
+25,
+26,
+30,
+32,
+33,
+34,
+35,
+36,
+37,
+38,
+39,
+40,
+41,
+42,
+44,
+46,
+49,
+51,
+52,
+53,
+54,
+55,
+58,
+59,
+62,
+63,
+64,
+65,
+66,
+67,
+69,
+70,
+71,
+73,
+74,
+76,
+78,
+79,
+80,
+81,
+84,
+85,
+86,
+87,
+88,
+90,
+92,
+93,
+94,
+95,
+102,
+103,
+104,
+105,
+106,
+107,
+108,
+109,
+110,
+111,
+112,
+113,
+114,
+115,
+116,
+117,
+119,
+120,
+121,
+122,
+125,
+126,
+127,
+128,
+129,
+130,
+132,
+133,
+134,
+135,
+136,
+137,
+139,
+140,
+141,
+142,
+144,
+146,
+148,
+149,
+150,
+151,
+152,
+153,
+154,
+157,
+158,
+159,
+164,
+165,
+166,
+167,
+168,
+169,
+170,
+171,
+172,
+176,
+177,
+178,
+179,
+181,
+182,
+183,
+185,
+186,
+189,
+190,
+191,
+193,
+195,
+196,
+198,
+201,
+202,
+203,
+204,
+205,
+206,
+207,
+208,
+210,
+211,
+212,
+213,
+214,
+217,
+218,
+220,
+221,
+222,
+223,
+224,
+225,
+226,
+227,
+228,
+229,
+230,
+231,
+232,
+233,
+234,
+235,
+236,
+237,
+238,
+239,
+240,
+241,
+242,
+243,
+244,
+245,
+247,
+248,
+249,
+250,
+251,
+252,
+253,
+254,
+255,
+256,
+258,
+259,
+261,
+262,
+267,
+268,
+270,
+271,
+272,
+274,
+276,
+277,
+278,
+280,
+282,
+283,
+284,
+286,
+287,
+288,
+289,
+291,
+292,
+293,
+294,
+295,
+296,
+299,
+300,
+302,
+304,
+305,
+309,
+310,
+312,
+313,
+314,
+315,
+317,
+318,
+320,
+322,
+323,
+324,
+325,
+326,
+327,
+329,
+330,
+332,
+333,
+334,
+335,
+337,
+338,
+339,
+341,
+342,
+344
+]
+}
