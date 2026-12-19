@@ -96,6 +96,71 @@
     text-align: center;
   }
 
+  /* ---------- progress pips ---------- */
+  .pips {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: -6px;
+  }
+
+  .pip {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 2px solid #34315e;
+    background: #201d3b;
+    color: var(--muted);
+    font: 700 12px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pip.is-current {
+    border-color: var(--edge);
+    color: #fff;
+  }
+
+  .pip.is-pass {
+    border-color: var(--good);
+    background: rgba(143, 227, 164, .12);
+    color: var(--good);
+  }
+
+  .pip.is-fail {
+    border-color: var(--bad);
+    background: rgba(255, 138, 150, .12);
+    color: var(--bad);
+    text-decoration: line-through;
+  }
+
+  .pip.is-pass::after,
+  .pip.is-fail::after {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    display: grid;
+    place-items: center;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--panel);
+    font-size: 9px;
+    line-height: 1;
+  }
+
+  .pip.is-pass::after {
+    content: "✓";
+    color: var(--good);
+  }
+
+  .pip.is-fail::after {
+    content: "✕";
+    color: var(--bad);
+  }
+
   /* ---------- tray ---------- */
   .tray {
     position: relative;
@@ -388,6 +453,7 @@
 
   <section class="panel dice-panel">
     <div class="check" id="check"></div>
+    <div class="pips" id="pips" role="group" aria-label="Trial 1 of 4"></div>
 
     <div class="tray" id="tray">
       <div class="die-shadow" id="shadow"></div>
@@ -416,7 +482,7 @@
 
     <div class="result" id="result" role="status" aria-live="polite">Roll the d20 to try.</div>
 
-    <button class="roll-btn" id="rollBtn" type="button">Roll d20</button>
+    <button class="roll-btn" id="rollBtn" type="button" aria-describedby="check">Roll d20</button>
     <p class="hint">or press Space</p>
   </section>
 </main>
@@ -431,6 +497,7 @@
   var btn = document.getElementById('rollBtn');
   var sparks = document.getElementById('sparks');
   var checkEl = document.getElementById('check');
+  var pipsEl = document.getElementById('pips');
   var log = document.getElementById('log');
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -476,6 +543,8 @@
   var phase = 'idle'; /* idle | rolling | showing */
   var index = 0;
   var passes = 0;
+  var results = []; /* 'pass' or 'fail' for each trial played */
+  var playlist = scenes.slice();
   var flickerTimer = null;
   var safetyTimer = null;
   var pendingValue = 1;
@@ -489,19 +558,63 @@
     log.scrollTop = log.scrollHeight;
   }
 
+  /* ---------- progress pips ---------- */
+  function buildPips() {
+    pipsEl.innerHTML = '';
+    for (var i = 0; i < scenes.length; i++) {
+      var pip = document.createElement('span');
+      pip.className = 'pip is-pending';
+      pip.textContent = i + 1;
+      pip.setAttribute('aria-hidden', 'true');
+      pipsEl.appendChild(pip);
+    }
+  }
+
+  function updatePips() {
+    var passed = 0;
+    var failed = 0;
+    for (var i = 0; i < scenes.length; i++) {
+      var state = results[i] || (i === index && index < scenes.length ? 'current' : 'pending');
+      pipsEl.children[i].className = 'pip is-' + state;
+      if (state === 'pass') passed++;
+      if (state === 'fail') failed++;
+    }
+    pipsEl.setAttribute('aria-label', index < scenes.length
+      ? 'Trial ' + (index + 1) + ' of ' + scenes.length + ': ' + passed + ' passed, ' + failed + ' failed'
+      : 'All ' + scenes.length + ' trials done: ' + passed + ' passed, ' + failed + ' failed');
+  }
+
+  /* ---------- replay variety ---------- */
+  function makePlaylist() {
+    /* The stone guardian stays last so the ending is the same. */
+    var first = scenes.slice(0, scenes.length - 1);
+    for (var i = first.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = first[i];
+      first[i] = first[j];
+      first[j] = t;
+    }
+    first.push(scenes[scenes.length - 1]);
+    return first;
+  }
+
   /* ---------- game ---------- */
   function beginScene() {
-    var sc = scenes[index];
-    checkEl.textContent = sc.skill + ' check · DC ' + sc.dc + ' · +' + sc.mod;
+    var sc = playlist[index];
+    var need = Math.max(1, Math.min(20, sc.dc - sc.mod));
+    checkEl.textContent = sc.skill + ' check · DC ' + sc.dc + ' · +' + sc.mod + ' · need ' + need + '+';
     addEntry(sc.prompt, 'prompt');
     btn.disabled = false;
     btn.textContent = 'Roll d20';
+    updatePips();
   }
 
   function reset() {
     phase = 'idle';
     index = 0;
     passes = 0;
+    results = [];
+    playlist = makePlaylist();
     log.innerHTML = '';
     clearState();
     number.textContent = '20';
@@ -516,10 +629,11 @@
     if (phase !== 'showing') return;
     phase = 'idle';
 
-    var sc = scenes[index];
+    var sc = playlist[index];
     var total = value + sc.mod;
     var ok = value === 20 || (value !== 1 && total >= sc.dc);
     if (ok) passes++;
+    results[index] = ok ? 'pass' : 'fail';
 
     addEntry(sc.skill + ': ' + value + ' + ' + sc.mod + ' = ' + total + ' vs DC ' + sc.dc + ' — ' + (ok ? 'success' : 'failure') + '.', 'roll ' + (ok ? 'good' : 'bad'));
     addEntry(ok ? sc.win : sc.lose, 'outcome ' + (ok ? 'good' : 'bad'));
@@ -528,6 +642,7 @@
     result.innerHTML = '<strong>' + total + '</strong> vs DC ' + sc.dc + ' — ' + (ok ? 'success' : 'failure');
 
     index++;
+    updatePips();
     if (index < scenes.length) {
       beginScene();
       return;
@@ -647,6 +762,7 @@
     act();
   });
 
+  buildPips();
   reset();
 })();
 </script>
