@@ -2,7 +2,8 @@
 """Build a searchable index of the D&D 2024 reference PDFs in reference/.
 
 Outputs:
-  reference/index.json  - machine-readable index (monsters, classes, spells)
+  reference/index.json  - machine-readable index (monsters, classes, spells,
+                          DMG sections and magic items)
   reference/INDEX.md    - human-readable tables generated from the same data
 
 Sources:
@@ -10,6 +11,10 @@ Sources:
     PDF pages 6-7, read with OCR (rapidocr). Book page + 3 = PDF page.
   Player's Handbook 2024: page numbers come from the PDF's own bookmarks
     (outline). Outline pages are PDF pages; the printed page is PDF page + 1.
+  Dungeon Master's Guide 2024: sections come from the printed Contents page;
+    magic items come from tools/dmg_magic_items.json (heading OCR matched
+    to the SRD item names, leftovers checked by eye). PDF page = printed
+    page + 4.
 
 Requires: pymupdf, numpy, rapidocr_onnxruntime (OCR runs only if no cache).
 """
@@ -22,16 +27,15 @@ import difflib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MM_PDF = os.path.join(ROOT, "reference", "Monster-Manual-2024.pdf")
 PHB_PDF = os.path.join(ROOT, "reference", "Players-Handbook-2024.pdf")
-DMG_PDF = os.path.join(ROOT, "reference", "Dungeon-Masters-Guide-2024.pdf")
 OUT_JSON = os.path.join(ROOT, "reference", "index.json")
 OUT_MD = os.path.join(ROOT, "reference", "INDEX.md")
 OCR_DIR = os.path.join(ROOT, "tools", ".ocr_cache")
 OCR_CACHE = os.path.join(OCR_DIR, "mm_toc_ocr_300dpi.json")
-DMG_OCR_CACHE = os.path.join(OCR_DIR, "dmg_magic_items_300dpi.json")
+DMG_ITEMS_FILE = os.path.join(ROOT, "tools", "dmg_magic_items.json")
 
 MM_PAGE_OFFSET = 3  # PDF page = book page + 3
 DMG_PAGE_OFFSET = 4  # PDF page = printed page + 4
-DMG_ITEM_PAGES = list(range(231, 330))  # PDF pages of "Magic Items A-Z"
+MATCH_MIN = 0.6  # minimum name match score against the page text
 
 # ---------------------------------------------------------------- MM helpers
 
@@ -52,6 +56,7 @@ RENAME = {
     "Abom in Y t": "Abominable Yeti",
     "Adultlack Dragon": "Adult Black Dragon",
     "Ancient BRra ss Dragon": "Ancient Brass Dragon",
+    "Ancient Gol d Dr aon": "Ancient Gold Dragon",
     "Archhag": "Arch-hag",
     "Black Dragon Wyrm ling": "Black Dragon Wyrmling",
     "Blobof Annihilation": "Blob of Annihilation",
@@ -86,10 +91,13 @@ RENAME = {
     "Vampir Night ringe": "Vampire Nightbringer",
     "Yuan-ti Malison(Type 1)": "Yuan-ti Malison (Type 1)",
     "Yuan-ti Malison(Type3)": "Yuan-ti Malison (Type 3)",
+    "Yuan-ti Malison(Type2)": "Yuan-ti Malison (Type 2)",
+    "Young Bronz e Dragon": "Young Bronze Dragon",
 }
 
 # Book page numbers that OCR read wrongly; checked against the contents pages.
 PAGE_FIX = {
+    "Ancient Gold Dragon": 146,
     "Blob of Annihilation": 47,
     "Centaur Trooper": 67,
     "Death Knight Aspirant": 93,
@@ -122,6 +130,19 @@ ADD = [
     ("Young Black Dragon", 38),
     ("Yuan-ti Malison (Type 2)", 343),
 ]
+
+
+# Tables above are written as OCR reads them. Compare them with the parsed
+# names after stripping spaces and punctuation (lower case), so small OCR
+# changes (spacing, stray characters) do not add fake monsters.
+def mm_key(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+DROP_NORM = {(mm_key(n), pg) for n, pg in DROP}
+RENAME_NORM = {mm_key(k): v for k, v in RENAME.items()}
+PAGE_FIX_NORM = {mm_key(k): v for k, v in PAGE_FIX.items()}
+assert len(RENAME_NORM) == len(RENAME), "RENAME keys collide after normalization"
 
 
 def ocr_mm_contents():
@@ -216,10 +237,10 @@ def build_monsters():
         return texts[pdf_page]
 
     for name, book_page in rows:
-        if (name, book_page) in DROP:
+        if (mm_key(name), book_page) in DROP_NORM:
             continue
-        name = RENAME.get(name, name)
-        book_page = PAGE_FIX.get(name, book_page)
+        name = RENAME_NORM.get(mm_key(name), name)
+        book_page = PAGE_FIX_NORM.get(mm_key(name), book_page)
         monsters.append({"name": name, "book_page": book_page,
                          "pdf_page": book_page + MM_PAGE_OFFSET})
     for name, book_page in ADD:
@@ -237,7 +258,7 @@ def build_monsters():
     low = []
     for m in monsters:
         m["match"] = round(name_score(m["name"], page_text(m["pdf_page"])), 2)
-        if m["match"] < 0.6:
+        if m["match"] < MATCH_MIN:
             low.append(m)
     monsters.sort(key=lambda m: m["name"].lower())
     return monsters, low
@@ -395,134 +416,14 @@ DMG_SECTIONS = [
     (2, "Magic Item Tracker", 219), (2, "Bastion Tracker", 353),
 ]
 
-ITEM_TYPE_WORDS = ("Weapon", "Armor", "Shield", "Wondrous Item", "Potion",
-                   "Ring", "Rod", "Staff", "Wand", "Scroll", "Rarity",
-                   "Common", "Uncommon", "Rare", "Legendary", "Artifact",
-                   "Varies")
-SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "in", "of",
-               "on", "or", "the", "to", "with"}
-
-
-def dmg_item_cache():
-    """OCR the Magic Items A-Z pages at 300 dpi and cache the text boxes."""
-    import numpy as np
-    import pymupdf
-    from rapidocr_onnxruntime import RapidOCR
-
-    cache = {}
-    if os.path.exists(DMG_OCR_CACHE):
-        cache = json.load(open(DMG_OCR_CACHE))
-    missing = [p for p in DMG_ITEM_PAGES if str(p) not in cache]
-    if missing:
-        ocr = RapidOCR()
-        doc = pymupdf.open(DMG_PDF)
-        for p in missing:
-            pix = doc[p - 1].get_pixmap(dpi=300)
-            img = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, pix.n)
-            if pix.n == 4:
-                img = img[:, :, :3]
-            res, _ = ocr(img)
-            boxes = []
-            for box, txt, _conf in (res or []):
-                xs = [q[0] for q in box]
-                ys = [q[1] for q in box]
-                boxes.append({"x": float(min(xs)), "y": float(min(ys)),
-                              "text": txt})
-            cache[str(p)] = {"w": pix.width, "h": pix.height, "boxes": boxes}
-        os.makedirs(OCR_DIR, exist_ok=True)
-        json.dump(cache, open(DMG_OCR_CACHE, "w"))
-    return cache
-
-
-def looks_like_type_line(s):
-    s = s.strip()
-    return 0 < len(s) < 130 and s.startswith(ITEM_TYPE_WORDS)
-
-
-def item_title(caps):
-    """'BAG OF HOLDING' -> 'Bag of Holding'; keep +1, commas and apostrophes."""
-    words = caps.split()
-    out = []
-    for i, w in enumerate(words):
-        lw = w.lower()
-        if not re.search(r"[A-Za-z]", lw):
-            out.append(lw)
-        elif i > 0 and lw.strip(",.") in SMALL_WORDS:
-            out.append(lw)
-        else:
-            out.append(lw[:1].upper() + lw[1:])
-    return " ".join(out)
-
-
-def parse_dmg_items(cache):
-    """Find magic item headings (ALL CAPS, followed by a type line)."""
-    raw = []
-    for p in DMG_ITEM_PAGES:
-        rec = cache.get(str(p))
-        if not rec:
-            continue
-        w = rec["w"]
-        boxes = [b for b in rec["boxes"] if b["text"].strip()]
-        for a, b in ((0, 0.49 * w), (0.49 * w, w)):
-            col = sorted([x for x in boxes if a <= x["x"] < b],
-                         key=lambda x: (x["y"], x["x"]))
-            rows = []
-            for x in col:
-                if rows and abs(x["y"] - rows[-1]["y"]) <= 35:
-                    rows[-1]["parts"].append(x)
-                else:
-                    rows.append({"y": x["y"], "parts": [x]})
-            texts = [" ".join(q["text"].strip()
-                              for q in sorted(r["parts"], key=lambda q: q["x"]))
-                     for r in rows]
-            i = 0
-            while i < len(texts):
-                txt = texts[i].strip().rstrip(" .")
-                caps = (len(re.findall(r"[A-Za-z]", txt)) >= 3
-                        and not re.search(r"[a-z]", txt))
-                if not caps:
-                    i += 1
-                    continue
-                j = i + 1
-                # wrapped heading lines: parenthetical variant or more caps,
-                # but never a type line
-                while (j <= i + 2 and j < len(texts)
-                       and not looks_like_type_line(texts[j])):
-                    nxt = texts[j].strip().rstrip(" .")
-                    if re.fullmatch(r"\([^)]*\)", nxt) or (
-                            len(re.findall(r"[A-Za-z]", nxt)) >= 2
-                            and not re.search(r"[a-z]", nxt)
-                            and len(nxt) < 40 and not re.search(r"[,;]", nxt)):
-                        txt += " " + nxt
-                        j += 1
-                    else:
-                        break
-                if any(looks_like_type_line(texts[k])
-                       for k in range(j, min(j + 3, len(texts)))):
-                    raw.append((p, txt))
-                i = j
-    items, seen = [], set()
-    for p, txt in raw:
-        name = item_title(txt)
-        name = re.sub(r"\s*\([^)]*\)\s*$", "", name).strip()
-        name = re.sub(r"\s+", " ", name)
-        # OCR spacing fixes seen on the contents pages
-        name = name.replace(" OfA ", " of a ")
-        key = name.lower()
-        if not name or key in seen:
-            continue
-        seen.add(key)
-        items.append({"name": name, "page": p - DMG_PAGE_OFFSET,
-                      "pdf_page": p})
-    items.sort(key=lambda x: x["name"].lower())
-    return items
-
 
 def build_dmg():
     sections = [{"name": n, "level": lvl, "page": pg,
                  "pdf_page": (pg + DMG_PAGE_OFFSET) if pg is not None else None}
                 for lvl, n, pg in DMG_SECTIONS]
-    items = parse_dmg_items(dmg_item_cache())
+    # Magic items: name, printed page and PDF page, in alphabetical order.
+    # Built from the 'Magic Items A-Z' headings (see tools/dmg_magic_items.json).
+    items = json.load(open(DMG_ITEMS_FILE, encoding="utf-8"))
     return sections, items
 
 
@@ -537,7 +438,9 @@ def write_json(monsters, classes, spells, low_monsters, low_spells,
                 "printed in the book. For the Monster Manual, pdf_page = "
                 "book_page + 3. For the Player's Handbook, pdf_page = "
                 "page - 1. For the Dungeon Master's Guide, pdf_page = "
-                "page + 4.",
+                "page + 4. The Dungeon Master's Guide part has the printed "
+                "Contents sections and the magic items from the 'Magic Items "
+                "A-Z' headings (built from tools/dmg_magic_items.json).",
         "monster_manual": {
             "file": "reference/Monster-Manual-2024.pdf",
             "count": len(monsters),
@@ -641,7 +544,7 @@ def write_md(monsters, classes, spells, dmg_sections, dmg_items):
 def main():
     monsters, low_monsters = build_monsters()
     classes, spells = build_phb()
-    low_spells = [s for s in spells if s["match"] < 0.6]
+    low_spells = [s for s in spells if s["match"] < MATCH_MIN]
     dmg_sections, dmg_items = build_dmg()
     write_json(monsters, classes, spells, low_monsters, low_spells,
                dmg_sections, dmg_items)
