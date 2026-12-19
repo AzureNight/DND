@@ -82,6 +82,14 @@ MANUAL = {
     "Wand of Orcus": 324, "Wand of Pyrotechnics": 325, "Wave": 327,
     "Whelm": 328, "Wraps of Unarmed Power": 329,
 }
+# Book item name -> other names the same item is known by (2024 SRD names
+# that use different words), so a search for the SRD name finds the item.
+ALIASES = {
+    "Apparatus of Kwalish": ["Apparatus of the Crab"],
+    "Deck of Many Things": ["Mysterious Deck"],
+    "Orb of Dragonkind": ["Dragon Orb"],
+    "Quiver of Ehlonna": ["Efficient Quiver"],
+}
 
 
 def main():
@@ -96,8 +104,15 @@ def main():
         if name in items and items[name] != pdf:
             raise SystemExit("conflict %s: %s vs %s" % (name, items[name], pdf))
         items[name] = pdf
-    out = [{"name": n, "page": p - OFFSET, "pdf_page": p}
-           for n, p in sorted(items.items(), key=lambda kv: kv[0].lower())]
+    for name in ALIASES:
+        if name not in items:
+            raise SystemExit("alias for unknown item %s" % name)
+    out = []
+    for n, p in sorted(items.items(), key=lambda kv: kv[0].lower()):
+        x = {"name": n, "page": p - OFFSET, "pdf_page": p}
+        if n in ALIASES:
+            x["aliases"] = list(ALIASES[n])
+        out.append(x)
     for x in out:
         assert x["page"] + OFFSET == x["pdf_page"] and 227 <= x["page"] <= 325, x
     json.dump(out, open(OUT, "w", encoding="utf-8"), indent=1)

@@ -8,8 +8,12 @@ Usage:
   python3 tools/search_index.py dragon --book mm
   python3 tools/search_index.py healing --book phb --type spell
   python3 tools/search_index.py bag of holding --book dmg
+  python3 tools/search_index.py efficient quiver --book dmg
   python3 tools/search_index.py bastion --book dmg --type section
 All search terms must match (case-insensitive substring of the name).
+DMG magic items also match their aliases (SRD names that differ from the
+book name), so "efficient quiver" finds Quiver of Ehlonna and "dragon orb"
+finds Orb of Dragonkind. The book name is printed in the result.
 """
 import argparse
 import json
@@ -76,8 +80,9 @@ def main():
                      (s["name"], dmg.get("file", ""), pg, pdf))
     if want("item") and args.book in (None, "dmg"):
         for m in dmg.get("magic_items", []):
-            name = m["name"].lower()
-            show(all(t in name for t in terms),
+            # Match the book name, or any SRD alias, or a mix of the two.
+            text = " | ".join([m["name"]] + [str(a) for a in (m.get("aliases") or [])]).lower()
+            show(all(t in text for t in terms),
                  "item     %-34s %s  p. %-3d PDF p. %d" %
                  (m["name"], dmg.get("file", ""), m["page"], m["pdf_page"]))
     if hits == 0:

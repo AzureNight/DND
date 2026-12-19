@@ -7106,7 +7106,10 @@
    {
     "name": "Apparatus of Kwalish",
     "page": 229,
-    "pdf_page": 233
+    "pdf_page": 233,
+    "aliases": [
+     "Apparatus of the Crab"
+    ]
    },
    {
     "name": "Armor of Gleaming",
@@ -7451,7 +7454,10 @@
    {
     "name": "Deck of Many Things",
     "page": 250,
-    "pdf_page": 254
+    "pdf_page": 254,
+    "aliases": [
+     "Mysterious Deck"
+    ]
    },
    {
     "name": "Defender",
@@ -7966,7 +7972,10 @@
    {
     "name": "Orb of Dragonkind",
     "page": 283,
-    "pdf_page": 287
+    "pdf_page": 287,
+    "aliases": [
+     "Dragon Orb"
+    ]
    },
    {
     "name": "Orb of Time",
@@ -8176,7 +8185,10 @@
    {
     "name": "Quiver of Ehlonna",
     "page": 291,
-    "pdf_page": 295
+    "pdf_page": 295,
+    "aliases": [
+     "Efficient Quiver"
+    ]
    },
    {
     "name": "Ring of Animal Influence",
